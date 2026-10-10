@@ -1,0 +1,1474 @@
+{
+ "version": 1,
+ "note": "verified: published-list = appears in a public 'ChatGPT codes' list; community-list = seen in Instagram/forum posts; name-unconfirmed = effect is real but the exact code name is a guess; original = written for this skill. None of these are official features.",
+ "effects": [
+  {
+   "id": "droneview",
+   "category": "camera",
+   "aliases": [
+    "aerial",
+    "drone",
+    "birdseye"
+   ],
+   "summary": "Aerial drone view from above",
+   "text": "Show the scene from a high aerial drone perspective, looking steeply down, with the subject small in the frame and the ground, shadows and surroundings clearly visible.",
+   "kw": "aerial drone shot, high angle looking down, subject small in frame, long shadow, wide landscape",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "carmirror",
+   "category": "camera",
+   "aliases": [
+    "carsidemirror",
+    "sidemirror"
+   ],
+   "summary": "Reflection in a car side mirror",
+   "text": "Show the subject's face as a reflection in the curved convex side-view mirror of a car, with mild fisheye distortion, the car door and road edge visible around the mirror.",
+   "kw": "face reflected in car side mirror, convex mirror distortion, car door, road, shallow depth of field",
+   "verified": "name-unconfirmed",
+   "needs_photo": true
+  },
+  {
+   "id": "photobooth",
+   "category": "layout",
+   "aliases": [
+    "photostrip",
+    "boothstrip"
+   ],
+   "summary": "Four-frame photo booth strip",
+   "text": "Turn the photo into a classic vertical photo booth strip of four stacked frames with slightly different expressions, black and white or faded color, white borders and light paper wear.",
+   "kw": "vertical photo booth strip, four frames, black and white, white border, retro mall booth",
+   "verified": "name-unconfirmed",
+   "needs_photo": true
+  },
+  {
+   "id": "fisheye",
+   "category": "camera",
+   "aliases": [
+    "convexmirror",
+    "convex",
+    "wideangle"
+   ],
+   "summary": "Strong fisheye wide-angle distortion (also covers the convex mirror look)",
+   "text": "Apply strong fisheye wide-angle distortion: straight lines bulge outward, the face is large at the centre and the room curves around it.",
+   "kw": "fisheye lens, extreme wide angle, barrel distortion, close-up face, curved room",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "filmstrip",
+   "category": "layout",
+   "aliases": [
+    "negative",
+    "filmroll"
+   ],
+   "summary": "Vintage 35mm film strip layout",
+   "text": "Lay the photo out as a vintage 35mm film strip with sprocket holes, several consecutive frames in a vertical row, frame numbers along the edge, subtle grain and a warm colour cast.",
+   "kw": "35mm film strip, sprocket holes, vertical frames, frame numbers, film grain, warm cast",
+   "verified": "name-unconfirmed",
+   "needs_photo": true
+  },
+  {
+   "id": "cctv",
+   "category": "camera",
+   "aliases": [
+    "securitycam",
+    "surveillance"
+   ],
+   "summary": "Grainy CCTV security camera look",
+   "text": "Make it look like security camera footage: high wide-angle overhead view, low resolution, grainy monochrome or slightly green tint, a timestamp and camera ID overlay in the corner, mild compression artifacts.",
+   "kw": "CCTV security footage, high corner angle, grainy monochrome, timestamp overlay, low resolution, compression artifacts",
+   "verified": "name-unconfirmed",
+   "needs_photo": false
+  },
+  {
+   "id": "flashphoto",
+   "category": "photo",
+   "aliases": [
+    "flash"
+   ],
+   "summary": "Harsh direct flash, night reportage",
+   "text": "Light the scene with harsh direct on-camera flash: deep shadows behind the subject, a dark background, slightly shiny skin, spontaneous night-out feel.",
+   "kw": "direct on-camera flash, harsh shadows, dark background, night reportage, candid",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "silhouette",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Dark outline against a bright background",
+   "text": "Show the subject as a dark, low-detail silhouette against a bright sunset sky, sky colours rich and the figure's outline clean.",
+   "kw": "silhouette against bright sunset, backlit, dark subject, clean outline",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "longexposure",
+   "category": "photo",
+   "aliases": [
+    "longexposure"
+   ],
+   "summary": "Light trails, fixed camera",
+   "text": "Make it a long exposure shot from a fixed camera: glowing light trails from moving lights, static objects stay sharp.",
+   "kw": "long exposure, light trails, tripod, static scene sharp",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "motionblur",
+   "category": "photo",
+   "aliases": [
+    "motion"
+   ],
+   "summary": "Sharp subject, blurred movement",
+   "text": "Keep the subject sharp and blur the background horizontally to show speed, with subtle light streaks.",
+   "kw": "motion blur background, sharp subject, panning shot, speed streaks",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "reflection",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Reflection in a chosen surface",
+   "text": "Show the subject reflected in a clear surface such as a window or puddle; make the reflection clearly visible and consistent with the scene.",
+   "kw": "reflection in window, mirrored image, glass surface, night",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "doubleshadow",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Two coloured shadows",
+   "text": "Light the subject with two coloured lights from different sides, casting two clearly separated shadows (for example magenta and blue) on a studio wall.",
+   "kw": "two coloured shadows, magenta and blue gel lighting, studio wall",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "lensflare",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Visible light flare from a source at the edge",
+   "text": "Add a visible lens flare from a low sun at the edge of the frame without covering the face.",
+   "kw": "lens flare, low sun, backlight, golden glow",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "polaroid",
+   "category": "photo",
+   "aliases": [
+    "instant"
+   ],
+   "summary": "Instant-film photo with border",
+   "text": "Make it look like an instant film photo: white border, slightly faded colours, fine grain, soft flash. Only the photo style should read as instant film, not a framed print on a table.",
+   "kw": "polaroid instant photo, white border, faded colours, film grain, soft flash",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "dramaticshadow",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Shaped, directional shadows",
+   "text": "Cast narrow blinds shadows across the wall and part of the face with strong directional light and high contrast.",
+   "kw": "venetian blind shadows, hard directional light, high contrast, noir mood",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "poster",
+   "category": "design",
+   "aliases": [],
+   "summary": "Advertising or cinematic poster",
+   "text": "Turn the image into a cinematic movie-style poster with dramatic lighting, bold composition and room for a title.",
+   "kw": "cinematic poster, dramatic lighting, bold composition, title space",
+   "verified": "community-list",
+   "needs_photo": false
+  },
+  {
+   "id": "luxury",
+   "category": "design",
+   "aliases": [],
+   "summary": "Premium, elegant, high-end look",
+   "text": "Give the image a luxury, high-end look: refined lighting, rich but restrained colours, polished textures, minimal clutter.",
+   "kw": "luxury, high-end, elegant, refined lighting, polished",
+   "verified": "community-list",
+   "needs_photo": false
+  },
+  {
+   "id": "isometric",
+   "category": "design",
+   "aliases": [],
+   "summary": "Isometric 3D view",
+   "text": "Redraw the scene as an isometric 3D illustration at a 30-degree angle with clean edges and soft shadows.",
+   "kw": "isometric 3D illustration, clean edges, soft shadows",
+   "verified": "community-list",
+   "needs_photo": false
+  },
+  {
+   "id": "vintage",
+   "category": "design",
+   "aliases": [],
+   "summary": "Retro or aged look",
+   "text": "Give the image an aged retro look: faded colours, soft grain, slight vignette, small dust and scratches.",
+   "kw": "vintage, faded colours, film grain, vignette, aged print",
+   "verified": "community-list",
+   "needs_photo": false
+  },
+  {
+   "id": "instagramad",
+   "category": "design",
+   "aliases": [],
+   "summary": "Realistic Instagram ad",
+   "text": "Design a realistic Instagram ad for the product or brand: clear focal product, clean readable text, brand-consistent colours, square or 4:5 layout.",
+   "kw": "instagram ad, product focus, clean typography, brand colours, 4:5",
+   "verified": "community-list",
+   "needs_photo": false
+  },
+  {
+   "id": "goldenstreet",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Golden hour street walk",
+   "text": "Candid photo of the person walking down a city street at golden hour, mid-step, warm backlight, 35mm film look, shallow depth of field.",
+   "kw": "candid street portrait, golden hour, warm backlight, 35mm film, shallow depth of field",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "cafelife",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Cosy cafe lifestyle",
+   "text": "The person sitting by a window in a cosy cafe holding a coffee, soft natural light, slightly off-centre framing like a casual phone shot.",
+   "kw": "cafe window seat, coffee, soft natural light, casual phone-shot framing, lifestyle",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "flashnight",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Direct-flash night out",
+   "text": "Candid direct-flash photo of the person outside at night, dark background, slightly overexposed skin, party-photo energy.",
+   "kw": "direct flash night photo, dark background, overexposed skin, candid party",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "traveldump",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Travel photo dump",
+   "text": "The person at a scenic viewpoint, wide shot, small in the frame, natural colours, travel-diary look.",
+   "kw": "scenic viewpoint, wide shot, subject small in frame, natural colours, travel diary",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "mirrorootd",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Mirror outfit selfie",
+   "text": "Full-length mirror selfie, phone covering part of the face, clean room, soft daylight, street-style outfit.",
+   "kw": "full-length mirror selfie, phone in hand, soft daylight, street style outfit",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "editorial",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Luxury magazine editorial",
+   "text": "High-end magazine editorial portrait, neutral backdrop, dramatic soft shadows, muted colour grade, sharp clothing texture, natural polished skin.",
+   "kw": "fashion magazine editorial portrait, neutral backdrop, soft dramatic shadows, muted grade",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "polaroidmemory",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Polaroid memory",
+   "text": "Make it a Polaroid with a white border, faded colours, light grain and a short handwritten caption at the bottom.",
+   "kw": "polaroid, white border, faded colours, handwritten caption",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "dronebeach",
+   "category": "influencer",
+   "aliases": [],
+   "summary": "Drone shot on beach or road",
+   "text": "Aerial drone view of the person standing on a beach or empty road, small in the frame, long shadow, wide landscape.",
+   "kw": "aerial drone view, person on beach, long shadow, wide landscape",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "figurine",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Boxed collectible figurine",
+   "text": "Turn the person into a collectible figure inside retail toy packaging with a clear window, bold graphics and a name label on the box.",
+   "kw": "collectible action figure in toy box, clear window, bold packaging graphics, studio product shot",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "chibi3d",
+   "category": "trend",
+   "aliases": [],
+   "summary": "3D chibi toy",
+   "text": "Turn the person into a 3D chibi-style figure: oversized head, big expressive eyes, small body, pastel palette, smooth toy texture, on a display base next to a boxed version.",
+   "kw": "3D chibi figure, oversized head, pastel palette, glossy toy texture, display base, macro lens",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "antiai",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Anti-AI 70s film look",
+   "text": "Age the photo like a 1970s 35mm shot: soft grain, slightly soft edges and a faint orange light leak, so it feels like a physical memory.",
+   "kw": "1970s 35mm film, soft grain, soft edges, orange light leak",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "timetravel",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Time travel to a past era",
+   "text": "Place the person in foggy London in 1890 at evening, with period-correct background and warm gas-lamp light on their clothes.",
+   "kw": "foggy Victorian London 1890, gas streetlamps, period accurate, warm dim light",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "retrosaree",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Retro Bollywood saree portrait",
+   "text": "Create a retro 1970s Bollywood-style portrait in a saree with soft film grain, warm tones and a vintage studio backdrop.",
+   "kw": "1970s Bollywood portrait, saree, film grain, warm tones, vintage studio",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "fashioncover",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Fashion magazine cover",
+   "text": "Make this a high-end fashion magazine cover with sharp fabric texture, natural polished skin, a dramatic colour grade and deep shadows.",
+   "kw": "fashion magazine cover, sharp fabric, polished skin, dramatic grade, deep shadows",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "characterseries",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Same character in several scenes",
+   "text": "Create a four-scene visual story with this same character: keep face, outfit and proportions identical while changing setting, expression and camera angle.",
+   "kw": "consistent character, four scenes, same outfit, varied angles, storyboard",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "boothstripbw",
+   "category": "trend",
+   "aliases": [],
+   "summary": "Black-and-white booth strip, playful",
+   "text": "Make a vertical photo booth strip of four black-and-white frames with playful, changing expressions.",
+   "kw": "photo booth strip, four black and white frames, playful expressions",
+   "verified": "original",
+   "needs_photo": true
+  },
+  {
+   "id": "mangacover",
+   "category": "art",
+   "aliases": [],
+   "summary": "Manga-style book cover",
+   "text": "Restyle the image as: manga-style book cover.",
+   "kw": "manga-style book cover",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "comicbook",
+   "category": "art",
+   "aliases": [],
+   "summary": "Comic book panels",
+   "text": "Restyle the image as: comic book panels.",
+   "kw": "comic book panels",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "vaporwave",
+   "category": "art",
+   "aliases": [],
+   "summary": "Retro pink-blue neon aesthetic",
+   "text": "Restyle the image as: retro pink-blue neon aesthetic.",
+   "kw": "retro pink-blue neon aesthetic",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "origami",
+   "category": "art",
+   "aliases": [],
+   "summary": "Folded paper art",
+   "text": "Restyle the image as: folded paper art.",
+   "kw": "folded paper art",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "papercut",
+   "category": "art",
+   "aliases": [],
+   "summary": "Layered paper cutout",
+   "text": "Restyle the image as: layered paper cutout.",
+   "kw": "layered paper cutout",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "charcoal",
+   "category": "art",
+   "aliases": [],
+   "summary": "Charcoal pencil sketch",
+   "text": "Restyle the image as: charcoal pencil sketch.",
+   "kw": "charcoal pencil sketch",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "lego",
+   "category": "art",
+   "aliases": [],
+   "summary": "Made from LEGO bricks",
+   "text": "Restyle the image as: made from lego bricks.",
+   "kw": "made from lego bricks",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "stainedglass",
+   "category": "art",
+   "aliases": [],
+   "summary": "Colourful stained glass window art",
+   "text": "Restyle the image as: colourful stained glass window art.",
+   "kw": "colourful stained glass window art",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "lowpoly",
+   "category": "art",
+   "aliases": [],
+   "summary": "Simple polygon 3D model",
+   "text": "Restyle the image as: simple polygon 3d model.",
+   "kw": "simple polygon 3d model",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "inkdrawing",
+   "category": "art",
+   "aliases": [],
+   "summary": "Black ink illustration",
+   "text": "Restyle the image as: black ink illustration.",
+   "kw": "black ink illustration",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "cyberpunk",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Neon futuristic city",
+   "text": "Restyle the image as: neon futuristic city.",
+   "kw": "neon futuristic city",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ghibli",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Studio Ghibli-inspired look",
+   "text": "Restyle the image as: studio ghibli-inspired look.",
+   "kw": "studio ghibli-inspired look",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "chibi",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Cute small anime character",
+   "text": "Restyle the image as: cute small anime character.",
+   "kw": "cute small anime character",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "pixar",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Pixar-style 3D animation",
+   "text": "Restyle the image as: pixar-style 3d animation.",
+   "kw": "pixar-style 3d animation",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "noir",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Black-and-white detective vibe",
+   "text": "Restyle the image as: black-and-white detective vibe.",
+   "kw": "black-and-white detective vibe",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "y2k",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Early-2000s futuristic design",
+   "text": "Restyle the image as: early-2000s futuristic design.",
+   "kw": "early-2000s futuristic design",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "glassmorphism",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Frosted glass UI",
+   "text": "Restyle the image as: frosted glass ui.",
+   "kw": "frosted glass ui",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "minimal",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Clean and simple design",
+   "text": "Restyle the image as: clean and simple design.",
+   "kw": "clean and simple design",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "lineart",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Simple outline drawing",
+   "text": "Restyle the image as: simple outline drawing.",
+   "kw": "simple outline drawing",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "doodle",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Fun hand doodles",
+   "text": "Restyle the image as: fun hand doodles.",
+   "kw": "fun hand doodles",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "retro90s",
+   "category": "modern",
+   "aliases": [],
+   "summary": "1990s nostalgic style",
+   "text": "Restyle the image as: 1990s nostalgic style.",
+   "kw": "1990s nostalgic style",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "flatdesign",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Modern flat graphics",
+   "text": "Restyle the image as: modern flat graphics.",
+   "kw": "modern flat graphics",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "spraypaint",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Spray-painted artwork",
+   "text": "Restyle the image as: spray-painted artwork.",
+   "kw": "spray-painted artwork",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "cubism",
+   "category": "modern",
+   "aliases": [],
+   "summary": "Geometric Picasso style",
+   "text": "Restyle the image as: geometric picasso style.",
+   "kw": "geometric picasso style",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "fantasy",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Magical fantasy world",
+   "text": "Restyle the image as: magical fantasy world.",
+   "kw": "magical fantasy world",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "dragon",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Dragon-themed scene",
+   "text": "Restyle the image as: dragon-themed scene.",
+   "kw": "dragon-themed scene",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "elf",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Elegant elf character",
+   "text": "Restyle the image as: elegant elf character.",
+   "kw": "elegant elf character",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "samurai",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Japanese warrior",
+   "text": "Restyle the image as: japanese warrior.",
+   "kw": "japanese warrior",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "viking",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Nordic warrior",
+   "text": "Restyle the image as: nordic warrior.",
+   "kw": "nordic warrior",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ancientrome",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Roman Empire",
+   "text": "Restyle the image as: roman empire.",
+   "kw": "roman empire",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "mythology",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Gods and legends",
+   "text": "Restyle the image as: gods and legends.",
+   "kw": "gods and legends",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ancientegypt",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Egyptian pharaoh theme",
+   "text": "Restyle the image as: egyptian pharaoh theme.",
+   "kw": "egyptian pharaoh theme",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "medieval",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Medieval kingdom",
+   "text": "Restyle the image as: medieval kingdom.",
+   "kw": "medieval kingdom",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ninja",
+   "category": "fantasy",
+   "aliases": [],
+   "summary": "Stealth assassin",
+   "text": "Restyle the image as: stealth assassin.",
+   "kw": "stealth assassin",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "productshot",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Professional product photo",
+   "text": "Restyle the image as: professional product photo.",
+   "kw": "professional product photo",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "bokeh",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Blurry background",
+   "text": "Restyle the image as: blurry background.",
+   "kw": "blurry background",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "imax",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Large cinematic composition",
+   "text": "Restyle the image as: large cinematic composition.",
+   "kw": "large cinematic composition",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "hyperreal",
+   "category": "photo",
+   "aliases": [],
+   "summary": "Ultra-realistic",
+   "text": "Restyle the image as: ultra-realistic.",
+   "kw": "ultra-realistic",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "woodcarving",
+   "category": "material",
+   "aliases": [],
+   "summary": "Wooden sculpture",
+   "text": "Restyle the image as: wooden sculpture.",
+   "kw": "wooden sculpture",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "doubleexposure",
+   "category": "material",
+   "aliases": [],
+   "summary": "Two images blended",
+   "text": "Restyle the image as: two images blended.",
+   "kw": "two images blended",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "silverchrome",
+   "category": "material",
+   "aliases": [],
+   "summary": "Chrome metal",
+   "text": "Restyle the image as: chrome metal.",
+   "kw": "chrome metal",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "carbonfiber",
+   "category": "material",
+   "aliases": [],
+   "summary": "Carbon fibre texture",
+   "text": "Restyle the image as: carbon fibre texture.",
+   "kw": "carbon fibre texture",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "glassart",
+   "category": "material",
+   "aliases": [],
+   "summary": "Artistic glass",
+   "text": "Restyle the image as: artistic glass.",
+   "kw": "artistic glass",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "mirror",
+   "category": "material",
+   "aliases": [],
+   "summary": "Mirror reflection",
+   "text": "Restyle the image as: mirror reflection.",
+   "kw": "mirror reflection",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "iridescent",
+   "category": "material",
+   "aliases": [],
+   "summary": "Colour-shifting surface",
+   "text": "Restyle the image as: colour-shifting surface.",
+   "kw": "colour-shifting surface",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "diamond",
+   "category": "material",
+   "aliases": [],
+   "summary": "Diamond texture",
+   "text": "Restyle the image as: diamond texture.",
+   "kw": "diamond texture",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ceramic",
+   "category": "material",
+   "aliases": [],
+   "summary": "Ceramic finish",
+   "text": "Restyle the image as: ceramic finish.",
+   "kw": "ceramic finish",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "bioluminescent",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Natural glow",
+   "text": "Restyle the image as: natural glow.",
+   "kw": "natural glow",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "electric",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Electric energy",
+   "text": "Restyle the image as: electric energy.",
+   "kw": "electric energy",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "smoke",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Smoke effect",
+   "text": "Restyle the image as: smoke effect.",
+   "kw": "smoke effect",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "nebula",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Colourful space cloud",
+   "text": "Restyle the image as: colourful space cloud.",
+   "kw": "colourful space cloud",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "comet",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Comet streak",
+   "text": "Restyle the image as: comet streak.",
+   "kw": "comet streak",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "lightning",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Lightning bolts",
+   "text": "Restyle the image as: lightning bolts.",
+   "kw": "lightning bolts",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "aurora",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Northern lights",
+   "text": "Restyle the image as: northern lights.",
+   "kw": "northern lights",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "fog",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Thick fog",
+   "text": "Restyle the image as: thick fog.",
+   "kw": "thick fog",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "mist",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Soft mist",
+   "text": "Restyle the image as: soft mist.",
+   "kw": "soft mist",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "blackhole",
+   "category": "effect",
+   "aliases": [],
+   "summary": "Black hole",
+   "text": "Restyle the image as: black hole.",
+   "kw": "black hole",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "alienworld",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Alien planet",
+   "text": "Restyle the image as: alien planet.",
+   "kw": "alien planet",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "metaverse",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Digital universe",
+   "text": "Restyle the image as: digital universe.",
+   "kw": "digital universe",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "datastream",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Flowing digital data",
+   "text": "Restyle the image as: flowing digital data.",
+   "kw": "flowing digital data",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "android",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Human-like robot",
+   "text": "Restyle the image as: human-like robot.",
+   "kw": "human-like robot",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "ps1",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "PlayStation 1 graphics",
+   "text": "Restyle the image as: playstation 1 graphics.",
+   "kw": "playstation 1 graphics",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "n64",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Nintendo 64 graphics",
+   "text": "Restyle the image as: nintendo 64 graphics.",
+   "kw": "nintendo 64 graphics",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "retroarcade",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Arcade machine look",
+   "text": "Restyle the image as: arcade machine look.",
+   "kw": "arcade machine look",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "aiavatar",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "AI profile image",
+   "text": "Restyle the image as: ai profile image.",
+   "kw": "ai profile image",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "fortnite",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Fortnite-style cartoon",
+   "text": "Restyle the image as: fortnite-style cartoon.",
+   "kw": "fortnite-style cartoon",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "cyborg",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Human plus machine",
+   "text": "Restyle the image as: human plus machine.",
+   "kw": "human plus machine",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "blockworld",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Cubic block world",
+   "text": "Restyle the image as: cubic block world.",
+   "kw": "cubic block world",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "mecha",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Giant robot",
+   "text": "Restyle the image as: giant robot.",
+   "kw": "giant robot",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "sprite",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Game sprite sheet",
+   "text": "Restyle the image as: game sprite sheet.",
+   "kw": "game sprite sheet",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "bossfight",
+   "category": "scifi",
+   "aliases": [],
+   "summary": "Video game boss",
+   "text": "Restyle the image as: video game boss.",
+   "kw": "video game boss",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "magazinecover",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Magazine cover",
+   "text": "Restyle the image as: magazine cover.",
+   "kw": "magazine cover",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "newspaper",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Newspaper print",
+   "text": "Restyle the image as: newspaper print.",
+   "kw": "newspaper print",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "tradingcard",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Trading card",
+   "text": "Restyle the image as: trading card.",
+   "kw": "trading card",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "billboard",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Outdoor billboard",
+   "text": "Restyle the image as: outdoor billboard.",
+   "kw": "outdoor billboard",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "vinyl",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Vinyl record cover",
+   "text": "Restyle the image as: vinyl record cover.",
+   "kw": "vinyl record cover",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "storybookcover",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Children's book cover",
+   "text": "Restyle the image as: children's book cover.",
+   "kw": "children's book cover",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "magicalbook",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Magic ancient book",
+   "text": "Restyle the image as: magic ancient book.",
+   "kw": "magic ancient book",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "playingcard",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Playing card",
+   "text": "Restyle the image as: playing card.",
+   "kw": "playing card",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "currency",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Banknote design",
+   "text": "Restyle the image as: banknote design.",
+   "kw": "banknote design",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "coatofarms",
+   "category": "branding",
+   "aliases": [],
+   "summary": "Royal coat of arms",
+   "text": "Restyle the image as: royal coat of arms.",
+   "kw": "royal coat of arms",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "appui",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Mobile app screen",
+   "text": "Restyle the image as: mobile app screen.",
+   "kw": "mobile app screen",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "dashboard",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Analytics dashboard",
+   "text": "Restyle the image as: analytics dashboard.",
+   "kw": "analytics dashboard",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "wireframeui",
+   "category": "ui",
+   "aliases": [],
+   "summary": "UI blueprint",
+   "text": "Restyle the image as: ui blueprint.",
+   "kw": "ui blueprint",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "controlpanel",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Futuristic controls",
+   "text": "Restyle the image as: futuristic controls.",
+   "kw": "futuristic controls",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "datacenter",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Enterprise data center",
+   "text": "Restyle the image as: enterprise data center.",
+   "kw": "enterprise data center",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "quantum",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Quantum computing",
+   "text": "Restyle the image as: quantum computing.",
+   "kw": "quantum computing",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "cell",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Microscopic cell",
+   "text": "Restyle the image as: microscopic cell.",
+   "kw": "microscopic cell",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "dna",
+   "category": "ui",
+   "aliases": [],
+   "summary": "DNA strand",
+   "text": "Restyle the image as: dna strand.",
+   "kw": "dna strand",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "terminal",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Hacker terminal",
+   "text": "Restyle the image as: hacker terminal.",
+   "kw": "hacker terminal",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "glassui",
+   "category": "ui",
+   "aliases": [],
+   "summary": "Glass-style UI",
+   "text": "Restyle the image as: glass-style ui.",
+   "kw": "glass-style ui",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "neuralnetwork",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "AI network",
+   "text": "Restyle the image as: ai network.",
+   "kw": "ai network",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "kaleidoscope",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Colourful symmetry",
+   "text": "Restyle the image as: colourful symmetry.",
+   "kw": "colourful symmetry",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "infinity",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Infinity symbol art",
+   "text": "Restyle the image as: infinity symbol art.",
+   "kw": "infinity symbol art",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "musicvisualizer",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Music visualiser",
+   "text": "Restyle the image as: music visualiser.",
+   "kw": "music visualiser",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "vinylplayer",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Record player",
+   "text": "Restyle the image as: record player.",
+   "kw": "record player",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "headphones",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Headphone showcase",
+   "text": "Restyle the image as: headphone showcase.",
+   "kw": "headphone showcase",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "cinemalens",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Camera lens close-up",
+   "text": "Restyle the image as: camera lens close-up.",
+   "kw": "camera lens close-up",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "warehouse",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Industrial warehouse",
+   "text": "Restyle the image as: industrial warehouse.",
+   "kw": "industrial warehouse",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "skyscraper",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Tall modern building",
+   "text": "Restyle the image as: tall modern building.",
+   "kw": "tall modern building",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "skyisland",
+   "category": "abstract",
+   "aliases": [],
+   "summary": "Floating island",
+   "text": "Restyle the image as: floating island.",
+   "kw": "floating island",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "paralleluniverse",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Alternate reality",
+   "text": "Restyle the image as: alternate reality.",
+   "kw": "alternate reality",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "timemachine",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Time machine",
+   "text": "Restyle the image as: time machine.",
+   "kw": "time machine",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "kraken",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Giant sea monster",
+   "text": "Restyle the image as: giant sea monster.",
+   "kw": "giant sea monster",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "neonui",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Neon interface",
+   "text": "Restyle the image as: neon interface.",
+   "kw": "neon interface",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "glitch",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Digital distortion effect",
+   "text": "Restyle the image as: digital distortion effect.",
+   "kw": "digital distortion effect",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "goldluxury",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Premium gold finish",
+   "text": "Restyle the image as: premium gold finish.",
+   "kw": "premium gold finish",
+   "verified": "published-list",
+   "needs_photo": false
+  },
+  {
+   "id": "claymation",
+   "category": "misc",
+   "aliases": [],
+   "summary": "Clay animation style",
+   "text": "Restyle the image as: clay animation style.",
+   "kw": "clay animation style",
+   "verified": "published-list",
+   "needs_photo": false
+  }
+ ]
+}

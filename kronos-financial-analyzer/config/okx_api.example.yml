@@ -1,0 +1,44 @@
+# OKX API Configuration for Real-Time Kronos Prediction
+# Copy this file to config/okx_api.yml and fill in your credentials (if needed)
+
+# API credentials (optional for public market data; required for private endpoints)
+# You can also set these via environment variables:
+#   OKX_API_KEY, OKX_API_SECRET, OKX_API_PASSPHRASE
+api:
+  key: ""           # API Key (or leave empty to use env var)
+  secret: ""        # Secret Key
+  passphrase: ""    # Passphrase
+
+# WebSocket connection settings
+websocket:
+  public_ws_url: "wss://ws.okx.com:8443/ws/v5/public"
+  private_ws_url: "wss://ws.okx.com:8443/ws/v5/private"
+  ping_interval: 20  # seconds
+  reconnect_delay: 5
+
+# Prediction settings
+prediction:
+  model: "kronos-real"
+  context_days: 90
+  prediction_horizon: 5
+  device: "cpu"
+  batch_size: 1
+
+# Symbols to monitor
+symbols:
+  - "BTC/USDT"
+  - "ETH/USDT"
+
+# Intervals (1h recommended for daily predictions)
+intervals:
+  - "1h"
+
+# REST API server
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/okx_realtime.log"

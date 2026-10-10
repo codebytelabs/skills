@@ -1,0 +1,138 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+share/python-wheels/
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+pytest/
+pytest_session.*
+hypothesis/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# User-specific configs
+.python-version
+.leo_model.py
+.s
+
+# Project specific
+reports/*.html
+reports/*.pdf
+data_cache/
+config.yaml
+~/.cache/kronos_models/
+~/.cache/kronos_data/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Spyder project
+.spyproject/
+
+# Rope project
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.dmypy.json.*
+
+# PyPI
+dist/
+*.tar.gz
+
+# Temporary files
+*.tmp
+temp/
+
+# Logs
+*.log
+logs/
+
+# Model data (large files, not in repo)
+models/pretrained/
+models/cache/
+kronos-model/
+*.safetensors
+
+# Test scripts (keep tests/ but ignore root test_*.py)
+# Exclude but keep main entry points:
+!predict_eth_kronos.py
+test_*.py
+debug_*.py
+demo_*.py
+inspect_*.py
+load_predictor_fixed.py
+kronos_loader_v2*.py
+kronos_simple.py
+kronos_custom_loader.py
+predict_*_now.py
+quick_*.py
+
+# Generated outputs
+*_forecast_*.html
+full_output.txt
+eth_forecast_kronos.html
+eth_forecast_simple.html
+btc_forecast_*.html
+
+# Batch charts
+charts/
+
+# Temp services/utils (experimental)
+kronos_financial_analyzer/services/
+kronos_financial_analyzer/utils/compact.py
+scripts/
+
+# Data cache (if any)
+data_cache/
+
+# SQLite databases
+*.db

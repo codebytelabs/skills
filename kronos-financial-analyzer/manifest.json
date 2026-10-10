@@ -1,0 +1,71 @@
+{
+  "name": "kronos-financial-analyzer",
+  "version": "0.2.0",
+  "description": "Kronos Financial Analyzer - Deep learning price prediction skill for OpenClaw",
+  "author": "Kronos Team",
+  "license": "MIT",
+  "homepage": "https://github.com/junshunG/kronos-financial-analyzer",
+  "capabilities": [
+    "predict",
+    "batch_predict",
+    "backtest",
+    "format_summary"
+  ],
+  "entry": {
+    "module": "kronos_financial_analyzer.predict",
+    "main": "main",
+    "func": "predict_asset"
+  },
+  "backtest_entry": {
+    "module": "kronos_financial_analyzer.backtest_wrapper",
+    "func": "run_backtest"
+  },
+  "environment_variables": [
+    "OKX_API_KEY",
+    "OKX_API_SECRET",
+    "OKX_PASSPHRASE"
+  ],
+  "dependencies": {
+    "python": ">=3.9",
+    "pip": [
+      "pandas>=1.5.0",
+      "numpy>=1.20.0",
+      "torch>=2.0.0",
+      "safetensors>=0.4.0",
+      "ccxt>=4.0.0",
+      "yfinance>=0.2.0",
+      "akshare>=1.0.0; platform_system != 'Windows' or python_version < '3.10'"
+    ],
+    "optional": {
+      "chart": ["matplotlib>=3.0.0"]
+    }
+  },
+  "commands": [
+    {
+      "trigger": "/predict",
+      "description": "预测资产价格走势",
+      "nl_examples": [
+        "预测 BTC 未来5天的走势",
+        "批量分析 BTC ETH SOL，生成图表并提醒我",
+        "预测 ETH 未来6小时走势",
+        "分析 600519 茅台股价"
+      ]
+    },
+    {
+      "trigger": "/backtest",
+      "description": "回测预测策略",
+      "parameters": [
+        {"name": "symbol", "type": "string", "required": true, "desc": "资产符号"},
+        {"name": "start_date", "type": "string", "required": true, "desc": "起始日期 YYYY-MM-DD"},
+        {"name": "end_date", "type": "string", "required": true, "desc": "结束日期 YYYY-MM-DD"},
+        {"name": "days", "type": "number", "default": 10, "desc": "预测天数"},
+        {"name": "strategy", "type": "string", "default": "simple_follow", "desc": "策略: simple_follow, threshold, position_control"},
+        {"name": "threshold", "type": "number", "default": 0.02, "desc": "阈值策略触发阈值"}
+      ],
+      "nl_examples": [
+        "回测 BTC 从2025-01-01到2025-04-01",
+        "回测 ETH 过去三个月，用 threshold 策略"
+      ]
+    }
+  ]
+}

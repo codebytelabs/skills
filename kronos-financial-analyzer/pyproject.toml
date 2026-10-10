@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kronos-financial-analyzer"
+version = "0.2.0"
+description = "Kronos Financial Analyzer - Deep learning driven short-term price prediction skill for OpenClaw"
+readme = "README.md"
+authors = [{name = "Kronos Team", email = "support@example.com"}]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+keywords = ["finance", "prediction", "cryptocurrency", "stock", "ai", "openclaw", "skill"]
+requires-python = ">=3.9"
+dependencies = [
+    # Core
+    "pandas>=1.5.0",
+    "numpy>=1.20.0",
+    "torch>=2.0.0",
+    "safetensors>=0.4.0",
+    # Data sources
+    "ccxt>=4.0.0",
+    "yfinance>=0.2.0",
+    "akshare>=1.0.0; platform_system != 'Windows' or python_version < '3.10'",  # akshare may have issues on Windows+py310
+    # Optional: for charts
+    "matplotlib>=3.0.0; extra == 'chart'",
+    # Packaging
+    "setuptools",
+]
+
+[project.optional-dependencies]
+chart = ["matplotlib"]
+dev = ["pytest", "black", "flake8", "mypy"]
+
+[project.urls]
+Homepage = "https://github.com/junshunG/kronos-financial-analyzer"
+Documentation = "https://kronos-financial-analyzer.readthedocs.io/"
+Repository = "https://github.com/junshunG/kronos-financial-analyzer.git"
+Issues = "https://github.com/junshunG/kronos-financial-analyzer/issues"
+
+# OpenClaw skill entry point (custom spec)
+[tool.openclaw.skill]
+module = "kronos_financial_analyzer.predict"
+main = "main"
+description = "Kronos Financial Analyzer - Cryptocurrency, stock, and A-share price predictor with natural language interface"
+capabilities = ["predict", "batch_predict"]
+environment_variables = ["OKX_API_KEY", "OKX_API_SECRET", "OKX_PASSPHRASE"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kronos_financial_analyzer*", "skills*"]
+
+[project.scripts]
+kronos-predict = "kronos_financial_analyzer.predict:main"

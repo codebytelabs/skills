@@ -1,0 +1,213 @@
+# Skills Directory — LLM Quick Reference
+
+Canonical location: ~/skills
+Symlinked to: ~/.codeium/windsurf/skills | ~/ClaudeCode/.claude/skills
+
+Total skills: 204
+
+Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
+
+8-bit-orbit-video-template | 8-bit-orbit-video-template | | | - "hyperframes video template
+accessibility-a11y | accessibility-a11y | Enforces WCAG 2.1 AA compliance, keyboard navigation, screen reader support, focus management, and inclusive design patterns for all frontend code. | 
+ad-creative | ad-creative | | | - "ad creative
+after-hours-editorial-template | after-hours-editorial-template | | | - "after hours editorial template
+agent-browser | agent-browser | | | - "browser
+ai-music-album | ai-music-album | | | - "ai music
+algorithmic-art | algorithmic-art | | | - "algorithmic art
+api-documentation | api-documentation | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples for every endpoint and public function. | 
+apple-hig | apple-hig | | | - "apple hig
+article-magazine | article-magazine | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML essay. | 
+artifacts-builder | artifacts-builder | | | - "artifacts builder
+auto-refactor-agent | auto-refactor-agent | Aggressively modernizes, cleans, and refactors codebases. Auto-detects dead code, outdated patterns, tech debt, and applies safe, incremental transformations with verification. | 
+backtest-expert | backtest-expert | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or validating quantitative trading strategies. Covers "beating ideas to death" methodology, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest results. Applicable when user asks about backtesting, strategy validation, robustness testing, avoiding overfitting, or systematic trading development. | 
+backtesting-trading-strategies | backtesting-trading-strategies | Backtest crypto and traditional trading strategies against historical | 
+brainstorming | brainstorming | | | - "brainstorm
+brand-guidelines | brand-guidelines | | | - "brand guidelines
+brandkit | brandkit | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized for intentional logo concepting, refined composition, sparse typography, strong symbolic meaning, premium mockups, art-directed imagery, and flexible grid layouts. | 
+brutalist-skill | industrial-brutalist-ui | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints. | 
+canvas-design | canvas-design | | | - "canvas design
+card-twitter | card-twitter | 推特金句 / 数据卡, 适合配推文 | 
+card-xiaohongshu | card-xiaohongshu | 小红书风格知识卡片, 多张联排可滑动浏览 | 
+caveman | caveman | > | 
+caveman-commit | caveman-commit | > | 
+caveman-review | caveman-review | > | 
+ci-cd-pipeline | ci-cd-pipeline | Guides CI/CD pipeline configuration with GitHub Actions, testing gates, build optimization, security scanning, and automated deployment practices. | 
+code-review-guidelines | code-review-guidelines | Provides comprehensive code review guidelines to enforce quality, security, performance, and maintainability in every code change. | 
+color-expert | color-expert | | | - "color theory
+competitive-ads-extractor | competitive-ads-extractor | | | - "competitive ads
+compress | compress | > | 
+context-engineering | context-engineering | Optimizes context window usage through smart loading, compression, masking, and caching. Prevents lost-in-the-middle degradation and ensures the most relevant information is always in scope. | 
+copywriting | copywriting | | | - "copywriting
+creative-director | creative-director | | | - "creative director
+crypto-bd-agent | crypto-bd-agent | Production-tested patterns for building AI agents that autonomously discover, > evaluate, and acquire token listings for cryptocurrency exchanges. | 
+crypto-com-app | crypto-com-app | Execute crypto trades (buy, sell, swap, exchange), manage cash deposits and withdrawals, and query account balances, market prices, and transaction history via the Crypto.com APP API. View weekly trading limits, portfolio positions, bank accounts, and payment networks. Use when the user wants to trade cryptocurrency, deposit or withdraw cash, check bank account details, view deposit instructions, or manage fiat wallet operations. Supports BTC, ETH, CRO, and 200+ tokens across fiat and crypto wallets. | 
+crypto-com-exchange | crypto-com-exchange | Crypto.com Exchange Spot request using the Crypto.com Exchange API. Authentication requires API key and secret key. Supports production and UAT sandbox. | 
+crypto-market-rank | crypto-market-rank | | | 
+ctf-crypto | ctf-crypto | Provides cryptography attack techniques for CTF challenges. Use when attacking encryption, hashing, signatures, ZKP, PRNG, or mathematical crypto problems involving RSA, AES, ECC, lattices, LWE, CVP, number theory, Coppersmith, Pollard, Wiener, padding oracle, GCM, key derivation, or stream/block cipher weaknesses. | 
+d3-visualization | d3-visualization | | | - "d3
+data-report | data-report | 把 CSV/Excel/JSON 数据转成漂亮的可视化报告页 | 
+database-design-patterns | database-design-patterns | Guides relational and NoSQL database schema design, indexing strategies, query optimization, normalization, and migration best practices. | 
+debugging-systematic | debugging-systematic | Enforces a systematic, evidence-based debugging methodology to identify root causes quickly and avoid symptom-chasing or over-engineered fixes. | 
+deck-guizang-editorial | deck-guizang-editorial | 电子杂志 × 电子墨水; 10 个版面 + 5 套调色板 (墨水/靛蓝瓷/森林墨/牛皮纸/沙丘) | 
+deck-open-slide-canvas | deck-open-slide-canvas | 锁死 1920×1080 画布, React 组件级自由组合, 不绑模板 | 
+deck-swiss-international | deck-swiss-international | 16 列网格 + 单一饱和 accent + 22 个锁死版面 (Klein Blue / Lemon / Mint / Safety Orange) | 
+deep-research-agent | deep-research-agent | Autonomous multi-step research using web search, documentation reading, and synthesis. Capable of deep-diving into any topic, comparing sources, and producing comprehensive research reports. | 
+deployment-workflow | deployment-workflow | Guides safe, repeatable deployment processes with pre-deployment checks, environment verification, and rollback procedures. | 
+design-brief | design-brief | | | - "design brief
+design-consultation | design-consultation | | | - "design consultation
+design-md | design-md | | | - "design.md
+design-review | design-review | | | - "design review
+digits-fintech-swiss-template | digits-fintech-swiss-template | | | - "swiss fintech template
+doc | doc | | | - "openai doc
+doc-kami-parchment | doc-kami-parchment | 暖羊皮纸底 (#f5f4ed) + 墨蓝单色 accent (#1B365D) + 单一衬线字体, 编辑级排印 | 
+docker-devops | docker-devops | Guides Docker containerization, multi-stage builds, Docker Compose orchestration, CI/CD integration, and DevOps best practices for development and production. | 
+docx | docx | | | - "docx
+domain-name-brainstormer | domain-name-brainstormer | | | - "domain name
+edge-strategy-designer | edge-strategy-designer | Convert abstract edge concepts into strategy draft variants and optional exportable ticket YAMLs for edge-candidate-agent export/validation. | 
+editorial-burgundy-principles-template | editorial-burgundy-principles-template | | | - "editorial burgundy template
+enhance-prompt | enhance-prompt | | | - "enhance prompt
+error-recovery-loop | error-recovery-loop | Self-improving error detection, diagnosis, and fix cycles. The agent learns from failures, updates its internal model, and retries with corrected assumptions until success. | 
+fal-3d | fal-3d | | | - "fal 3d
+fal-generate | fal-generate | | | - "fal generate
+fal-image-edit | fal-image-edit | | | - "fal image edit
+fal-kling-o3 | fal-kling-o3 | | | - "fal kling
+fal-lip-sync | fal-lip-sync | | | - "lip sync
+fal-realtime | fal-realtime | | | - "fal realtime
+fal-restore | fal-restore | | | - "fal restore
+fal-train | fal-train | | | - "fal train
+fal-tryon | fal-tryon | | | - "virtual tryon
+fal-upscale | fal-upscale | | | - "fal upscale
+fal-video-edit | fal-video-edit | | | - "fal video edit
+fal-vision | fal-vision | | | - "fal vision
+faq-page | faq-page | | | - "faq
+field-notes-editorial-template | field-notes-editorial-template | | | - "field notes editorial template
+figma-code-connect-components | figma-code-connect-components | | | - "figma code connect
+figma-create-design-system-rules | figma-create-design-system-rules | | | - "figma rules
+figma-create-new-file | figma-create-new-file | | | - "figma new file
+figma-generate-design | figma-generate-design | | | - "figma generate design
+figma-generate-library | figma-generate-library | | | - "figma library
+figma-implement-design | figma-implement-design | | | - "figma to code
+figma-use | figma-use | | | - "figma use
+find-skills | find-skills | A brief description, shown to the model to help it understand when to use this skill | 
+flutter-animating-apps | flutter-animating-apps | | | - "flutter animation
+frame-data-chart-nyt | frame-data-chart-nyt | NYT-newsroom 排版 + 错峰揭示动画 + 编辑级图表 (折线/柱/范围带) | 
+frame-flowchart-sticky | frame-flowchart-sticky | SVG 曲线连接 + 便利贴节点 + 光标交互, 像白板 brainstorm | 
+frame-glitch-title | frame-glitch-title | 数字故障 / 像散偏移 / 数据腐败标题, 适合视频转场 / cyberpunk hero | 
+frame-light-leak-cinema | frame-light-leak-cinema | 胶片漏光 + 颗粒噪点 + 16:9 letterbox + 衬线大字, 电影感开场 / 章节卡 | 
+frame-liquid-bg-hero | frame-liquid-bg-hero | WebGL 风流体置换背景 + 顶部叠加金句, 适合视频片头 / landing hero / 海报 | 
+frame-logo-outro | frame-logo-outro | Logo 分块组装入场 + glow bloom + tagline 揭示, 适合视频片尾 / 品牌闭幕 | 
+frame-macos-notification | frame-macos-notification | 拟真 macOS 通知 banner + app icon + 标题正文, 适合 video overlay / 产品发布预告 | 
+framer-motion | framer-motion | Best practices and guidelines for using Framer Motion to create smooth, performant animations in React applications. | 
+frontend-design | frontend-design | | | - "frontend design
+frontend-design-guidelines | frontend-design-guidelines | Provides UI/UX design standards, component design patterns, accessibility requirements, and design system consistency for frontend development. | 
+frontend-dev | frontend-dev | | | - "frontend dev
+frontend-skill | frontend-skill | | | - "landing page
+frontend-slides | frontend-slides | | | - "html slides
+full-page-screenshot | full-page-screenshot | | | - "full page screenshot
+gif-sticker-maker | gif-sticker-maker | | | - "gif sticker
+git-workflow-automation | git-workflow-automation | Guides Git branching strategies, commit message conventions, PR workflows, merge strategies, and repository hygiene for team collaboration. | 
+gpt-taste | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing. | 
+gpt-tasteskill | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing. | 
+graphify | graphify | any input (code, docs, papers, images) → knowledge graph → clustered communities → HTML + JSON + audit report. Use when user asks any question about a codebase, project content, architecture, or file relationships — especially if graphify-out/ exists. Provides persistent graph with god nodes, community detection, and BFS/DFS query tools. | 
+gsap-core | gsap-core | | | - "gsap
+gsap-react | gsap-react | | | - "gsap react
+gsap-scrolltrigger | gsap-scrolltrigger | | | - "scrolltrigger
+gsap-timeline | gsap-timeline | | | - "gsap timeline
+hand-drawn-diagrams | hand-drawn-diagrams | | | - "excalidraw
+hatch-pet | hatch-pet | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly. | - "hatch a pet
+html-ppt-retro-quarterly-review | html-ppt-retro-quarterly-review | | | - "retro quarterly review
+image-enhancer | image-enhancer | | | - "enhance image
+image-to-code-skill | image-to-code | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop. | 
+imagegen | imagegen | | | - "generate image
+imagegen-frontend-mobile | imagegen-frontend-mobile | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, strong multi-screen consistency, controlled color palettes, non-generic creative direction, textured surfaces, image-led composition, tasteful custom iconography, and clean phone mockup framing. By default, screens should be shown inside a subtle premium iPhone or similar phone mockup with a visible frame, while the main focus stays on the app content itself. This skill generates images only. It does not write code. | 
+imagegen-frontend-web | imagegen-frontend-web | Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces composition variety (not always left-text / right-image), background-image freedom, varied CTAs, varied hero scales (giant / mid / mini minimalist), narrative concept spine, second-read moments, and a single consistent palette across all images. Optimized for landing pages, marketing sites, and product comps that developers or coding models can accurately recreate. | 
+imagen | imagen | | | - "gemini image
+impeccable | impeccable | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks. | 
+login-flow | login-flow | Mobile login and authentication flow screens | - login
+logo-creator | logo-creator | Create professional logos through an intelligent, iterative design process. Use this skill when the user wants to create a logo, icon, favicon, brand mark, wordmark, or any visual brand identity mark. Triggers on: 'create a logo', 'design a logo', 'make me a logo', 'logo for my brand', 'I need a logo', 'brand mark', 'wordmark', 'logomark', 'icon design', 'favicon'. This is NOT a one-shot image generator — it researches, strategizes, generates symbols with AI, visually inspects every output, then programmatically composes them with real Google Fonts typography into complete logo systems (logomark, wordmark, combination marks in multiple layouts). | 
+market-brief | market-brief | You are the **Market Intelligence Agent**. MoonshotX generates an automatic morning brief 25 minutes before market open. | 
+marketing-psychology | marketing-psychology | | | - "marketing psychology
+mcp-server-builder-guide | mcp-server-builder-guide | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to extend agent capabilities with internal APIs and services. | 
+memory-context-management | memory-context-management | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user preferences across sessions. | 
+minimalist-skill | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows. | 
+minimax-docx | minimax-docx | | | - "minimax docx
+minimax-pdf | minimax-pdf | | | - "minimax pdf
+mockup-device-3d | mockup-device-3d | iPhone + MacBook 仿 GLTF 静态展架, 屏幕内嵌真实 HTML 内容, 玻璃镜头折射, 360° 转盘构图 | 
+nanobanana-ppt | nanobanana-ppt | | | - "nanobanana ppt
+one-shot-prototyping | one-shot-prototyping | Rapid MVP generation from a single prompt. Validates ideas quickly with throwaway prototypes, wireframes, or working demos that can be discarded or promoted to production. | 
+output-skill | full-output-enforcement | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output. | 
+paywall-upgrade-cro | paywall-upgrade-cro | | | - "paywall
+pdf | pdf | | | - "pdf
+performance-optimization | performance-optimization | Provides patterns and practices for profiling, caching, lazy loading, bundle analysis, database query optimization, and frontend rendering performance. | 
+pixelbin-media | pixelbin-media | | | - "pixelbin
+plan-before-code | plan-before-code | Enforces planning, edge-case analysis, and design-before-implementation for all coding tasks to prevent costly rewrites and bugs. | 
+plan-design-review | plan-design-review | | | - "plan design review
+platform-design | platform-design | | | - "platform design
+playwright-testing | playwright-testing | Guides end-to-end testing with Playwright including test organization, page object models, visual regression, CI integration, and best practices for reliable browser automation. | 
+portfolio-manager | portfolio-manager | Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations. Use when user requests portfolio review, position analysis, risk assessment, performance evaluation, or rebalancing suggestions for their brokerage account. | 
+poster-hero | poster-hero | 竖版海报 / 朋友圈分享图, 强视觉冲击 | 
+ppt-keynote | ppt-keynote | 苹果 Keynote 级别幻灯片, 一屏一卡, 键盘左右切换 | 
+pptx | pptx | | | - "pptx
+pptx-generator | pptx-generator | | | - "pptx generator
+pptx-html-fidelity-audit | pptx-html-fidelity-audit | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content, missing italic/em, lost styling, off-rhythm spacing), and re-export with strict footer-rail + cursor-flow layout discipline. Use this skill whenever the user has a .pptx that was generated from an HTML slide deck and asks to compare/audit/verify/fix the export — including phrases like "compare ppt with html", "fidelity audit", "fix the pptx", "ppt is cut off", "footer overlap", "italic missing in pptx", "re-export the deck", "pptx-html-fidelity-audit", or any case where a python-pptx → HTML round-trip needs verification or repair. Also trigger when the user shows you a deck.html and a deck.pptx side by side and is debugging visual differences. | - "pptx fidelity
+pr-auto-review-fix | pr-auto-review-fix | Automates pull request review with intelligent suggestions, auto-fixes for safe issues, and comprehensive quality gates. Acts as a tireless reviewer that never misses a detail. | 
+proactive-auto-execution | proactive-auto-execution | Beast mode for aggressive autonomous execution. Auto-runs tests, auto-verifies changes, auto-deploys on green, and proactively completes sub-tasks without waiting for explicit permission. | 
+quant | quant | You are the **Quant Research Agent**. You research, design, backtest, and validate trading strategies using MoonshotX da | 
+quant-analyst | quant-analyst | quant-analyst workflow skill. Use this skill when the user needs Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage and the operator should preserve the upstream workflow, copied support files, and provenance before merging or handing off. | 
+quantitative-research | quantitative-research | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform hypotheses into edges. Use when "backtest, alpha, factor model, statistical arbitrage, quant research, systematic trading, mean reversion, momentum strategy, regime detection, walk forward, " mentioned. | 
+react-nextjs-best-practices | react-nextjs-best-practices | Enforces modern React and Next.js best practices including App Router, Server Components, caching strategies, and performance optimization. | 
+redesign-skill | redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS. | 
+regime | regime | You are the **CIO Agent** (Chief Investment Officer). You assess market conditions using MoonshotX's hybrid ensemble reg | 
+release-notes-one-pager | release-notes-one-pager | | | - "release notes
+remotion | remotion | | | - "remotion
+replicate | replicate | | | - "replicate
+resume-modern | resume-modern | 现代极简简历, A4 单页, 适合打印或导出 PDF | 
+review-trades | review-trades | You are the **Self-Improvement Agent**. MoonshotX has an automated review system that runs after every market close. You | 
+risk | risk | You are the **Risk Manager Agent**. You monitor portfolio risk using MoonshotX's regime-adaptive risk system. | 
+screenshot | screenshot | | | - "screenshot
+screenshots-marketing | screenshots-marketing | | | - "marketing screenshot
+security-review | security-review | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability prevention. | 
+self-improving-agent | self-improving-agent | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts, and improves effectiveness over time without manual tuning. | 
+sequential-thinking-workflow | sequential-thinking-workflow | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or implementing solutions. | 
+shadcn-ui | shadcn-ui | | | - "shadcn
+shader-dev | shader-dev | | | - "shader
+slack-gif-creator | slack-gif-creator | | | - "slack gif
+slides | slides | | | - "slides
+social-reddit-card | social-reddit-card | 拟真 Reddit 帖子卡 + 上下投票 + 评论数, 适合视频叠加 / 故事分享 | 
+social-spotify-card | social-spotify-card | Spotify Now Playing 风格卡: 专辑封面 + 进度条 + 播放控制, 适配视频叠加 / 个人主页 | 
+social-x-post-card | social-x-post-card | 拟真 X 推文卡片 + 互动数据 (likes/reposts/views), 适配视频叠加或图卡分享 | 
+soft-skill | high-end-visual-design | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic. | 
+sora | sora | | | - "sora
+speech | speech | | | - "openai speech
+stitch-loop | stitch-loop | | | - "stitch loop
+stitch-skill | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance. | 
+subagent-driven-development | subagent-driven-development | Orchestrates multiple sub-agents for parallel task execution. Delegates specialized work to focused agents while coordinating results, resolving conflicts, and maintaining consistency. | 
+swiftui-design | swiftui-design | | | - "swiftui design
+swing-book | swing-book | You manage the optional overnight macro ETF rotation book in MoonshotX. | 
+swiss-creative-mode-template | swiss-creative-mode-template | | | - "swiss creative mode template
+swiss-user-research-video-template | swiss-user-research-video-template | | | - "swiss user research template
+taste-skill | taste-skill | | | - "design taste
+technical-analyst | technical-analyst | This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs. Use this skill when the user provides chart images and requests technical analysis, trend identification, support/resistance levels, scenario planning, or probability assessments based purely on chart data without consideration of news or fundamental factors. | 
+testing-and-tdd | testing-and-tdd | Enforces Test-Driven Development (TDD) and systematic testing practices for all new features, bug fixes, and refactors. | 
+theme-factory | theme-factory | | | - "theme factory
+threejs | threejs | | | - "threejs
+trade | trade | You are the **Trader Agent**. MoonshotX is the autonomous execution backend running at `http://localhost:8000`. | 
+trading-signal | trading-signal | | | 
+typescript-best-practices | typescript-best-practices | Enforces strict TypeScript patterns including type safety, generics, discriminated unions, utility types, and strict compiler options for robust code. | 
+ui-skills | ui-skills | | | - "ui constraints
+ui-ux-pro-max | ui-ux-pro-max | | | - "ui ux patterns
+us-stock-analysis | us-stock-analysis | Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technical analysis (indicators, chart patterns, support/resistance), stock comparisons, and investment report generation. Use when user requests analysis of US stock tickers (e.g., "analyze AAPL", "compare TSLA vs NVDA", "give me a report on Microsoft"), evaluation of financial metrics, technical chart analysis, or investment recommendations for American stocks. | 
+venice-audio-music | venice-audio-music | | | - "venice music
+venice-audio-speech | venice-audio-speech | | | - "tts
+venice-image-edit | venice-image-edit | | | - "venice image edit
+venice-image-generate | venice-image-generate | | | - "venice image
+venice-video | venice-video | | | - "venice video
+vfx-text-cursor | vfx-text-cursor | 光标拖光 + 彩色像散射线 + 定向光斑, 适合视频片头逐字揭示金句 | 
+vibe-coding-fullstack | vibe-coding-fullstack | Enables one-shot fullstack application scaffolding from a single prompt. Zero-boilerplate setup, hot reload, opinionated defaults, and rapid prototype-to-production pipelines. | 
+video-downloader | video-downloader | | | - "download video
+video-hyperframes | video-hyperframes | Hyperframes / Remotion 兼容的连续帧动画, 可自动播放 | 
+web-artifacts-builder | web-artifacts-builder | | | - "web artifacts
+web-design-guidelines | web-design-guidelines | | | - "web design guidelines
+wpds | wpds | | | - "wpds
+youtube-clipper | youtube-clipper | | | - "youtube clip
+zero-boilerplate-setup | zero-boilerplate-setup | Eliminates repetitive project setup. Auto-configures linting, formatting, testing, CI/CD, TypeScript, Tailwind, and auth for any new project with sensible defaults. | 

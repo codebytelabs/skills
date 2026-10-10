@@ -1,0 +1,5 @@
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\videos\01_code_scroll.mp4'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\videos\02_forecast.mp4'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\videos\03_batch.mp4'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\videos\04_backtest.mp4'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\videos\05_ending.mp4'

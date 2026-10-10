@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kronos Financial Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Kronos Financial Analyzer</h1>
+    <nav class="tabs">
+        <button data-tab="register" class="tab-btn active">注册</button>
+        <button data-tab="predict" class="tab-btn" disabled>预测</button>
+        <button data-tab="keys" class="tab-btn" disabled>API Keys</button>
+    </nav>
+
+    <!-- 注册卡片 -->
+    <section id="register" class="card">
+      <h2>注册账号</h2>
+      <form id="register-form">
+        <input type="email" id="reg-email" placeholder="邮箱" required />
+        <input type="text" id="reg-name" placeholder="姓名" required />
+        <select id="reg-plan">
+          <option value="free">Free (q:100)</option>
+          <option value="basic">Basic (q:500)</option>
+>
+          <option value="pro">Pro (q:2000)</option>
+        </select>
+        <button type="submit">注册并创建 API Key</button>
+      </form>
+      <p id="reg-result"></p>
+    </section>
+
+    <!-- 预测卡片 -->
+    <section id="predict" class="card hidden">
+      <h2>市场预测</h2>
+      <form id="predict-form">
+        <select id="pred-asset" required>
+          <option value="">选择标的</option>
+          <option value="BTC-USD">Bitcoin (BTC-USD)</option>
+          <option value="ETH-USD">Ethereum (ETH-USD)</option>
+          <option value="AAPL">Apple (AAPL)</option>
+          <option value="NVDA">NVIDIA (NVDA)</option>
+          <option value="TSLA">Tesla (TSLA)</option>
+        </select>
+        <input type="number" id="pred-horizon" min="1" max="20" placeholder="预测期数 (1-20)" required />
+        <button type="submit">生成预测</button>
+      </form>
+      <div id="pred-output"></div>
+      <div id="chart-container"></div>
+    </section>
+
+    <!-- API Keys 卡片 -->
+    <section id="keys" class="card hidden">
+      <h2>我的 API Keys</h2>
+      <button id="create-key-btn">新建 API Key</button>
+      <table id="keys-table">
+        <thead>
+          <tr><th>Key</th><th>Plan</th><th>Created</th><th>操作</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

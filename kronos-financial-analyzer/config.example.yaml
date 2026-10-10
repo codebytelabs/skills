@@ -1,0 +1,77 @@
+# Kronos Financial Analyzer 配置文件示例
+# 保存为 ~/.config/kronos-analyzer/config.yaml
+
+model:
+  # 默认模型选择
+  default: "kronos-small"
+
+  # 模型缓存目录
+  cache_dir: "~/.cache/kronos_models"
+
+  # 运行设备: auto / cuda / cpu
+  device: "auto"
+
+  # 精度模式: auto / fp32 / fp16
+  precision: "auto"
+
+  # 上下文长度（历史K线数）
+  context_length: 512
+
+data:
+  # 默认数据源: yfinance / ccxt / akshare
+  default_source: "yfinance"
+
+  # 数据缓存目录
+  cache_dir: "~/.cache/kronos_data"
+
+  # 缓存过期天数
+  cache_expiry_days: 1
+
+  # 默认计算的技术指标
+  default_indicators:
+    - "SMA_20"
+    - "SMA_50"
+    - "RSI_14"
+    - "MACD"
+    - "BB_20_2"
+    - "ATR_14"
+
+prediction:
+  # 默认预测天数
+  default_horizon: 10
+
+  # 置信区间计算的采样次数（Monte Carlo）
+  confidence_samples: 100
+
+  # 采样温度（影响随机性）
+  temperature: 1.0
+
+  # top-k采样限制
+  top_k: 50
+
+trading:
+  # 默认初始资金
+  default_initial_capital: 10000.0
+
+  # 交易手续费率
+  default_commission: 0.001  # 0.1%
+
+  # 滑点
+  default_slippage: 0.0005  # 0.05%
+
+  # threshold策略的默认阈值
+  default_threshold: 0.02  # 2%
+
+  # 最大仓位比例
+  max_position_size: 1.0
+
+visualization:
+  # 主题: light / dark
+  default_theme: "light"
+
+  # 图表默认尺寸
+  default_width: 1200
+  default_height: 800
+
+  # 默认输出格式
+  default_format: "html"

@@ -1,0 +1,7 @@
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_00_05.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_05_14.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_14_21.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_21_28.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_28_36.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_36_42.m4a'
+file 'C:\Users\lenovo\.openclaw\workspace\kronos-financial-analyzer\docs\assets\audio\tts_42_45.m4a'

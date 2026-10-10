@@ -1,0 +1,36 @@
+# OKX API Configuration
+# IMPORTANT: Do NOT commit this file with real credentials!
+# Use environment variables instead (recommended).
+
+api:
+  key: ""           # Leave empty, set OKX_API_KEY env var
+  secret: ""        # Leave empty, set OKX_API_SECRET env var
+  passphrase: ""    # Leave empty, set OKX_API_PASSPHRASE env var
+
+websocket:
+  public_ws_url: "wss://ws.okx.com:8443/ws/v5/public"
+  private_ws_url: "wss://ws.okx.com:8443/ws/v5/private"
+  ping_interval: 20
+  reconnect_delay: 5
+
+prediction:
+  model: "kronos-real"
+  context_days: 90
+  prediction_horizon: 5
+  device: "cpu"
+  batch_size: 1
+
+symbols:
+  - "BTC/USDT"
+  - "ETH/USDT"
+
+intervals:
+  - "1h"
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+logging:
+  level: "INFO"
+  file: "logs/okx_realtime.log"

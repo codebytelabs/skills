@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **348 skills**
+> Total: **349 skills**
 
 ## How to Use This Index
 
@@ -18,6 +18,12 @@ At the start of any session, load this file to instantly find the right skill:
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
 | render-3d-router | `render-3d-router` | >- | 3d model, generate 3d, image to 3d, text to 3d, GLB, mesh, trellis, hunyuan, mes |
+
+## Agents (1)
+
+| Skill Name | Folder | Description | Trigger Phrases |
+|---|---|---|---|
+| claudecode | `claudecode` | >- | /claudecode", "claude code", "claudecode", "run with claude code", "delegate to  |
 
 ## Article (1)
 

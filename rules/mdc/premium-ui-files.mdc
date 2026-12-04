@@ -1,0 +1,30 @@
+---
+description: Auto-load premium-ui / anti-slop stack when editing UI source files (components, screens, styles)
+globs:
+  - "**/*.{tsx,jsx,vue,svelte,css,scss,sass,less}"
+  - "**/components/**"
+  - "**/ui/**"
+  - "**/app/**/*.{tsx,jsx,vue,svelte}"
+  - "**/pages/**/*.{tsx,jsx,vue,svelte,js,ts}"
+  - "**/views/**"
+  - "**/screens/**"
+  - "**/styles/**"
+  - "**/*View*.swift"
+  - "**/*Screen*.swift"
+  - "**/*UI*.swift"
+  - "**/tailwind.config.*"
+  - "**/globals.css"
+  - "**/*.module.css"
+alwaysApply: false
+---
+
+# Premium UI — file context
+
+These files are **UI surfaces**. Before editing them for visual/UX changes:
+
+1. Follow `anti-ai-slop-ui` + read `~/skills/premium-ui/SKILL.md` (Design Thesis if none yet for this surface).
+2. Stack specialists from `~/skills/AWARD_UI.md` (max 3): e.g. `frontend-design` / `impeccable` / `ui-ux-pro-max` / `taste-skill` / `swiftui-design`+`apple-hig`.
+3. Do not default to purple shadcn / Inter-only / card-grid templates.
+4. After meaningful visual change: browser smoke or Simulator when available.
+
+Skip only: `skip design gate`, or a pure non-visual logic fix inside a UI file (state/API only) — still avoid introducing slop styles.

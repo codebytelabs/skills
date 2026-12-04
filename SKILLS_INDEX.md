@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **349 skills**
+> Total: **365 skills**
 
 ## How to Use This Index
 
@@ -176,7 +176,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (286)
+## General (302)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -191,6 +191,7 @@ At the start of any session, load this file to instantly find the right skill:
 | ai-music-album | `ai-music-album` | \| | - "ai music |
 | algorithmic-art | `algorithmic-art` | \| | - "algorithmic art |
 | api-and-interface-design | `api-and-interface-design` | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr |  |
+| api-design | `api-design` | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an |  |
 | api-documentation | `api-documentation` | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples  |  |
 | apple-hig | `apple-hig` | \| | - "apple hig |
 | artifacts-builder | `artifacts-builder` | \| | - "artifacts builder |
@@ -198,7 +199,9 @@ At the start of any session, load this file to instantly find the right skill:
 | auto-fable-composer | `auto-fable-composer` | >- |  |
 | auto-opus-composer | `auto-opus-composer` | >- |  |
 | auto-refactor-agent | `auto-refactor-agent` | Aggressively modernizes, cleans, and refactors codebases. Auto-detects dead code, outdated patterns, tech debt, and appl |  |
+| autonomous-loops | `autonomous-loops` | Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent |  |
 | autoplan | `autoplan` | Auto-review pipeline — reads the full CEO, design, eng, and DX review skills from disk and runs them sequentially with a | - run all reviews |
+| backend-patterns | `backend-patterns` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a |  |
 | backtest-expert | `backtest-expert` | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or valid |  |
 | backtesting-trading-strategies | `backtesting-trading-strategies` | Backtest crypto and traditional trading strategies against historical |  |
 | brainstorming | `brainstorming` | \| | - "brainstorm |
@@ -228,6 +231,7 @@ At the start of any session, load this file to instantly find the right skill:
 | comps-analysis | `comps-analysis` | \| | - "/comps |
 | context-engineering | `context-engineering` | Optimizes context window usage through smart loading, compression, masking, and caching. Prevents lost-in-the-middle deg |  |
 | copywriting | `copywriting` | \| | - "copywriting |
+| cost-aware-llm-pipeline | `cost-aware-llm-pipeline` | Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and promp |  |
 | creative-director | `creative-director` | \| | - "creative director |
 | crypto-bd-agent | `crypto-bd-agent` | Production-tested patterns for building AI agents that autonomously discover, > evaluate, and acquire token listings for |  |
 | crypto-com-app | `crypto-com-app` | Execute crypto trades (buy, sell, swap, exchange), manage cash deposits and withdrawals, and query account balances, mar |  |
@@ -262,6 +266,7 @@ At the start of any session, load this file to instantly find the right skill:
 | editorial-burgundy-principles-template | `editorial-burgundy-principles-template` | \| | - "editorial burgundy template |
 | enhance-prompt | `enhance-prompt` | \| | - "enhance prompt |
 | error-recovery-loop | `error-recovery-loop` | Self-improving error detection, diagnosis, and fix cycles. The agent learns from failures, updates its internal model, a |  |
+| eval-harness | `eval-harness` | Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, g |  |
 | fable-5-habits | `fable-5-habits` | >- | fable habits, fable 5 habits, MCP silent, prose not bullets, admit mistake, arti |
 | fable5-composer-fast | `fable5-composer-fast` | >- |  |
 | fal-3d | `fal-3d` | >- | - fal 3d |
@@ -292,6 +297,7 @@ At the start of any session, load this file to instantly find the right skill:
 | frontend-design | `frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthe |  |
 | frontend-design-guidelines | `frontend-design-guidelines` | Provides UI/UX design standards, component design patterns, accessibility requirements, and design system consistency fo |  |
 | frontend-dev | `frontend-dev` | \| | - "frontend dev |
+| frontend-patterns | `frontend-patterns` | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use |  |
 | frontend-skill | `frontend-skill` | \| | - "landing page |
 | frontend-slides | `frontend-slides` | \| | - "html slides |
 | frontend-ui-engineering | `frontend-ui-engineering` | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages,  |  |
@@ -344,6 +350,7 @@ At the start of any session, load this file to instantly find the right skill:
 | incremental-implementation | `incremental-implementation` | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when yo |  |
 | industrial-brutalist-ui | `industrial-brutalist-ui` | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type sc |  |
 | interview-me | `interview-me` | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at |  |
+| iterative-retrieval | `iterative-retrieval` | Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks th |  |
 | kimi-k3-max-grok45-fast | `kimi-k3-max-grok45-fast` | >- |  |
 | land-and-deploy | `land-and-deploy` | Land and deploy workflow. (gstack) | - merge and deploy |
 | login-flow | `login-flow` | Mobile login and authentication flow screens | - login |
@@ -370,6 +377,7 @@ At the start of any session, load this file to instantly find the right skill:
 | performance-optimization | `performance-optimization` | Provides patterns and practices for profiling, caching, lazy loading, bundle analysis, database query optimization, and  |  |
 | pixelbin-media | `pixelbin-media` | \| | - "pixelbin |
 | plan-before-code | `plan-before-code` | Enforces planning, edge-case analysis, and design-before-implementation for all coding tasks to prevent costly rewrites  |  |
+| plan-canvas | `plan-canvas` | Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or reque |  |
 | plan-ceo-review | `plan-ceo-review` | CEO/founder-mode plan review. (gstack) | - think bigger |
 | plan-design-review | `plan-design-review` | \| | - "plan design review |
 | plan-eng-review | `plan-eng-review` | Eng manager-mode plan review. (gstack) | - review architecture |
@@ -378,6 +386,7 @@ At the start of any session, load this file to instantly find the right skill:
 | playwright-testing | `playwright-testing` | Guides end-to-end testing with Playwright including test organization, page object models, visual regression, CI integra |  |
 | ponytail | `ponytail` | >- | ponytail, yagni, minimal code, one line, lazy senior, stop over-engineering |
 | portfolio-manager | `portfolio-manager` | Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset |  |
+| postgres-patterns | `postgres-patterns` | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pract |  |
 | pptx | `pptx` | \| | - "pptx |
 | pptx-generator | `pptx-generator` | \| | - "pptx generator |
 | pptx-html-fidelity-audit | `pptx-html-fidelity-audit` | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content | - "pptx fidelity |
@@ -386,6 +395,8 @@ At the start of any session, load this file to instantly find the right skill:
 | proactive-auto-execution | `proactive-auto-execution` | Beast mode for aggressive autonomous execution. Auto-runs tests, auto-verifies changes, auto-deploys on green, and proac |  |
 | product-factory-router | `product-factory-router` | >- | product factory, ship product, hands-off, idea to production, build entire app |
 | pxpipe | `pxpipe` | >- | pxpipe, pxpipe proxy, image context, anthropic proxy, fable token savings |
+| python-patterns | `python-patterns` | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python |  |
+| python-testing | `python-testing` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.  |  |
 | quant | `quant` | You are the **Quant Research Agent**. You research, design, backtest, and validate trading strategies using MoonshotX da |  |
 | quantitative-research | `quantitative-research` | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform |  |
 | ralph-loop | `ralph-loop` | Ralph Wiggum-inspired automation loop for specification-driven development. Orchestrates task implementation, review, cl |  |
@@ -404,8 +415,10 @@ At the start of any session, load this file to instantly find the right skill:
 | ron-draper | `ron-draper` | >- |  |
 | screenshot | `screenshot` | \| | - "screenshot |
 | screenshots-marketing | `screenshots-marketing` | \| | - "marketing screenshot |
+| search-first | `search-first` | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing cust |  |
 | security-and-hardening | `security-and-hardening` | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integratio |  |
 | security-review | `security-review` | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr |  |
+| security-scan | `security-scan` | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  |  |
 | self-improving-agent | `self-improving-agent` | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts |  |
 | sequential-thinking-workflow | `sequential-thinking-workflow` | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or |  |
 | serve-sim | `serve-sim` | Control and stream a running iOS, iPad, or Apple Watch Simulator with npx serve-sim. Use for simulator preview, taps, ge |  |
@@ -426,12 +439,14 @@ At the start of any session, load this file to instantly find the right skill:
 | stitch-design-taste | `stitch-design-taste` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene |  |
 | stitch-loop | `stitch-loop` | \| | - "stitch loop |
 | stitch-design-taste | `stitch-skill` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene |  |
+| strategic-compact | `strategic-compact` | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary au |  |
 | subagent-driven-development | `subagent-driven-development` | Orchestrates multiple sub-agents for parallel task execution. Delegates specialized work to focused agents while coordin |  |
 | swiftui-design | `swiftui-design` | \| | - "swiftui design |
 | swing-book | `swing-book` | You manage the optional overnight macro ETF rotation book in MoonshotX. |  |
 | swiss-creative-mode-template | `swiss-creative-mode-template` | \| | - "swiss creative mode template |
 | swiss-user-research-video-template | `swiss-user-research-video-template` | \| | - "swiss user research template |
 | taste-skill | `taste-skill` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig |  |
+| tdd-workflow | `tdd-workflow` | Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, the |  |
 | technical-analyst | `technical-analyst` | This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs |  |
 | test-driven-development | `test-driven-development` | Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you n |  |
 | testing-and-tdd | `testing-and-tdd` | Enforces Test-Driven Development (TDD) and systematic testing practices for all new features, bug fixes, and refactors. |  |
@@ -459,6 +474,7 @@ At the start of any session, load this file to instantly find the right skill:
 | venice-image-edit | `venice-image-edit` | \| | - "venice image edit |
 | venice-image-generate | `venice-image-generate` | \| | - "venice image |
 | venice-video | `venice-video` | \| | - "venice video |
+| verification-loop | `verification-loop` | Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security gr |  |
 | vibe-coding-fullstack | `vibe-coding-fullstack` | Enables one-shot fullstack application scaffolding from a single prompt. Zero-boilerplate setup, hot reload, opinionated |  |
 | video-downloader | `video-downloader` | \| | - "download video |
 | web-artifacts-builder | `web-artifacts-builder` | \| | - "web artifacts |

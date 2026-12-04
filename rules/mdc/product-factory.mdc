@@ -1,0 +1,32 @@
+---
+description: Auto-invoke product-factory on new app / full-product ideas — research→build FE+BE→QA→ship without waiting for /ship-product
+alwaysApply: true
+---
+
+# Product Factory (always on)
+
+When intent is to **create or fully deliver** a product/app, run `product-factory` **without** waiting for `/ship-product`.
+
+## Triggers (any one — be aggressive)
+
+- build an app / SaaS / product / platform / MVP
+- “from idea”, “hands-off”, “ship the whole thing”, “end to end”, “full stack”
+- greenfield: new repo or empty app with FE+BE / auth / data
+- pasted product brief / PRD-like idea expecting implementation + testing
+- “make me a … that …” with multi-feature scope
+- Explicit: `/ship-product`, `/product-factory`
+
+## Skip only when
+
+- Single-file tweak, typo, docs-only Q&A, pure design critique
+- User: `skip factory` / `no factory` / `just this file`
+- User already locked a different single-phase command *and* scope is not a full product
+
+## Action
+
+1. `[Skill: product-factory | mode: hands-off]` (or `ask-once` if requested)
+2. Read `~/skills/product-factory/SKILL.md` — run phases
+3. Drive browser/sim yourself; MCP search/docs without asking
+4. Close with DoD; only then “product developed” (MVP)
+
+Default **hands-off** (overrides plan-before-code wait). See `PRODUCT_FACTORY.md`.

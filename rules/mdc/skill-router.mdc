@@ -1,0 +1,86 @@
+---
+description: Mandatory skill routing — auto-dispatch + read matching SKILL.md before improvising
+alwaysApply: true
+---
+
+# Skill Router (mandatory)
+
+## Every turn (order)
+
+1. **Opt-outs** — honor `skip factory` / `skip sim` / `no factory` / `skip design gate` / `skip brand` / `normal mode` / `stop caveman`.
+2. **Auto-dispatch** — follow `auto-skill-dispatch.mdc` (keyword → skill). **Read matched `SKILL.md` before acting.**
+3. **Session defaults** — graphify + caveman lite + ponytail (`token-efficiency.mdc`).
+4. **MCP first** — live MCP before writing a script the user must run (`vibe-coding-standards`).
+5. **CORE_SKILLS** — if dispatch missed, consult `~/skills/CORE_SKILLS.md` then read the skill.
+6. **Announce** — `[Skill: name]` for non-default skills.
+7. **No skip** — do not hand-roll an installed skill’s workflow.
+
+Do **not** load `SKILLS_INDEX.md` / `llms.txt` wholesale. Lookup only after CORE_SKILLS misses.
+
+Slash commands remain available but are **not required** when signals match.
+
+---
+
+## Session defaults (automatic)
+
+| Default | Rule | Behavior |
+|---------|------|----------|
+| **Auto skill dispatch** | `auto-skill-dispatch.mdc` | Classify → read skill → execute |
+| **Graphify** | `graphify.mdc` | Report/wiki once; `graphify update .` after significant edits |
+| **Caveman lite** | `caveman-default.mdc` | Terse prose; off on normal mode / security / destructive |
+| **Ponytail + context** | `token-efficiency.mdc` | YAGNI code; grep/chunk |
+| **iOS sim** | `ios-sim-auto.mdc` | iOS work → serve-sim testing |
+| **Product factory** | `product-factory.mdc` | Full-product idea → hands-off pipeline |
+| **Anti AI-slop UI** | `anti-ai-slop-ui.mdc` + `premium-ui-files.mdc` | Chat intent **or** UI file globs → `premium-ui` thesis |
+
+---
+
+## Fast trigger table (auto — no slash needed)
+
+| Signals | Skill(s) |
+|---------|----------|
+| `/unlazy` / tree N / don’t stop until done / half-done work | `unlazy` (GATES.md + checks; not one-liners) |
+| New app / SaaS / build whole product / hands-off | `product-factory` (+ `brand-factory` if name unset) |
+| Brand name / brand kit / domain / logo / brand identity / brand audit / rebrand | `brand-factory` → `brand-naming` → `brand-identity` (measured logo/type/palette) → `brand-guidelines`; existing brand gap → `ron-draper` + `brand-audit`; refresh → `rebranding` |
+| Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` |
+| iOS / SwiftUI / Xcode / Expo iOS | `premium-ui` → `swiftui-design`+`apple-hig` → `ios-sim-auto`→`serve-sim` |
+| Humanize / AI detector / Turnitin / `style:` `tone:` | `humanizer-router`→`humanizer` |
+| Research / compare / unknown API / deep dive | `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
+| Twitter/Reddit/YT/XHS/social “what people say” | `agent-reach` (eyes); stack **`watch`** for video URLs needing on-screen analysis |
+| `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
+| `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
+| Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
+| 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
+| Fiction / novel / chapter | `fiction-router` |
+| Reverse engineer / decompile / disassemble / binary / ASAR / APK / IPA / shipped app / `rea` | `reverse-engineer-anything` |
+| Grill plan / stress-test requirements / domain model / GLOSSARY.md / ADR | `grill-with-docs` + `domain-modeling` |
+| Break into tickets / tracer bullets / vertical slices / task graph | `to-tickets` (execute: `implement-spec`) |
+| Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |
+| Session handoff / compact conversation for next agent | `handoff` |
+| Financial analysis / hedge fund / portfolio / DCF / comps / earnings / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, fund admin) |
+| Charts / crypto / whales / Kronos / trading | Trading rows in `CORE_SKILLS.md` |
+| TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
+| Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
+| Search existing tools before coding / subagent context | `search-first` · `iterative-retrieval` · `strategic-compact` |
+| Agent/MCP/hooks security audit / AgentShield | `security-scan` |
+| Delegate task to local Claude Code CLI (FreeLLM) | `claudecode` (`/claudecode`) |
+| Deploy / ship / launch | `shipping-and-launch` + `deployment-workflow` |
+| Large multi-model build (user names automode) | `/auto-fable-composer`, `/opus48-max-composer-fast`, `/opus5-xhigh-grok45-fast`, `/kimi-k3-max-grok45-fast`, `/gpt55-xhigh-composer-fast`, … |
+| Any code edit | `ponytail` ladder |
+
+---
+
+## Domain manifests
+
+| Domain | Manifest |
+|--------|----------|
+| Token / context | `TOKEN_SKILLS.md` |
+| Film | `FILM_SKILLS.md` |
+| Fiction | `FICTION_SKILLS.md` |
+| Humanizer | `HUMANIZER_SKILLS.md` |
+| Frontier habits | `FRONTIER_HABITS.md` |
+| Product factory | `PRODUCT_FACTORY.md` |
+| iOS sim | `IOS_SIM_SKILLS.md` |
+| Award / anti-slop UI | `AWARD_UI.md` |
+| Brand / naming / kit | `BRAND_FACTORY.md` |
+| Full table | `CORE_SKILLS.md` |

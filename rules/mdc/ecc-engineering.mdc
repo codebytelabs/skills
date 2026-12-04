@@ -1,0 +1,27 @@
+---
+description: ECC engineering discipline — plan -> TDD -> fresh-context review -> verification-loop -> strategic-compact (auto across harnesses)
+alwaysApply: true
+---
+
+# ECC Engineering Loop (always on)
+
+Apply this loop to non-trivial engineering work (features, bug fixes, refactors) — do not wait for slash commands:
+
+```text
+search-first -> plan -> RED test -> GREEN code -> fresh-context review -> verification-loop -> memory_save
+```
+
+| Phase | Trigger / When | Skill / Workflow |
+|---|---|---|
+| **Research first** | Adding integration, dependency, or non-trivial utility | `search-first` — check repo, PyPI/npm, skills, MCP before inventing |
+| **TDD (RED → GREEN)** | New feature, bug fix, or refactor (`tdd` / `pytest` / tests) | `tdd-workflow` (+ `python-testing` for Python) — failing test before fix |
+| **Stack idioms** | Python code (`.py`) or backend/API/Postgres work | `python-patterns`, `backend-patterns`, `api-design`, `postgres-patterns` |
+| **Fresh-context review** | After meaningful code changes | Subagent / `/code-review` / `/python-review` / `/claudecode` in clean context |
+| **Final verification** | Before claiming "done", committing, or opening PR | `verification-loop` (`/verify`) — build, types, lint, tests, security grep, diff |
+| **Context hygiene** | Long multi-phase sessions or subagent retrieval | `strategic-compact` (compact at phase boundaries) · `iterative-retrieval` |
+| **Security audit** | Touching `~/.claude`, hooks, MCPs, permissions, secrets | `security-scan` (AgentShield) |
+
+## Cross-harness delegation
+
+- When in **Antigravity, Cursor, Windsurf, or VS Code** and you need a second-opinion fresh-context review, parallel audit, or Claude Code-native workflow, invoke `claudecode` (`/claudecode`) backed by local `claude` CLI + FreeLLMAPI (`http://localhost:3001`).
+- Keep **one** memory layer (`agentmemory` MCP/hooks) — do not stack duplicate memory hooks.

@@ -1,73 +1,114 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Symlinked to: ~/.codeium/windsurf/skills | ~/ClaudeCode/.claude/skills
-
-Total skills: 204
+Total skills: 365
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
 8-bit-orbit-video-template | 8-bit-orbit-video-template | | | - "hyperframes video template
-accessibility-a11y | accessibility-a11y | Enforces WCAG 2.1 AA compliance, keyboard navigation, screen reader support, focus management, and inclusive design patterns for all frontend code. | 
+accessibility-a11y | accessibility-a11y | Enforces WCAG 2.1 AA compliance, keyboard navigation, screen reader support, focus management, and inclusive design patt | 
 ad-creative | ad-creative | | | - "ad creative
+addy-context-engineering | addy-context-engineering | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching betwe | 
+addy-performance-optimization | addy-performance-optimization | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements ex | 
 after-hours-editorial-template | after-hours-editorial-template | | | - "after hours editorial template
 agent-browser | agent-browser | | | - "browser
+agent-reach-skill | agent-reach | > | - twitter / 推特 / x.com / tweet
 ai-music-album | ai-music-album | | | - "ai music
 algorithmic-art | algorithmic-art | | | - "algorithmic art
-api-documentation | api-documentation | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples for every endpoint and public function. | 
+api-and-interface-design | api-and-interface-design | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr | 
+api-design | api-design | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an | 
+api-documentation | api-documentation | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples  | 
 apple-hig | apple-hig | | | - "apple hig
-article-magazine | article-magazine | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML essay. | 
+article-magazine | article-magazine | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML es | 
 artifacts-builder | artifacts-builder | | | - "artifacts builder
-auto-refactor-agent | auto-refactor-agent | Aggressively modernizes, cleans, and refactors codebases. Auto-detects dead code, outdated patterns, tech debt, and applies safe, incremental transformations with verification. | 
-backtest-expert | backtest-expert | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or validating quantitative trading strategies. Covers "beating ideas to death" methodology, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest results. Applicable when user asks about backtesting, strategy validation, robustness testing, avoiding overfitting, or systematic trading development. | 
+auto-composer | auto-composer | >- | 
+auto-fable-composer | auto-fable-composer | >- | 
+auto-opus-composer | auto-opus-composer | >- | 
+auto-refactor-agent | auto-refactor-agent | Aggressively modernizes, cleans, and refactors codebases. Auto-detects dead code, outdated patterns, tech debt, and appl | 
+autonomous-loops | autonomous-loops | Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent | 
+autoplan | autoplan | Auto-review pipeline — reads the full CEO, design, eng, and DX review skills from disk and runs them sequentially with a | - run all reviews
+backend-patterns | backend-patterns | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a | 
+backtest-expert | backtest-expert | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or valid | 
 backtesting-trading-strategies | backtesting-trading-strategies | Backtest crypto and traditional trading strategies against historical | 
 brainstorming | brainstorming | | | - "brainstorm
-brand-guidelines | brand-guidelines | | | - "brand guidelines
-brandkit | brandkit | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized for intentional logo concepting, refined composition, sparse typography, strong symbolic meaning, premium mockups, art-directed imagery, and flexible grid layouts. | 
-brutalist-skill | industrial-brutalist-ui | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints. | 
+brand-audit | brand-audit | Audit an existing brand identity for consistency, contrast, modern standards, and alignment with audience expectations. | - "brand audit
+brand-context | brand-context | Foundation skill that captures and stores core brand context — identity, audience, positioning, values, and voice. Use w | 
+brand-factory | brand-factory | >- | brand factory, brand name, product naming, startup name, brand kit, brand identi
+brand-guidelines | brand-guidelines | >- | brand guidelines, BRAND.md, visual identity, brand tokens, style guide, brand vo
+brand-identity | brand-identity | >- | - "brand identity
+brand-naming | brand-naming | >- | brand naming, product name, startup name, company name, rename product, brandabl
+brand-positioning | brand-positioning | Define and sharpen a brand's market positioning — where it sits relative to competitors, what it owns, and how it differ | 
+brand-voice | brand-voice | Define a brand's verbal identity — tone, voice, writing style, vocabulary, and messaging rules. Use when the user says " | 
+brandkit | brandkit | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, an | 
+browser-testing-with-devtools | browser-testing-with-devtools | Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when | 
+brutalist-skill | industrial-brutalist-ui | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type sc | 
+cad-render | cad-render | | | 
 canvas-design | canvas-design | | | - "canvas design
 card-twitter | card-twitter | 推特金句 / 数据卡, 适合配推文 | 
 card-xiaohongshu | card-xiaohongshu | 小红书风格知识卡片, 多张联排可滑动浏览 | 
 caveman | caveman | > | 
 caveman-commit | caveman-commit | > | 
 caveman-review | caveman-review | > | 
-ci-cd-pipeline | ci-cd-pipeline | Guides CI/CD pipeline configuration with GitHub Actions, testing gates, build optimization, security scanning, and automated deployment practices. | 
-code-review-guidelines | code-review-guidelines | Provides comprehensive code review guidelines to enforce quality, security, performance, and maintainability in every code change. | 
+ci-cd-and-automation | ci-cd-and-automation | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to au | 
+ci-cd-pipeline | ci-cd-pipeline | Guides CI/CD pipeline configuration with GitHub Actions, testing gates, build optimization, security scanning, and autom | 
+claudecode | claudecode | >- | /claudecode", "claude code", "claudecode", "run with claude code", "delegate to 
+code-review-and-quality | code-review-and-quality | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another age | 
+code-review-guidelines | code-review-guidelines | Provides comprehensive code review guidelines to enforce quality, security, performance, and maintainability in every co | 
+code-simplification | code-simplification | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is | 
+codebase-design | codebase-design | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find de | - "codebase design
 color-expert | color-expert | | | - "color theory
 competitive-ads-extractor | competitive-ads-extractor | | | - "competitive ads
+competitor-branding | competitor-branding | Map competitor brand landscapes: color territory, typographic tone, naming patterns, and whitespace to claim. | - "competitor branding
 compress | compress | > | 
-context-engineering | context-engineering | Optimizes context window usage through smart loading, compression, masking, and caching. Prevents lost-in-the-middle degradation and ensures the most relevant information is always in scope. | 
+comps-analysis | comps-analysis | | | - "/comps
+context-engineering | context-engineering | Optimizes context window usage through smart loading, compression, masking, and caching. Prevents lost-in-the-middle deg | 
 copywriting | copywriting | | | - "copywriting
+cost-aware-llm-pipeline | cost-aware-llm-pipeline | Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and promp | 
 creative-director | creative-director | | | - "creative director
-crypto-bd-agent | crypto-bd-agent | Production-tested patterns for building AI agents that autonomously discover, > evaluate, and acquire token listings for cryptocurrency exchanges. | 
-crypto-com-app | crypto-com-app | Execute crypto trades (buy, sell, swap, exchange), manage cash deposits and withdrawals, and query account balances, market prices, and transaction history via the Crypto.com APP API. View weekly trading limits, portfolio positions, bank accounts, and payment networks. Use when the user wants to trade cryptocurrency, deposit or withdraw cash, check bank account details, view deposit instructions, or manage fiat wallet operations. Supports BTC, ETH, CRO, and 200+ tokens across fiat and crypto wallets. | 
-crypto-com-exchange | crypto-com-exchange | Crypto.com Exchange Spot request using the Crypto.com Exchange API. Authentication requires API key and secret key. Supports production and UAT sandbox. | 
+crypto-bd-agent | crypto-bd-agent | Production-tested patterns for building AI agents that autonomously discover, > evaluate, and acquire token listings for | 
+crypto-com-app | crypto-com-app | Execute crypto trades (buy, sell, swap, exchange), manage cash deposits and withdrawals, and query account balances, mar | 
+crypto-com-exchange | crypto-com-exchange | Crypto.com Exchange Spot request using the Crypto.com Exchange API. Authentication requires API key and secret key. Supp | 
 crypto-market-rank | crypto-market-rank | | | 
-ctf-crypto | ctf-crypto | Provides cryptography attack techniques for CTF challenges. Use when attacking encryption, hashing, signatures, ZKP, PRNG, or mathematical crypto problems involving RSA, AES, ECC, lattices, LWE, CVP, number theory, Coppersmith, Pollard, Wiener, padding oracle, GCM, key derivation, or stream/block cipher weaknesses. | 
+ctf-crypto | ctf-crypto | Provides cryptography attack techniques for CTF challenges. Use when attacking encryption, hashing, signatures, ZKP, PRN | 
 d3-visualization | d3-visualization | | | - "d3
 data-report | data-report | 把 CSV/Excel/JSON 数据转成漂亮的可视化报告页 | 
-database-design-patterns | database-design-patterns | Guides relational and NoSQL database schema design, indexing strategies, query optimization, normalization, and migration best practices. | 
-debugging-systematic | debugging-systematic | Enforces a systematic, evidence-based debugging methodology to identify root causes quickly and avoid symptom-chasing or over-engineered fixes. | 
+database-design-patterns | database-design-patterns | Guides relational and NoSQL database schema design, indexing strategies, query optimization, normalization, and migratio | 
+dcf-model | dcf-model | Real DCF (Discounted Cash Flow) model creation for equity valuation. Retrieves financial data from SEC filings and analy | - "/dcf
+debugging-and-error-recovery | debugging-and-error-recovery | Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you e | 
+debugging-systematic | debugging-systematic | Enforces a systematic, evidence-based debugging methodology to identify root causes quickly and avoid symptom-chasing or | 
 deck-guizang-editorial | deck-guizang-editorial | 电子杂志 × 电子墨水; 10 个版面 + 5 套调色板 (墨水/靛蓝瓷/森林墨/牛皮纸/沙丘) | 
 deck-open-slide-canvas | deck-open-slide-canvas | 锁死 1920×1080 画布, React 组件级自由组合, 不绑模板 | 
 deck-swiss-international | deck-swiss-international | 16 列网格 + 单一饱和 accent + 22 个锁死版面 (Klein Blue / Lemon / Mint / Safety Orange) | 
-deep-research-agent | deep-research-agent | Autonomous multi-step research using web search, documentation reading, and synthesis. Capable of deep-diving into any topic, comparing sources, and producing comprehensive research reports. | 
-deployment-workflow | deployment-workflow | Guides safe, repeatable deployment processes with pre-deployment checks, environment verification, and rollback procedures. | 
+deep-research-agent | deep-research-agent | Autonomous multi-step research using web search, documentation reading, and synthesis. Capable of deep-diving into any t | 
+deployment-workflow | deployment-workflow | Guides safe, repeatable deployment processes with pre-deployment checks, environment verification, and rollback procedur | 
+deprecation-and-migration | deprecation-and-migration | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one i | 
 design-brief | design-brief | | | - "design brief
 design-consultation | design-consultation | | | - "design consultation
 design-md | design-md | | | - "design.md
 design-review | design-review | | | - "design review
+design-router | design-router | >- | ui design", "ux design", "design router", "ios app design", "saas ui", "landing 
+design-taste-frontend | taste-skill | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig | 
+design-taste-frontend-v1 | design-taste-frontend-v1 | The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-tast | 
 digits-fintech-swiss-template | digits-fintech-swiss-template | | | - "swiss fintech template
 doc | doc | | | - "openai doc
 doc-kami-parchment | doc-kami-parchment | 暖羊皮纸底 (#f5f4ed) + 墨蓝单色 accent (#1B365D) + 单一衬线字体, 编辑级排印 | 
-docker-devops | docker-devops | Guides Docker containerization, multi-stage builds, Docker Compose orchestration, CI/CD integration, and DevOps best practices for development and production. | 
+docker-devops | docker-devops | Guides Docker containerization, multi-stage builds, Docker Compose orchestration, CI/CD integration, and DevOps best pra | 
+documentation-and-adrs | documentation-and-adrs | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, o | 
 docx | docx | | | - "docx
-domain-name-brainstormer | domain-name-brainstormer | | | - "domain name
-edge-strategy-designer | edge-strategy-designer | Convert abstract edge concepts into strategy draft variants and optional exportable ticket YAMLs for edge-candidate-agent export/validation. | 
+domain-modeling | domain-modeling | Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md,  | - "domain model
+domain-name-brainstormer | domain-name-brainstormer | >- | domain name, domain check, domain available, tld check, is .com free, startup do
+doubt-driven-development | doubt-driven-development | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters | 
+e2e-tester | e2e-tester | > | 
+earnings-analysis | earnings-analysis | Create professional equity research earnings update reports (8-12 pages, 3,000-5,000 words) analyzing quarterly results  | - "/earnings
+economical-intelligence | economical-intelligence | >- | 
+edge-strategy-designer | edge-strategy-designer | Convert abstract edge concepts into strategy draft variants and optional exportable ticket YAMLs for edge-candidate-agen | 
 editorial-burgundy-principles-template | editorial-burgundy-principles-template | | | - "editorial burgundy template
 enhance-prompt | enhance-prompt | | | - "enhance prompt
-error-recovery-loop | error-recovery-loop | Self-improving error detection, diagnosis, and fix cycles. The agent learns from failures, updates its internal model, and retries with corrected assumptions until success. | 
-fal-3d | fal-3d | | | - "fal 3d
+error-recovery-loop | error-recovery-loop | Self-improving error detection, diagnosis, and fix cycles. The agent learns from failures, updates its internal model, a | 
+eval-harness | eval-harness | Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, g | 
+fable-5-habits | fable-5-habits | >- | fable habits, fable 5 habits, MCP silent, prose not bullets, admit mistake, arti
+fable5-composer-fast | fable5-composer-fast | >- | 
+fal-3d | fal-3d | >- | - fal 3d
 fal-generate | fal-generate | | | - "fal generate
 fal-image-edit | fal-image-edit | | | - "fal image edit
 fal-kling-o3 | fal-kling-o3 | | | - "fal kling
@@ -80,6 +121,9 @@ fal-upscale | fal-upscale | | | - "fal upscale
 fal-video-edit | fal-video-edit | | | - "fal video edit
 fal-vision | fal-vision | | | - "fal vision
 faq-page | faq-page | | | - "faq
+fiction-critic | fiction-critic | >- | fiction critic, critique my story, adversarial fiction, eq-bench, AI slop fictio
+fiction-router | fiction-router | >- | fiction router, write fiction, short story, novel, story bible, narrative fictio
+fiction-writer | fiction-writer | >- | fiction writer, write a story, novel chapter, story bible, less AI-written, fict
 field-notes-editorial-template | field-notes-editorial-template | | | - "field notes editorial template
 figma-code-connect-components | figma-code-connect-components | | | - "figma code connect
 figma-create-design-system-rules | figma-create-design-system-rules | | | - "figma rules
@@ -88,6 +132,26 @@ figma-generate-design | figma-generate-design | | | - "figma generate design
 figma-generate-library | figma-generate-library | | | - "figma library
 figma-implement-design | figma-implement-design | | | - "figma to code
 figma-use | figma-use | | | - "figma use
+film-ad-creator | film-ad-creator | >- | ad creator, product ad, ugc ad, commercial, cta, hook problem solution
+film-asset-manager | film-asset-manager | >- | asset manager, project structure, naming convention, asset registry
+film-batch-generator | film-batch-generator | >- | batch generator, batch prompts, 20 outfits, bulk generate
+film-character-bible | film-character-bible | >- | character bible, soul character, character consistency, use arjun, identity lock
+film-cinematographer | film-cinematographer | >- | cinematographer, lens, camera movement, composition, lighting setup, deakins
+film-colorist | film-colorist | >- | colorist, color grade, film stock, kodak, arri, blade runner grade
+film-continuity | film-continuity | >- | continuity, continuity check, screen direction, wardrobe continuity
+film-credit-optimizer | film-credit-optimizer | >- | credit optimizer, save credits, model selector, draft then hero, generation tier
+film-director | film-director | >- | director, screenplay, beat sheet, shot list, emotional commercial, film director
+film-lipsync | film-lipsync | >- | lipsync, lip sync, dubbing, talking head, sync audio
+film-producer | film-producer | >- | producer, pre-production, creative brief, story bible, generation plan
+film-prompt-engineer | film-prompt-engineer | >- | prompt engineer, expand prompt, higgsfield prompt, kling prompt, veo prompt
+film-prompt-refiner | film-prompt-refiner | >- | prompt refiner, refine prompt, improve prompt, polish prompt
+film-reverse-engineer | film-reverse-engineer | >- | reverse engineer, analyze video, recreate style, video to prompt
+film-sound-design | film-sound-design | >- | sound designer, sound design, sfx list, music prompt, atmosphere
+film-storyboard | film-storyboard | >- | storyboard, shot breakdown, storyboard panels, ots, insert shot
+film-variant-generator | film-variant-generator | >- | variant generator, style variants, same scene rain cyberpunk
+film-video-critic | film-video-critic | >- | video critic, critique video, identity drift, regen prompt, bad generation
+film-youtube-director | film-youtube-director | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea
+financial | financial | Master financial services, hedge fund, and portfolio management superlink orchestrator. Coordinates quant alpha research | - "/financial
 find-skills | find-skills | A brief description, shown to the model to help it understand when to use this skill | 
 flutter-animating-apps | flutter-animating-apps | | | - "flutter animation
 frame-data-chart-nyt | frame-data-chart-nyt | NYT-newsroom 排版 + 错峰揭示动画 + 编辑级图表 (折线/柱/范围带) | 
@@ -98,116 +162,211 @@ frame-liquid-bg-hero | frame-liquid-bg-hero | WebGL 风流体置换背景 + 顶�
 frame-logo-outro | frame-logo-outro | Logo 分块组装入场 + glow bloom + tagline 揭示, 适合视频片尾 / 品牌闭幕 | 
 frame-macos-notification | frame-macos-notification | 拟真 macOS 通知 banner + app icon + 标题正文, 适合 video overlay / 产品发布预告 | 
 framer-motion | framer-motion | Best practices and guidelines for using Framer Motion to create smooth, performant animations in React applications. | 
-frontend-design | frontend-design | | | - "frontend design
-frontend-design-guidelines | frontend-design-guidelines | Provides UI/UX design standards, component design patterns, accessibility requirements, and design system consistency for frontend development. | 
+frontend-design | frontend-design | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthe | 
+frontend-design-guidelines | frontend-design-guidelines | Provides UI/UX design standards, component design patterns, accessibility requirements, and design system consistency fo | 
 frontend-dev | frontend-dev | | | - "frontend dev
+frontend-patterns | frontend-patterns | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use | 
 frontend-skill | frontend-skill | | | - "landing page
 frontend-slides | frontend-slides | | | - "html slides
+frontend-ui-engineering | frontend-ui-engineering | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages,  | 
+frontier-habits-router | frontier-habits-router | >- | frontier habits, sol habits, fable habits, upgrade cheap model, composer quality
+full-output-enforcement | full-output-enforcement | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles tok | 
 full-page-screenshot | full-page-screenshot | | | - "full page screenshot
 gif-sticker-maker | gif-sticker-maker | | | - "gif sticker
-git-workflow-automation | git-workflow-automation | Guides Git branching strategies, commit message conventions, PR workflows, merge strategies, and repository hygiene for team collaboration. | 
-gpt-taste | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing. | 
-gpt-tasteskill | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing. | 
-graphify | graphify | any input (code, docs, papers, images) → knowledge graph → clustered communities → HTML + JSON + audit report. Use when user asks any question about a codebase, project content, architecture, or file relationships — especially if graphify-out/ exists. Provides persistent graph with god nodes, community detection, and BFS/DFS query tools. | 
+git-workflow-and-versioning | git-workflow-and-versioning | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, | 
+git-workflow-automation | git-workflow-automation | Guides Git branching strategies, commit message conventions, PR workflows, merge strategies, and repository hygiene for  | 
+glm52-max-composer-fast | glm52-max-composer-fast | >- | 
+gpt-taste | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA  | 
+gpt-tasteskill | gpt-taste | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA  | 
+gpt55-composer-fast | gpt55-composer-fast | >- | 
+gpt55-xhigh-composer-fast | gpt55-xhigh-composer-fast | >- | 
+graphify | graphify | any input (code, docs, papers, images) → knowledge graph → clustered communities → HTML + JSON + audit report. Use when  | 
+grill-with-docs | grill-with-docs | A relentless design-tree interview to sharpen a plan or design, actively building and updating the project's GLOSSARY.md | - "grill with docs
+grilling | grilling | Grill the user relentlessly about a plan, decision, or idea using design-tree rounds. | - "grilling
+grok45-xhigh-composer-fast | grok45-xhigh-composer-fast | >- | 
 gsap-core | gsap-core | | | - "gsap
 gsap-react | gsap-react | | | - "gsap react
 gsap-scrolltrigger | gsap-scrolltrigger | | | - "scrolltrigger
 gsap-timeline | gsap-timeline | | | - "gsap timeline
+gstack | gstack | Router for the gstack skill suite. (gstack) | - gstack
+gstack-browse | browse | Fast headless browser for QA testing and site dogfooding. (gstack) | - browse a page
+gstack-canary | canary | Post-deploy canary monitoring. (gstack) | - monitor after deploy
+gstack-cso | cso | Chief Security Officer mode. (gstack) | - security audit
+gstack-investigate | investigate | Systematic debugging with root cause investigation. (gstack) | - debug this
+gstack-ios-qa | ios-qa | Live-device iOS QA for SwiftUI apps. (gstack) | - ios qa
+gstack-qa | qa | Systematically QA test a web application and fix bugs found. (gstack) | - qa test this
+gstack-qa-only | qa-only | Report-only QA testing. (gstack) | - qa report only
+gstack-review | review | Pre-landing PR review. (gstack) | - review this pr
+gstack-ship | ship | Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create  | - ship it
 hand-drawn-diagrams | hand-drawn-diagrams | | | - "excalidraw
-hatch-pet | hatch-pet | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly. | - "hatch a pet
+handoff | handoff | Compact the current conversation into a handoff document for another agent session to pick up seamlessly. | - "handoff
+hatch-pet | hatch-pet | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshot | - "hatch a pet
+higgsfield-router | higgsfield-router | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v
+high-end-visual-design | high-end-visual-design | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animati | 
 html-ppt-retro-quarterly-review | html-ppt-retro-quarterly-review | | | - "retro quarterly review
+humanizer | humanizer | >- | humanize, humanizer, AI detector, Turnitin, plagiarism, less AI-written, deplagi
+humanizer-router | humanizer-router | >- | humanizer router, humanize text, pass AI detector, rewrite my draft
+idea-refine | idea-refine | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea | 
 image-enhancer | image-enhancer | | | - "enhance image
-image-to-code-skill | image-to-code | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop. | 
+image-prompt-studio | image-prompt-studio | Turn short "image codes" (like /droneview, /polaroid, /cctv, /fisheye, /photobooth) and trending looks (Instagram influe | 
+image-to-code-skill | image-to-code | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s | 
 imagegen | imagegen | | | - "generate image
-imagegen-frontend-mobile | imagegen-frontend-mobile | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, strong multi-screen consistency, controlled color palettes, non-generic creative direction, textured surfaces, image-led composition, tasteful custom iconography, and clean phone mockup framing. By default, screens should be shown inside a subtle premium iPhone or similar phone mockup with a visible frame, while the main focus stays on the app content itself. This skill generates images only. It does not write code. | 
-imagegen-frontend-web | imagegen-frontend-web | Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces composition variety (not always left-text / right-image), background-image freedom, varied CTAs, varied hero scales (giant / mid / mini minimalist), narrative concept spine, second-read moments, and a single consistent palette across all images. Optimized for landing pages, marketing sites, and product comps that developers or coding models can accurately recreate. | 
+imagegen-frontend-mobile | imagegen-frontend-mobile | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, An | 
+imagegen-frontend-web | imagegen-frontend-web | Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT | 
 imagen | imagen | | | - "gemini image
-impeccable | impeccable | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks. | 
+impeccable | impeccable | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt,  | 
+implement-spec | implement-spec | Implement a spec and its associated ticket graph on a single integration branch, executing tasks across the ready fronti | - "implement spec
+improve-codebase-architecture | improve-codebase-architecture | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you  | - "improve codebase architecture
+incremental-implementation | incremental-implementation | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when yo | 
+industrial-brutalist-ui | industrial-brutalist-ui | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type sc | 
+interview-me | interview-me | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at | 
+ios-sim-auto | ios-sim-auto | >- | iOS app, SwiftUI, Xcode, simulator, Expo iOS, React Native iOS, UIKit, watchOS, 
+iterative-retrieval | iterative-retrieval | Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks th | 
+kimi-k3-max-grok45-fast | kimi-k3-max-grok45-fast | >- | 
+kronos-financial-analyzer | kronos-financial-analyzer | >- | kronos", "kronos predict", "k-line forecast", "financial time series", "backtest
+land-and-deploy | land-and-deploy | Land and deploy workflow. (gstack) | - merge and deploy
+liquid-glass | liquid-glass | >- | liquid glass", "glass effect", "glassmorphism", "glassEffect", "iOS 26 design", 
 login-flow | login-flow | Mobile login and authentication flow screens | - login
-logo-creator | logo-creator | Create professional logos through an intelligent, iterative design process. Use this skill when the user wants to create a logo, icon, favicon, brand mark, wordmark, or any visual brand identity mark. Triggers on: 'create a logo', 'design a logo', 'make me a logo', 'logo for my brand', 'I need a logo', 'brand mark', 'wordmark', 'logomark', 'icon design', 'favicon'. This is NOT a one-shot image generator — it researches, strategizes, generates symbols with AI, visually inspects every output, then programmatically composes them with real Google Fonts typography into complete logo systems (logomark, wordmark, combination marks in multiple layouts). | 
+logo-creator | logo-creator | Create professional logos through an intelligent, iterative design process. Use this skill when the user wants to create | 
 market-brief | market-brief | You are the **Market Intelligence Agent**. MoonshotX generates an automatic morning brief 25 minutes before market open. | 
 marketing-psychology | marketing-psychology | | | - "marketing psychology
-mcp-server-builder-guide | mcp-server-builder-guide | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to extend agent capabilities with internal APIs and services. | 
-memory-context-management | memory-context-management | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user preferences across sessions. | 
-minimalist-skill | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows. | 
+mcp-server-builder-guide | mcp-server-builder-guide | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to ext | 
+memory-context-management | memory-context-management | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user pr | 
+minimalist-skill | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra | 
+minimalist-ui | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra | 
 minimax-docx | minimax-docx | | | - "minimax docx
 minimax-pdf | minimax-pdf | | | - "minimax pdf
 mockup-device-3d | mockup-device-3d | iPhone + MacBook 仿 GLTF 静态展架, 屏幕内嵌真实 HTML 内容, 玻璃镜头折射, 360° 转盘构图 | 
 nanobanana-ppt | nanobanana-ppt | | | - "nanobanana ppt
-one-shot-prototyping | one-shot-prototyping | Rapid MVP generation from a single prompt. Validates ideas quickly with throwaway prototypes, wireframes, or working demos that can be discarded or promoted to production. | 
-output-skill | full-output-enforcement | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output. | 
+nav-tieout | nav-tieout | Tie an LP statement to the fund's NAV pack — recompute the LP's capital account from the NAV components and flag any lin | - "/nav
+observability-and-instrumentation | observability-and-instrumentation | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerti | 
+office-hours | office-hours | YC Office Hours — two modes. (gstack) | - brainstorm this
+one-shot-prototyping | one-shot-prototyping | Rapid MVP generation from a single prompt. Validates ideas quickly with throwaway prototypes, wireframes, or working dem | 
+openart-router | openart-router | >- | openart, /openart, nano banana, seedream, seedance, kling omni, gpt image 2, sma
+opus48-composer-fast | opus48-composer-fast | >- | 
+opus48-max-composer-fast | opus48-max-composer-fast | >- | 
+opus5-xhigh-grok45-fast | opus5-xhigh-grok45-fast | >- | 
+output-skill | full-output-enforcement | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles tok | 
 paywall-upgrade-cro | paywall-upgrade-cro | | | - "paywall
 pdf | pdf | | | - "pdf
-performance-optimization | performance-optimization | Provides patterns and practices for profiling, caching, lazy loading, bundle analysis, database query optimization, and frontend rendering performance. | 
+performance-optimization | performance-optimization | Provides patterns and practices for profiling, caching, lazy loading, bundle analysis, database query optimization, and  | 
 pixelbin-media | pixelbin-media | | | - "pixelbin
-plan-before-code | plan-before-code | Enforces planning, edge-case analysis, and design-before-implementation for all coding tasks to prevent costly rewrites and bugs. | 
+plan-before-code | plan-before-code | Enforces planning, edge-case analysis, and design-before-implementation for all coding tasks to prevent costly rewrites  | 
+plan-canvas | plan-canvas | Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or reque | 
+plan-ceo-review | plan-ceo-review | CEO/founder-mode plan review. (gstack) | - think bigger
 plan-design-review | plan-design-review | | | - "plan design review
+plan-eng-review | plan-eng-review | Eng manager-mode plan review. (gstack) | - review architecture
+planning-and-task-breakdown | planning-and-task-breakdown | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable | 
 platform-design | platform-design | | | - "platform design
-playwright-testing | playwright-testing | Guides end-to-end testing with Playwright including test organization, page object models, visual regression, CI integration, and best practices for reliable browser automation. | 
-portfolio-manager | portfolio-manager | Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations. Use when user requests portfolio review, position analysis, risk assessment, performance evaluation, or rebalancing suggestions for their brokerage account. | 
+playwright-testing | playwright-testing | Guides end-to-end testing with Playwright including test organization, page object models, visual regression, CI integra | 
+ponytail | ponytail | >- | ponytail, yagni, minimal code, one line, lazy senior, stop over-engineering
+portfolio-manager | portfolio-manager | Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset | 
 poster-hero | poster-hero | 竖版海报 / 朋友圈分享图, 强视觉冲击 | 
+postgres-patterns | postgres-patterns | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pract | 
 ppt-keynote | ppt-keynote | 苹果 Keynote 级别幻灯片, 一屏一卡, 键盘左右切换 | 
 pptx | pptx | | | - "pptx
 pptx-generator | pptx-generator | | | - "pptx generator
-pptx-html-fidelity-audit | pptx-html-fidelity-audit | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content, missing italic/em, lost styling, off-rhythm spacing), and re-export with strict footer-rail + cursor-flow layout discipline. Use this skill whenever the user has a .pptx that was generated from an HTML slide deck and asks to compare/audit/verify/fix the export — including phrases like "compare ppt with html", "fidelity audit", "fix the pptx", "ppt is cut off", "footer overlap", "italic missing in pptx", "re-export the deck", "pptx-html-fidelity-audit", or any case where a python-pptx → HTML round-trip needs verification or repair. Also trigger when the user shows you a deck.html and a deck.pptx side by side and is debugging visual differences. | - "pptx fidelity
-pr-auto-review-fix | pr-auto-review-fix | Automates pull request review with intelligent suggestions, auto-fixes for safe issues, and comprehensive quality gates. Acts as a tireless reviewer that never misses a detail. | 
-proactive-auto-execution | proactive-auto-execution | Beast mode for aggressive autonomous execution. Auto-runs tests, auto-verifies changes, auto-deploys on green, and proactively completes sub-tasks without waiting for explicit permission. | 
+pptx-html-fidelity-audit | pptx-html-fidelity-audit | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content | - "pptx fidelity
+pr-auto-review-fix | pr-auto-review-fix | Automates pull request review with intelligent suggestions, auto-fixes for safe issues, and comprehensive quality gates. | 
+prd-creator | prd-creator | Guides creation of comprehensive Product Requirement Documents (PRDs) for software projects through structured questioni | 
+premium-ui | premium-ui | >- | premium ui, award winning design, anti slop, saas ui, landing page, ios ui, dash
+proactive-auto-execution | proactive-auto-execution | Beast mode for aggressive autonomous execution. Auto-runs tests, auto-verifies changes, auto-deploys on green, and proac | 
+product-factory | product-factory | >- | product factory, ship product, hands-off build, build the whole app, idea to pro
+product-factory-router | product-factory-router | >- | product factory, ship product, hands-off, idea to production, build entire app
+pxpipe | pxpipe | >- | pxpipe, pxpipe proxy, image context, anthropic proxy, fable token savings
+python-patterns | python-patterns | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python | 
+python-testing | python-testing | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.  | 
 quant | quant | You are the **Quant Research Agent**. You research, design, backtest, and validate trading strategies using MoonshotX da | 
-quant-analyst | quant-analyst | quant-analyst workflow skill. Use this skill when the user needs Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage and the operator should preserve the upstream workflow, copied support files, and provenance before merging or handing off. | 
-quantitative-research | quantitative-research | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform hypotheses into edges. Use when "backtest, alpha, factor model, statistical arbitrage, quant research, systematic trading, mean reversion, momentum strategy, regime detection, walk forward, " mentioned. | 
-react-nextjs-best-practices | react-nextjs-best-practices | Enforces modern React and Next.js best practices including App Router, Server Components, caching strategies, and performance optimization. | 
-redesign-skill | redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS. | 
+quant-analyst | quant-analyst | quant-analyst workflow skill. Use this skill when the user needs Build financial models, backtest trading strategies, an | 
+quantitative-research | quantitative-research | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform | 
+ralph-loop | ralph-loop | Ralph Wiggum-inspired automation loop for specification-driven development. Orchestrates task implementation, review, cl | 
+rea | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer
+react-nextjs-best-practices | react-nextjs-best-practices | Enforces modern React and Next.js best practices including App Router, Server Components, caching strategies, and perfor | 
+rebranding | rebranding | Guide a brand refresh or full rebrand: identify what to keep, what to evolve, and migration strategy without losing equi | - "rebrand
+redesign-existing-projects | redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli | 
+redesign-skill | redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli | 
 regime | regime | You are the **CIO Agent** (Chief Investment Officer). You assess market conditions using MoonshotX's hybrid ensemble reg | 
 release-notes-one-pager | release-notes-one-pager | | | - "release notes
 remotion | remotion | | | - "remotion
+render-3d-router | render-3d-router | >- | 3d model, generate 3d, image to 3d, text to 3d, GLB, mesh, trellis, hunyuan, mes
 replicate | replicate | | | - "replicate
 resume-modern | resume-modern | 现代极简简历, A4 单页, 适合打印或导出 PDF | 
+reverse-engineer-anything | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer
 review-trades | review-trades | You are the **Self-Improvement Agent**. MoonshotX has an automated review system that runs after every market close. You | 
 risk | risk | You are the **Risk Manager Agent**. You monitor portfolio risk using MoonshotX's regime-adaptive risk system. | 
+ron-draper | ron-draper | >- | 
 screenshot | screenshot | | | - "screenshot
 screenshots-marketing | screenshots-marketing | | | - "marketing screenshot
-security-review | security-review | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability prevention. | 
-self-improving-agent | self-improving-agent | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts, and improves effectiveness over time without manual tuning. | 
-sequential-thinking-workflow | sequential-thinking-workflow | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or implementing solutions. | 
+search-first | search-first | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing cust | 
+security-and-hardening | security-and-hardening | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integratio | 
+security-review | security-review | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr | 
+security-scan | security-scan | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  | 
+self-improving-agent | self-improving-agent | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts | 
+sequential-thinking-workflow | sequential-thinking-workflow | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or | 
+serve-sim | serve-sim | Control and stream a running iOS, iPad, or Apple Watch Simulator with npx serve-sim. Use for simulator preview, taps, ge | 
+serve-sim-placeholder-assets | serve-sim-placeholder-assets | Audit and update serve-sim's Device Hub-style simulator placeholder assets from local Xcode/CoreTypes resources. Use aft | 
 shadcn-ui | shadcn-ui | | | - "shadcn
 shader-dev | shader-dev | | | - "shader
+shipping-and-launch | shipping-and-launch | Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when | 
 slack-gif-creator | slack-gif-creator | | | - "slack gif
 slides | slides | | | - "slides
 social-reddit-card | social-reddit-card | 拟真 Reddit 帖子卡 + 上下投票 + 评论数, 适合视频叠加 / 故事分享 | 
 social-spotify-card | social-spotify-card | Spotify Now Playing 风格卡: 专辑封面 + 进度条 + 播放控制, 适配视频叠加 / 个人主页 | 
 social-x-post-card | social-x-post-card | 拟真 X 推文卡片 + 互动数据 (likes/reposts/views), 适配视频叠加或图卡分享 | 
-soft-skill | high-end-visual-design | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic. | 
+soft-skill | high-end-visual-design | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animati | 
+sol-extra-high-habits | sol-extra-high-habits | >- | sol habits, sol extra high, thorough like Sol, search before answer, cite source
+sonnet5-max-composer-fast | sonnet5-max-composer-fast | >- | 
+sonnet5-xhigh-composer-fast | sonnet5-xhigh-composer-fast | >- | 
 sora | sora | | | - "sora
+source-driven-development | source-driven-development | Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free | 
+spec-driven-development | spec-driven-development | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists | 
 speech | speech | | | - "openai speech
+stitch-design-taste | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene | 
 stitch-loop | stitch-loop | | | - "stitch loop
-stitch-skill | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance. | 
-subagent-driven-development | subagent-driven-development | Orchestrates multiple sub-agents for parallel task execution. Delegates specialized work to focused agents while coordinating results, resolving conflicts, and maintaining consistency. | 
+stitch-skill | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene | 
+strategic-compact | strategic-compact | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary au | 
+subagent-driven-development | subagent-driven-development | Orchestrates multiple sub-agents for parallel task execution. Delegates specialized work to focused agents while coordin | 
 swiftui-design | swiftui-design | | | - "swiftui design
 swing-book | swing-book | You manage the optional overnight macro ETF rotation book in MoonshotX. | 
 swiss-creative-mode-template | swiss-creative-mode-template | | | - "swiss creative mode template
 swiss-user-research-video-template | swiss-user-research-video-template | | | - "swiss user research template
-taste-skill | taste-skill | | | - "design taste
-technical-analyst | technical-analyst | This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs. Use this skill when the user provides chart images and requests technical analysis, trend identification, support/resistance levels, scenario planning, or probability assessments based purely on chart data without consideration of news or fundamental factors. | 
+taste-skill | taste-skill | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig | 
+tdd-workflow | tdd-workflow | Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, the | 
+technical-analyst | technical-analyst | This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs | 
+test-driven-development | test-driven-development | Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you n | 
 testing-and-tdd | testing-and-tdd | Enforces Test-Driven Development (TDD) and systematic testing practices for all new features, bug fixes, and refactors. | 
 theme-factory | theme-factory | | | - "theme factory
+thesis-tracker | thesis-tracker | Maintain and update investment theses for portfolio positions and watchlist names. Track key data points, catalysts, and | - "/thesis
 threejs | threejs | | | - "threejs
+to-tickets | to-tickets | Break a plan, spec, or conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to | - "to tickets
+token-router | token-router | >- | token router, save tokens, context limit, reduce cost, token efficiency
 trade | trade | You are the **Trader Agent**. MoonshotX is the autonomous execution backend running at `http://localhost:8000`. | 
 trading-signal | trading-signal | | | 
-typescript-best-practices | typescript-best-practices | Enforces strict TypeScript patterns including type safety, generics, discriminated unions, utility types, and strict compiler options for robust code. | 
+typescript-best-practices | typescript-best-practices | Enforces strict TypeScript patterns including type safety, generics, discriminated unions, utility types, and strict com | 
 ui-skills | ui-skills | | | - "ui constraints
-ui-ux-pro-max | ui-ux-pro-max | | | - "ui ux patterns
-us-stock-analysis | us-stock-analysis | Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technical analysis (indicators, chart patterns, support/resistance), stock comparisons, and investment report generation. Use when user requests analysis of US stock tickers (e.g., "analyze AAPL", "compare TSLA vs NVDA", "give me a report on Microsoft"), evaluation of financial metrics, technical chart analysis, or investment recommendations for American stocks. | 
+ui-ux-pro-max | ui-ux-pro-max | UI/UX design intelligence for web and mobile. Searchable local database with 84 styles, 192 color palettes, 74 font pair | 
+unlazy | unlazy | Anti-laziness execution discipline for substantial tasks. Use when work keeps coming back half done, when an agent repor | unlazy, tree N, GATES.md, do not stop until done, half done, exhaustive, stall a
+us-stock-analysis | us-stock-analysis | Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technic | 
+using-agent-skills | using-agent-skills | Discovers and invokes agent skills. Use when starting a session or when you need to discover which skill applies to the  | 
+uxp-banner-design | uxp-banner-design | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI | 
+uxp-brand | uxp-brand | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, t | 
+uxp-design | uxp-design | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini AI), corporate | 
+uxp-design-system | uxp-design-system | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), C | 
+uxp-slides | uxp-slides | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextu | 
+uxp-ui-styling | uxp-ui-styling | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS util | 
 venice-audio-music | venice-audio-music | | | - "venice music
 venice-audio-speech | venice-audio-speech | | | - "tts
 venice-image-edit | venice-image-edit | | | - "venice image edit
 venice-image-generate | venice-image-generate | | | - "venice image
 venice-video | venice-video | | | - "venice video
+verification-loop | verification-loop | Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security gr | 
 vfx-text-cursor | vfx-text-cursor | 光标拖光 + 彩色像散射线 + 定向光斑, 适合视频片头逐字揭示金句 | 
-vibe-coding-fullstack | vibe-coding-fullstack | Enables one-shot fullstack application scaffolding from a single prompt. Zero-boilerplate setup, hot reload, opinionated defaults, and rapid prototype-to-production pipelines. | 
+vibe-coding-fullstack | vibe-coding-fullstack | Enables one-shot fullstack application scaffolding from a single prompt. Zero-boilerplate setup, hot reload, opinionated | 
 video-downloader | video-downloader | | | - "download video
 video-hyperframes | video-hyperframes | Hyperframes / Remotion 兼容的连续帧动画, 可自动播放 | 
+watch | watch | >- | watch, /watch, youtube.com, youtu.be, screen recording, what's on screen, video 
 web-artifacts-builder | web-artifacts-builder | | | - "web artifacts
-web-design-guidelines | web-design-guidelines | | | - "web design guidelines
+web-design-guidelines | web-design-guidelines | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit  | 
 wpds | wpds | | | - "wpds
 youtube-clipper | youtube-clipper | | | - "youtube clip
-zero-boilerplate-setup | zero-boilerplate-setup | Eliminates repetitive project setup. Auto-configures linting, formatting, testing, CI/CD, TypeScript, Tailwind, and auth for any new project with sensible defaults. | 
+zero-boilerplate-setup | zero-boilerplate-setup | Eliminates repetitive project setup. Auto-configures linting, formatting, testing, CI/CD, TypeScript, Tailwind, and auth | 

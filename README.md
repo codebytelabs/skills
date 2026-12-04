@@ -25,16 +25,28 @@
 | LMStudio | `~/.lmstudio/skills` | symlink → `~/skills` |
 | Any other tool | Point to `~/skills` | — |
 
-### Rules & MCP
+### Rules, Smart Routing, Workflows & MCP
 
 | Asset | Source of truth | Synced to |
 |---|---|---|
-| Global rules | `~/skills/rules/global_rules.md` | Cursor (`~/.cursor/rules/vibe-coding-standards.mdc`), Windsurf (symlink) |
-| iOS Simulator auto-test | `~/skills/ios-sim-auto` + `serve-sim`; Cursor rule `ios-sim-auto.mdc` | All IDEs via skills symlink; Cursor alwaysApply rule |
-| Product Factory | `~/skills/product-factory` + `PRODUCT_FACTORY.md`; rule `product-factory.mdc` | Addy + gstack packs; `/ship-product` |
-| Auto skill dispatch | `~/.cursor/rules/auto-skill-dispatch.mdc` + `skill-router.mdc` | Max auto routing without slash commands |
-| Award / anti-slop UI | `~/skills/premium-ui` + `AWARD_UI.md`; rule `anti-ai-slop-ui.mdc` | Thesis before code; `/premium-ui` |
-| MCP servers | `~/.codeium/windsurf/mcp_config.json` | Cursor, LMStudio (symlinks), Codex, Claude Code, OpenCode (via script). **Antigravity excluded.** |
+| Modular Smart Routing & Rules | `~/skills/rules/mdc/*.mdc` | Cursor (`~/.cursor/rules/*.mdc` symlinks) + compiled into `global_rules.md` |
+| Universal Global Rules | `~/skills/rules/global_rules.md` | Antigravity (`~/.gemini/GEMINI.md`), Windsurf (`~/.codeium/windsurf/memories/global_rules.md`), Claude Code (`~/.claude/rules/00-unified-rules.md`), VS Code Cline (`~/.clinerules/00-unified-rules.md`), Roo Code (`~/.roo/rules/00-unified-rules.md`), OpenCode (`~/.config/opencode/AGENTS.md`), Codex (`~/.codex/AGENTS.md`), `~/.AGENTS.md` |
+| ECC Engineering Loop | `~/skills/rules/mdc/ecc-engineering.mdc` + curated ECC skills (`tdd-workflow`, `verification-loop`, `eval-harness`, `strategic-compact`, `iterative-retrieval`, `search-first`, `python-patterns`, `python-testing`, `security-scan`, `plan-canvas`, `autonomous-loops`, `cost-aware-llm-pipeline`, `backend-patterns`, `frontend-patterns`, `api-design`, `postgres-patterns`) | All IDEs automatically via `global_rules.md`, `~/skills`, and workflows |
+| Slash Workflows / Commands | `~/skills/workflows/*.md` (`plan`, `code-review`, `build-fix`, `refactor-clean`, `python-review`, `quality-gate`, `test-coverage`, `checkpoint`, `verify`, `tdd`, `claudecode`) | Antigravity (`~/.gemini/config/{workflows,global_workflows}`), Cursor (`~/.cursor/commands`), Claude Code (`~/.claude/commands`), Roo Code (`~/.roo/commands`) |
+| VS Code / Project-Local Bootstrap | `~/skills/scripts/init-project-harness.sh` | Repo `.github/copilot-instructions.md`, `.github/prompts/*.prompt.md`, `.agents/{rules,workflows}`, `AGENTS.md` |
+| MCP servers | `~/.codeium/windsurf/mcp_config.json` | Cursor, LMStudio (symlinks), Codex, Claude Code, OpenCode (via `sync-mcp.sh`). **Antigravity excluded.** |
+
+Sync all harnesses (rules, smart routing, workflows, skills, index) from `~/skills`:
+
+```bash
+python3 ~/skills/scripts/sync-harnesses.py
+```
+
+Bootstrap a repository for VS Code GitHub Copilot & project-local Antigravity:
+
+```bash
+~/skills/scripts/init-project-harness.sh /path/to/repo
+```
 
 Sync MCP after editing Windsurf config:
 
@@ -113,8 +125,8 @@ od.mode: utility
 
 ## 📊 Stats
 
-- **Total skills:** 205
-- **Last synced:** 2026-05-17
+- **Indexed skills:** 365
+- **Last synced:** 2026-12-04
 
 ---
 

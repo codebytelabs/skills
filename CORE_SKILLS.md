@@ -214,6 +214,24 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 
 ---
 
+## ECC Engineering Loop (cross-harness)
+
+| When | Skill / Workflow |
+|---|---|
+| Research existing tools/packages/code before building | `search-first` |
+| TDD (RED failing test → GREEN minimal code → REFACTOR) | `tdd-workflow` (`/tdd`), `python-testing` |
+| Python / Backend / API / Postgres / Frontend idioms | `python-patterns`, `backend-patterns`, `api-design`, `postgres-patterns`, `frontend-patterns` |
+| 6-phase verification before claiming done (build, types, lint, tests, security, diff) | `verification-loop` (`/verify`, `/quality-gate`, `/build-fix`) |
+| Fresh-context code or Python review | `/code-review`, `/python-review` |
+| Eval-driven development & regression grading | `eval-harness` |
+| Logical context compaction & subagent retrieval | `strategic-compact`, `iterative-retrieval` |
+| Cost-aware LLM pipelines & autonomous DAG loops | `cost-aware-llm-pipeline`, `autonomous-loops` |
+| Visual plan annotation & approval in browser | `plan-canvas` |
+| Agent/hook/MCP/settings security audit (AgentShield) | `security-scan` |
+| Delegate to local Claude Code CLI (FreeLLMAPI) | `claudecode` (`/claudecode`) |
+
+---
+
 ## Design & UI/UX (read `premium-ui` first — auto everywhere)
 
 | When | Skill |

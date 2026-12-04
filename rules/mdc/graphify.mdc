@@ -1,0 +1,48 @@
+---
+description: Graphify session bootstrap — read once, update on significant code changes
+alwaysApply: true
+---
+
+# Graphify (automatic — no /graphify needed)
+
+User does **not** invoke `/graphify` manually. This rule handles it.
+
+## Session start (first codebase/architecture turn in this chat)
+
+1. If `graphify-out/` **exists** in the workspace:
+   - Read **once**: `graphify-out/GRAPH_REPORT.md` (god nodes + communities) **or** `graphify-out/wiki/index.md` if present.
+   - Prefer wiki navigation over blind full-file grep for architecture questions.
+   - Do **not** re-read the full report on every turn — reuse session context.
+
+2. If `graphify-out/` **missing** and the task needs codebase navigation (architecture, how X works, cross-file refactor):
+   - Run full pipeline **once**: `graphify .` from repo root (or `graphify <path>` for monorepo subfolder).
+   - Then read `GRAPH_REPORT.md` or wiki as above.
+
+3. If the task is **not** codebase work (trading chat, docs-only, one-liner, no repo) — skip graphify entirely.
+
+## Incremental update (significant changes only)
+
+After a **significant** coding batch in a graphified repo, run:
+
+```bash
+graphify update .
+```
+
+**Significant** means any of:
+- 3+ code files edited in this session
+- New module / package / major directory added or removed
+- Cross-cutting refactor (API surface, routing, shared types)
+- End of a coding pass, before commit/PR, or when user says work is done
+
+**Not significant** (skip update):
+- Single-line fix, comment, typo, one small file
+- Pure Q&A with no code edits
+- Config-only tweak in one file
+
+AST-only update — no API cost. Do **not** run full `graphify .` again unless graph is stale (large drift) or user asks.
+
+## Do not
+
+- Rebuild the graph every message
+- Require user to type `/graphify` for normal workflow
+- Skip `graphify update .` after a large multi-file implementation session

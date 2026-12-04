@@ -1,0 +1,72 @@
+---
+description: Max auto skill dispatch — classify every user turn and READ matching SKILL.md before acting (no waiting for slash commands)
+alwaysApply: true
+---
+
+# Auto skill dispatch (mandatory)
+
+**Before answering or coding**, classify the latest user message. If any row matches, **read that skill’s `SKILL.md` and follow it**. Do not wait for `/slash` or user to name the skill. Announce: `[Skill: name]`.
+
+Progressive disclosure only — load **matched** skills, never the whole catalogue.
+
+## Priority (first match wins for the “primary” workflow; stack secondary)
+
+| Priority | Signals (any) | Load / do |
+|----------|---------------|-----------|
+| 1 | `skip factory` / `no factory` / `skip sim` / `skip design gate` / `skip brand` / `skip unlazy` / `normal mode` | Honor opt-out; skip that auto path |
+| 1b | `/unlazy` · `tree N` · `gates` · “do not stop until done” · “half done” · “finish properly” · “exhaustive not fast” · long autonomous build that must not stall at 80% | **`unlazy`** — write `GATES.md` + `gate-check`; stack with factory/UI. **Not** one-liners / Q&A |
+| 2 | New app, SaaS, “build me …”, idea→product, hands-off, full stack from scratch, greenfield product | `product-factory` (hands-off); **brand-factory inline if name unset**; design phases still use `premium-ui`; **stack `unlazy` gates** on the implementation pass |
+| 3 | Brand name, product naming, startup name, brand kit, brand identity, logo design, logo system, domain available / “is X.com free”, visual identity, brand guidelines, brand audit, rebrand, competitor brand landscape | **`brand-factory`** (auto mode: full / name / kit) → `brand-naming` (metaphors + phonosemantics) → `domain-name-brainstormer` → `brand-guidelines` → **`brand-identity`** (measured logo, type, palette with WCAG/APCA gates & tokens) / `brandkit` / `logo-creator`. **Existing product audit/story gap** → stack **`ron-draper`** + **`brand-audit`**. **Rebrand/refresh** → **`rebranding`**. **Competitor landscape** → **`competitor-branding`**. Voice/positioning-only → `brand-voice` / `brand-positioning` |
+| 4 | **Any UI** — UI/UX, interface, screen, page, layout, component, landing, hero, dashboard, theme, Tailwind/CSS, shadcn, Figma→UI, polish, redesign, “looks”, styling; **or** editing `components/` `ui/` `*.tsx`/`*.jsx`/`*.vue`/`*.css` / SwiftUI Views | **`premium-ui` thesis first** (reuse `BRAND.md` if present) → platform stack in `AWARD_UI.md` |
+| 5 | iOS / SwiftUI / UIKit / Xcode / Expo iOS / Simulator / `.xcodeproj` (after or with row 4) | Stack: `premium-ui` → `swiftui-design`+`apple-hig`(+`liquid-glass`). After UI code: `ios-sim-auto`→`serve-sim` |
+| 6 | Humanize, AI detector, Turnitin, plagiarism, “less AI”, `style:` / `tone:` | `humanizer-router`→`humanizer` |
+| 7 | Research, compare vendors, “what’s best”, unknown API/lib, deep dive, cite sources | `deep-research-agent` + Brave/Perplexity MCP; apply `sol-extra-high-habits` search rules; **stack `watch`** when a YouTube (or other video) URL is central to the question or research needs **on-screen** evidence (demo, UI, ad creative, talk slides) — captions-only → `agent-reach` is enough |
+| 7b | Twitter/X, Reddit, YouTube captions, Bilibili, Xiaohongshu, Instagram, Facebook, V2EX, Xueqiu, LinkedIn scrape, “what people say”, social/platform URL read | **`agent-reach`** (eyes via CLIs). Stack with row 7 for synthesis. **Stack `watch`** when the YouTube/Bilibili/video link needs visual analysis (not just transcript). **Not** for click/forms — that is row 11 |
+| 7c | `/watch` · “watch this video” · screen recording · `.mp4`/`mov`/`webm` path · “what’s on screen” · “what happens at [timestamp]” · TikTok/Loom/Vimeo video URL · bug repro video | **`watch`** (`~/skills/watch`). Transcript-only summarize → `--detail transcript`; visual → `balanced` + focused `--start`/`--end` on long clips. **Not** AI video generation — that is row 12 |
+| 8 | Bug, error, stack trace, “why broken”, root cause | `gstack-investigate` or `debugging-systematic` / `debugging-and-error-recovery` |
+| 9 | Hard architecture / multi-step before code (not full product) | `sequential-thinking-workflow` (+ automode planner if large) |
+| 9b | Grill plan, stress-test requirements, interview with docs, domain model, GLOSSARY.md, ADR | **`grill-with-docs`** + **`domain-modeling`** |
+| 9c | Break plan/spec into tickets, tracer bullets, task graph, vertical slices, blocking edges | **`to-tickets`** (implement via **`implement-spec`**) |
+| 9d | Architecture review, deep modules, shallow modules, deepening opportunities, codebase architecture report | **`improve-codebase-architecture`** + **`codebase-design`** |
+| 9e | Session handoff, compact context for fresh agent, agent-to-agent relay | **`handoff`** |
+| 10 | Framework code from memory (Next/React/Swift APIs) | `source-driven-development` — verify official docs |
+| 11 | Browser QA, “test the site”, click through, Playwright, gstack browse limbs | `agent-browser` + `playwright-testing` / `e2e-tester`; MCP browser; gstack browse — complements `agent-reach` eyes |
+| 12 | Film / image / video / storyboard / OpenArt / Higgsfield | **Generate:** default **`openart-router`** (paid OpenArt sub — stills, clips, Smart Shot). **`higgsfield-router`** when user names Higgsfield or needs Soul ID, `generate_3d`, marketing/shorts studio, lipsync MCP. Then `FILM_SKILLS.md` craft skills. **Consume** reference video → `watch` |
+| 12b | 3D model / GLB / mesh / image-to-3d / text-to-3d / Trellis / Meshy / CAD part / turntable | **`render-3d-router`** → Higgsfield `generate_3d` (organic/product) or `cad-render` (parametric) or `fal-3d` |
+| 13 | Story / novel / chapter / fiction | `fiction-router` |
+| 13b | Reverse engineer, decompile, disassemble, inspect binary, binary analysis, Electron/ASAR reversing, APK/IPA decompile, shipped app without source, Hopper/Ghidra/IDA, “how does [feature] work in [app]” without source, `rea` | **`reverse-engineer-anything`** (`rea` MCP / CLI fallback). Skip when the source repo already explains it |
+| 14 | Financial analysis, hedge fund, portfolio management, rebalance, DCF, comps, earnings analysis, backtest, quant research, market regime, risk limits, NAV tie-out, `/financial`, `/hedgefund`, `/portfolio` | **`financial`** superlink orchestrator → routes to `portfolio-manager`, `risk`, `quant`, `quantitative-research`, `backtest-expert`, `dcf-model`, `comps-analysis`, `earnings-analysis`, `thesis-tracker`, `nav-tieout` |
+| 15 | PR review / commit message only | `caveman-review` / `caveman-commit` |
+| 15b | Full code review / Python review / fresh-context audit | `verification-loop` + `/code-review` or `/python-review` (+ subagent/fresh context) |
+| 15c | TDD / write tests first / test coverage / eval suite / `pytest` | `tdd-workflow` (+ `python-testing` for `.py`) or `eval-harness` |
+| 15d | "verify", "quality gate", "fix build", before claiming done / PR | `verification-loop` (`/verify`, `/build-fix`, `/quality-gate`) |
+| 15e | Security audit of agent/MCP/hooks config / AgentShield | `security-scan` |
+| 15f | `/claudecode`, "run in claude code", delegate to local claude CLI | `claudecode` |
+| 16 | Deploy / ship / launch / Vercel prod | `shipping-and-launch` + `deployment-workflow` (+ `gstack-ship` if PR flow) |
+| 17 | Writing or editing application code (any) | Ponytail ladder (`token-efficiency` / `ponytail`) + `search-first` + stack idioms (`python-patterns`, `backend-patterns`, `frontend-patterns`) |
+
+## Always stack (every turn — no SKILL.md required unless noted)
+
+- Caveman lite prose (`caveman-default`)
+- MCP before reinventing (`vibe-coding-standards`)
+- Codebase nav: graphify once / grep chunks (`graphify` + `token-efficiency`)
+- Changing facts → search (Sol search boundary) without asking permission
+
+## After meaningful delivery
+
+| Delivered | Also auto-run |
+|-----------|----------------|
+| Web UI feature | Browser smoke via browser MCP or `agent-browser` when a URL/dev server exists |
+| iOS UI change | `ios-sim-auto` loop |
+| Full product phases | Stay on `product-factory` until DoD |
+| Speculative / contested claims | Cite or search before asserting |
+
+## Anti-patterns
+
+- Improvising a workflow that exists as a skill
+- Asking the user to manually test when you can drive browser/sim
+- Loading `SKILLS_INDEX.md` / all gstack skills into context
+- Skipping factory/sim/design autos without opt-out phrase
+- Jumping to purple Tailwind/shadcn without `premium-ui` thesis on UI work
+
+Manifests: `CORE_SKILLS.md`, `AWARD_UI.md`, `BRAND_FACTORY.md`, `PRODUCT_FACTORY.md`, `HUMANIZER_SKILLS.md`, `FILM_SKILLS.md`, `IOS_SIM_SKILLS.md`, `TOKEN_SKILLS.md`, `FRONTIER_HABITS.md`.

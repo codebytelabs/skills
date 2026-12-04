@@ -92,4 +92,13 @@ with open(os.path.join(SKILLS_DIR, "SKILLS_INDEX.md"), "w") as f:
             f.write(f"| {name_clean} | `{s['folder']}` | {desc_clean} | {trig_clean} |\n")
         f.write("\n")
 
-print(f"Generated SKILLS_INDEX.md with {len(skills_data)} skills")
+with open(os.path.join(SKILLS_DIR, "llms.txt"), "w") as f:
+    f.write("# Skills Directory — LLM Quick Reference\n\n")
+    f.write("Canonical location: ~/skills\n")
+    f.write(f"Total skills: {len(skills_data)}\n\n")
+    f.write("Format: FOLDER | NAME | DESCRIPTION | TRIGGERS\n\n")
+    for s in skills_data:
+        desc_clean = s["description"].replace("\n", " ")
+        f.write(f"{s['folder']} | {s['name']} | {desc_clean} | {s['triggers']}\n")
+
+print(f"Generated SKILLS_INDEX.md and llms.txt with {len(skills_data)} skills")

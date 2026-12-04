@@ -1,0 +1,51 @@
+---
+description: Token efficiency stack — ponytail code ladder, context habits, routes TOKEN_SKILLS
+alwaysApply: true
+---
+
+# Token efficiency (automatic)
+
+User wants max token savings **without** losing quality. No `/token-router` needed for normal work.
+
+## Always apply
+
+| Layer | Do this |
+|-------|---------|
+| **Prose** | `caveman-default.mdc` — lite terse chat |
+| **Code** | **Ponytail ladder** before writing (see `~/skills/ponytail/SKILL.md`) — YAGNI, reuse, stdlib, one line |
+| **Codebase input** | `graphify.mdc` — report/wiki once; grep chunks not whole files >200 lines |
+| **Memory files** | On edit to CLAUDE.md/todos/preferences → `compress` skill |
+
+## Before loading files
+
+1. Grep / semantic search first (`context-engineering` habits).
+2. Load function + ~10 lines context, not entire file.
+3. Never load `SKILLS_INDEX.md` / `llms.txt` wholesale.
+
+## Before writing code
+
+Run ponytail ladder (mental or explicit). Never skip validation, security, a11y, data-loss handling.
+
+## Quality gates (spend tokens here)
+
+| Situation | Skill | Why |
+|-----------|-------|-----|
+| Unclear scope / expensive mistake | `sequential-thinking-workflow` | Cheaper than rewrite |
+| Unknown facts / vendor compare | `deep-research-agent` | Cheaper than hallucination |
+| Security / destructive ops | Full clarity — drop caveman | Safety |
+
+## Infrastructure (user machine)
+
+- **pxpipe**: long Claude Code / Fable sessions — `~/skills/pxpipe/SKILL.md`
+- **Ponytail plugin**: Claude Code/Codex hooks — optional; skill covers Cursor/Windsurf
+
+## Routing manifest
+
+`~/skills/TOKEN_SKILLS.md` — full table. Master router: `token-router`.
+
+## Do not
+
+- Use caveman ultra on code blocks
+- Compress memory files without `compress` skill (needs `.original.md` backup)
+- Image IDs/secrets via pxpipe
+- Sacrifice ponytail safety rungs for fewer lines

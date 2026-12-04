@@ -1,0 +1,21 @@
+---
+description: Soft-auto Sol search/cite habits on research and factual claims; full Fable/Sol packs on request
+alwaysApply: true
+---
+
+# Frontier habits (soft-auto)
+
+## Soft-auto (no full SKILL.md load unless needed)
+
+When researching, comparing vendors, verifying APIs/facts, or citing claims: apply **Sol search decision boundary** from `sol-extra-high-habits` (search when facts may have changed; cite load-bearing claims; no confident fiction). Keep answers caveman-lite unless user asked for depth.
+
+## Full pack (read SKILL.md)
+
+When user asks for frontier / Sol / Fable habits, or `/frontier-habits` / `/sol-habits` / `/fable-habits`:
+
+1. Read `~/skills/frontier-habits-router/SKILL.md` and route.
+2. Apply `sol-extra-high-habits` and/or `fable-5-habits` — short checklists only.
+3. **Never** paste `system_prompts_leaks` files.
+4. Hard architecture → automode planners, not habits alone.
+
+Manifest: `~/skills/FRONTIER_HABITS.md`

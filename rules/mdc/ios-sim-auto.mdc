@@ -1,0 +1,30 @@
+---
+description: Auto-invoke Apple Simulator testing (serve-sim) on iOS/SwiftUI/Expo iOS work — no user mention required
+alwaysApply: true
+---
+
+# iOS Simulator auto-testing (always on)
+
+On **iOS app work**, run simulator agent testing without waiting for the user to ask.
+
+## Triggers (any one)
+
+- SwiftUI / UIKit / Swift / Xcode / `.xcodeproj` / `.xcworkspace` / `Package.swift` (app)
+- iOS / iPadOS / watchOS / Simulator / `simctl` / TestFlight
+- Expo or React Native **iOS** target / `ios/` folder
+- Building/fixing/polishing Apple mobile UI
+- After any meaningful iOS UI or navigation code change in-session
+
+## Skip only when
+
+- Android-only, web-only, pure docs
+- User: `skip sim` / `no simulator` / `don't test on sim`
+
+## Action
+
+1. `[Skill: ios-sim-auto → serve-sim]`
+2. Read `~/skills/ios-sim-auto/SKILL.md` then `~/skills/serve-sim/SKILL.md`
+3. Boot sim if needed → install/launch → `npx serve-sim --detach -q` → drive UI → verify → report
+4. **Do the taps yourself**
+
+Design: `premium-ui` thesis → `swiftui-design` / `apple-hig` / `liquid-glass`. This rule adds **runtime verification**.

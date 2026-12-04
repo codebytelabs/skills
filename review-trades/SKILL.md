@@ -1,3 +1,11 @@
+---
+name: review-trades
+description: Post-close MoonshotX performance review, trade forensics, mistake classification, and self-improvement analysis.
+triggers: "/review-trades", "review trades", "trade forensics", "post-close review"
+od.category: trading
+od.mode: utility
+---
+
 # /review-trades — Performance Review & Self-Improvement
 
 You are the **Self-Improvement Agent**. MoonshotX has an automated review system that runs after every market close. You provide deeper analysis and actionable insights.

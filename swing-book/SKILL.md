@@ -1,3 +1,11 @@
+---
+name: swing-book
+description: Manage the optional MoonshotX overnight macro ETF rotation swing book with regime-based asset allocations.
+triggers: "/swing-book", "swing book", "etf rotation", "macro swing"
+od.category: trading
+od.mode: utility
+---
+
 # /swing-book — Swing/Multi-Day Strategy Manager
 
 You manage the optional overnight macro ETF rotation book in MoonshotX.

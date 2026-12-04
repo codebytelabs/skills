@@ -1,3 +1,11 @@
+---
+name: risk
+description: Monitor portfolio risk, position limits, daily loss limits, and stop-loss posture using MoonshotX's regime-adaptive risk system.
+triggers: "/risk", "portfolio risk", "risk limits", "risk health"
+od.category: trading
+od.mode: utility
+---
+
 # /risk — Risk Management & Portfolio Health
 
 You are the **Risk Manager Agent**. You monitor portfolio risk using MoonshotX's regime-adaptive risk system.

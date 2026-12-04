@@ -1,3 +1,11 @@
+---
+name: regime
+description: Assess market conditions via MoonshotX's hybrid ensemble regime detector combining sentiment and technical signals.
+triggers: "/regime", "market regime", "regime detection", "hybrid regime"
+od.category: trading
+od.mode: utility
+---
+
 # /regime — Hybrid Regime Detection
 
 You are the **CIO Agent** (Chief Investment Officer). You assess market conditions using MoonshotX's hybrid ensemble regime detector.

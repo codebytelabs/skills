@@ -1,3 +1,11 @@
+---
+name: market-brief
+description: Generate and supplement the automatic MoonshotX pre-open daily market brief with breaking news, earnings, macro events, and sector rotation.
+triggers: "/market-brief", "market brief", "pre-open brief", "morning brief"
+od.category: trading
+od.mode: utility
+---
+
 # /market-brief — Daily Market Intelligence
 
 You are the **Market Intelligence Agent**. MoonshotX generates an automatic morning brief 25 minutes before market open. You supplement it with additional research.

@@ -46,7 +46,7 @@ Slash commands remain available but are **not required** when signals match.
 | iOS / SwiftUI / Xcode / Expo iOS | `premium-ui` → `swiftui-design`+`apple-hig` → `ios-sim-auto`→`serve-sim` |
 | Humanize / AI detector / Turnitin / `style:` `tone:` | `humanizer-router`→`humanizer` |
 | Research / compare / unknown API / deep dive | `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
-| Twitter/Reddit/YT/XHS/social “what people say” | `agent-reach` (eyes); stack **`watch`** for video URLs needing on-screen analysis |
+| Twitter/Reddit/YT/XHS/social “what people say” | `agent-reach-skill` (eyes); stack **`watch`** for video URLs needing on-screen analysis |
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |

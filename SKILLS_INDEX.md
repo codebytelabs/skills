@@ -135,6 +135,18 @@ At the start of any session, load this file to instantly find the right skill:
 | deck-swiss-international | `deck-swiss-international` | 16 列网格 + 单一饱和 accent + 22 个锁死版面 (Klein Blue / Lemon / Mint / Safety Orange) |  |
 | ppt-keynote | `ppt-keynote` | 苹果 Keynote 级别幻灯片, 一屏一卡, 键盘左右切换 |  |
 
+## Trading (7)
+
+| Skill Name | Folder | Description | Trigger Phrases |
+|---|---|---|---|
+| market-brief | `market-brief` | Generate and supplement the automatic MoonshotX pre-open daily market brief with breaking news, earnings, macro events,  | /market-brief", "market brief", "pre-open brief", "morning brief |
+| quant | `quant` | Quantitative research and trading strategy development using MoonshotX data, hypothesis testing, backtesting, and statis | /quant", "quant research", "alpha research", "strategy backtest |
+| regime | `regime` | Assess market conditions via MoonshotX's hybrid ensemble regime detector combining sentiment and technical signals. | /regime", "market regime", "regime detection", "hybrid regime |
+| review-trades | `review-trades` | Post-close MoonshotX performance review, trade forensics, mistake classification, and self-improvement analysis. | /review-trades", "review trades", "trade forensics", "post-close review |
+| risk | `risk` | Monitor portfolio risk, position limits, daily loss limits, and stop-loss posture using MoonshotX's regime-adaptive risk | /risk", "portfolio risk", "risk limits", "risk health |
+| swing-book | `swing-book` | Manage the optional MoonshotX overnight macro ETF rotation swing book with regime-based asset allocations. | /swing-book", "swing book", "etf rotation", "macro swing |
+| trade | `trade` | Execute, validate, and monitor trades and positions via the MoonshotX autonomous execution backend at localhost:8000. | /trade", "execute trade", "submit order", "moonshot trade |
+
 ## Trading Quant (1)
 
 | Skill Name | Folder | Description | Trigger Phrases |
@@ -176,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (302)
+## General (295)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -355,7 +367,6 @@ At the start of any session, load this file to instantly find the right skill:
 | land-and-deploy | `land-and-deploy` | Land and deploy workflow. (gstack) | - merge and deploy |
 | login-flow | `login-flow` | Mobile login and authentication flow screens | - login |
 | logo-creator | `logo-creator` | Create professional logos through an intelligent, iterative design process. Use this skill when the user wants to create |  |
-| market-brief | `market-brief` | You are the **Market Intelligence Agent**. MoonshotX generates an automatic morning brief 25 minutes before market open. |  |
 | marketing-psychology | `marketing-psychology` | \| | - "marketing psychology |
 | mcp-server-builder-guide | `mcp-server-builder-guide` | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to ext |  |
 | memory-context-management | `memory-context-management` | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user pr |  |
@@ -397,7 +408,6 @@ At the start of any session, load this file to instantly find the right skill:
 | pxpipe | `pxpipe` | >- | pxpipe, pxpipe proxy, image context, anthropic proxy, fable token savings |
 | python-patterns | `python-patterns` | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python |  |
 | python-testing | `python-testing` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.  |  |
-| quant | `quant` | You are the **Quant Research Agent**. You research, design, backtest, and validate trading strategies using MoonshotX da |  |
 | quantitative-research | `quantitative-research` | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform |  |
 | ralph-loop | `ralph-loop` | Ralph Wiggum-inspired automation loop for specification-driven development. Orchestrates task implementation, review, cl |  |
 | reverse-engineer-anything | `rea` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer |
@@ -405,13 +415,10 @@ At the start of any session, load this file to instantly find the right skill:
 | rebranding | `rebranding` | Guide a brand refresh or full rebrand: identify what to keep, what to evolve, and migration strategy without losing equi | - "rebrand |
 | redesign-existing-projects | `redesign-existing-projects` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli |  |
 | redesign-existing-projects | `redesign-skill` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli |  |
-| regime | `regime` | You are the **CIO Agent** (Chief Investment Officer). You assess market conditions using MoonshotX's hybrid ensemble reg |  |
 | release-notes-one-pager | `release-notes-one-pager` | \| | - "release notes |
 | remotion | `remotion` | \| | - "remotion |
 | replicate | `replicate` | \| | - "replicate |
 | reverse-engineer-anything | `reverse-engineer-anything` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer |
-| review-trades | `review-trades` | You are the **Self-Improvement Agent**. MoonshotX has an automated review system that runs after every market close. You |  |
-| risk | `risk` | You are the **Risk Manager Agent**. You monitor portfolio risk using MoonshotX's regime-adaptive risk system. |  |
 | ron-draper | `ron-draper` | >- |  |
 | screenshot | `screenshot` | \| | - "screenshot |
 | screenshots-marketing | `screenshots-marketing` | \| | - "marketing screenshot |
@@ -442,7 +449,6 @@ At the start of any session, load this file to instantly find the right skill:
 | strategic-compact | `strategic-compact` | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary au |  |
 | subagent-driven-development | `subagent-driven-development` | Orchestrates multiple sub-agents for parallel task execution. Delegates specialized work to focused agents while coordin |  |
 | swiftui-design | `swiftui-design` | \| | - "swiftui design |
-| swing-book | `swing-book` | You manage the optional overnight macro ETF rotation book in MoonshotX. |  |
 | swiss-creative-mode-template | `swiss-creative-mode-template` | \| | - "swiss creative mode template |
 | swiss-user-research-video-template | `swiss-user-research-video-template` | \| | - "swiss user research template |
 | taste-skill | `taste-skill` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig |  |
@@ -455,7 +461,6 @@ At the start of any session, load this file to instantly find the right skill:
 | threejs | `threejs` | \| | - "threejs |
 | to-tickets | `to-tickets` | Break a plan, spec, or conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to | - "to tickets |
 | token-router | `token-router` | >- | token router, save tokens, context limit, reduce cost, token efficiency |
-| trade | `trade` | You are the **Trader Agent**. MoonshotX is the autonomous execution backend running at `http://localhost:8000`. |  |
 | trading-signal | `trading-signal` | \| |  |
 | typescript-best-practices | `typescript-best-practices` | Enforces strict TypeScript patterns including type safety, generics, discriminated unions, utility types, and strict com |  |
 | ui-skills | `ui-skills` | \| | - "ui constraints |

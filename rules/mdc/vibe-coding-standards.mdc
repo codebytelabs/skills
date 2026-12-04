@@ -76,7 +76,7 @@ Skills are pre-built, tested workflows (prompt templates, code generators, pipel
 > ⚙️ **Maintainer:** add/remove rows in `~/skills/CORE_SKILLS.md` (canonical compact manifest).  
 > Full catalogue: `SKILLS_INDEX.md` (208 skills) — lookup only, never load whole file.
 
-**Automatic routing:** `~/.cursor/rules/skill-router.mdc` (`alwaysApply: true`) — agent must read matching `SKILL.md` before improvising.
+**Automatic routing:** `~/skills/rules/mdc/skill-router.mdc` (`alwaysApply: true`, compiled into `global_rules.md`) — agent must read matching `SKILL.md` before improvising.
 
 **Session defaults (no slash commands):** `graphify.mdc` + `caveman-default.mdc` + `token-efficiency.mdc` (ponytail ladder for code).
 

@@ -48,7 +48,7 @@ Slash commands remain available but are **not required** when signals match.
 | Research / lookup / compare / unknown API / read URL / deep dive | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
 | Twitter/Reddit/Instagram/Facebook/YT/XHS/Bilibili/V2EX/Xueqiu/LinkedIn/social “what people say” / `/agent-reach` | **`agent-reach`** (auto-invoke read-only platform CLI); stack **`watch`** for video URLs needing on-screen analysis |
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
-| `/brag` / `/brag-slim` / launch video / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI |
+| `/brag` / `/brag-slim` / launch or marketing video / promo content / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI (+ `copywriting`/`ad-creative` if copy needed) |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
@@ -58,7 +58,7 @@ Slash commands remain available but are **not required** when signals match.
 | Break into tickets / tracer bullets / vertical slices / task graph | `to-tickets` (execute: `implement-spec`) |
 | Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |
 | Session handoff / compact conversation for next agent | `handoff` |
-| Financial analysis / hedge fund / portfolio / DCF / comps / earnings / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, fund admin) |
+| Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
 | Charts / crypto / whales / Kronos / trading | Trading rows in `CORE_SKILLS.md` |
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |

@@ -45,15 +45,16 @@ The financial ecosystem is organized into five specialized engines:
                                         │
      ┌───────────────┬──────────────────┼──────────────────┬─────────────────┐
      ▼               ▼                  ▼                  ▼                 ▼
-[1. Quant &     [2. Portfolio &    [3. Risk &         [4. Fundamental &  [5. Fund Admin &
-   Alpha]         Execution]         Regime]            Valuation]          Reporting]
+[1. Quant &     [2. Portfolio &    [3. Risk &         [4. Fundamental &  [5. Fund Admin,
+   Alpha]         Execution]         Regime]            Valuation]          News & Tax]
 - quantitative- - portfolio-       - risk (MoonshotX  - earnings-        - nav-tieout
-  research        manager            policy)            analysis         - data-report
-- quant         - trade            - regime (hybrid   - dcf-model        - docx
-- backtest-     - crypto-com-        detection)       - comps-analysis   - pptx
-  expert          exchange                            - thesis-tracker
-- backtesting-  - review-trades                       - us-stock-
-  strategies                                            analysis
+  research        manager            policy)            analysis         - sec-8k-news
+- quant         - trade            - regime (hybrid   - sec-xbrl-analyst - tax-lot-harvester
+- backtest-     - crypto-com-        detection)       - sec-13f-copycat  - congress-ptr-tracker
+  expert          exchange                            - dcf-model        - data-report
+- backtesting-  - review-trades                       - comps-analysis   - docx / pptx
+  strategies                                          - thesis-tracker
+                                                      - us-stock-analysis
 ```
 
 ---
@@ -73,6 +74,11 @@ When invoked with `/financial <request>` or when a financial task is detected, e
 | **Peer Multiples & Comparable Companies**<br>*"Run peer comps for Tesla", "EV/EBITDA multiple comparison"* | `comps-analysis` | Compiles peer group operating metrics, trading multiples, and statistical benchmarking (median/mean/spread). |
 | **Long/Short Investment Thesis Tracking**<br>*"Is my NVDA thesis still intact?", "Update thesis milestones"* | `thesis-tracker` | Validates thesis drivers against recent earnings, KPI updates, and catalyst dates. |
 | **Live Order Execution & Post-Mortem**<br>*"Execute this trade", "Review yesterday's trade execution"* | `trade` + `review-trades` | Pre-trade risk check → order routing → slippage and timing analysis. |
+| **SEC EDGAR XBRL Numbers & Filings**<br>*"Pull XBRL revenue/EPS for AAPL", "Check 10-Q numbers"* | `sec-xbrl-analyst` (+ `earnings-analysis`) | Fetches exact SEC EDGAR XBRL CompanyFacts + latest 8-K Item 2.02 / EX-99.1 (`facts.py`). |
+| **Institutional 13F Reverse-Engineering**<br>*"Copy Berkshire", "Show Ackman 13F", "What did Scion buy?"* | `sec-13f-copycat` | Parses 13F-HR XML holdings, QoQ diff, and CUSIP-to-ticker weights (`edgar13f.py`). |
+| **Congressional Stock Disclosures**<br>*"What is Pelosi buying?", "Congress trades", "House PTRs"* | `congress-ptr-tracker` | Reads House Clerk PTR index & PDF disclosures under STOCK Act (`ptr.py`). |
+| **SEC 8-K & Ticker News Monitor**<br>*"Check 8-Ks", "Any breaking news on my stocks?"* | `sec-8k-news` | Watches SEC EDGAR 8-K Atom feeds + Yahoo RSS headlines with dedupe state (`news.py`). |
+| **Tax-Lot Accounting & Wash-Sale Harvesting**<br>*"Cost basis", "Tax-loss harvest", "Check wash sale"* | `tax-lot-harvester` | Tracks FIFO/HIFO/specific-ID lots, term, and 30-day wash-sale windows (`lots.py`). |
 | **Fund Administration & NAV Reconciliation**<br>*"Tie out LP statement", "Verify fund NAV pack"* | `nav-tieout` | Recomputes capital accounts line-by-line from custodian/admin NAV pack to catch ledger breaks. |
 
 ---

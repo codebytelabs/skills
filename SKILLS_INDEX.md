@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **370 skills**
+> Total: **375 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (300)
+## General (305)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -243,6 +243,7 @@ At the start of any session, load this file to instantly find the right skill:
 | competitor-branding | `competitor-branding` | Map competitor brand landscapes: color territory, typographic tone, naming patterns, and whitespace to claim. | - "competitor branding |
 | compress | `compress` | > |  |
 | comps-analysis | `comps-analysis` | \| | - "/comps |
+| congress-ptr-tracker | `congress-ptr-tracker` | >- |  |
 | context-engineering | `context-engineering` | Optimizes context window usage through smart loading, compression, masking, and caching. Prevents lost-in-the-middle deg |  |
 | copywriting | `copywriting` | \| | - "copywriting |
 | cost-aware-llm-pipeline | `cost-aware-llm-pipeline` | Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and promp |  |
@@ -428,6 +429,9 @@ At the start of any session, load this file to instantly find the right skill:
 | screenshot | `screenshot` | \| | - "screenshot |
 | screenshots-marketing | `screenshots-marketing` | \| | - "marketing screenshot |
 | search-first | `search-first` | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing cust |  |
+| sec-13f-copycat | `sec-13f-copycat` | >- |  |
+| sec-8k-news | `sec-8k-news` | >- |  |
+| sec-xbrl-analyst | `sec-xbrl-analyst` | >- |  |
 | security-and-hardening | `security-and-hardening` | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integratio |  |
 | security-review | `security-review` | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr |  |
 | security-scan | `security-scan` | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  |  |
@@ -457,6 +461,7 @@ At the start of any session, load this file to instantly find the right skill:
 | swiss-creative-mode-template | `swiss-creative-mode-template` | \| | - "swiss creative mode template |
 | swiss-user-research-video-template | `swiss-user-research-video-template` | \| | - "swiss user research template |
 | taste-skill | `taste-skill` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig |  |
+| tax-lot-harvester | `tax-lot-harvester` | >- |  |
 | tdd-workflow | `tdd-workflow` | Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, the |  |
 | technical-analyst | `technical-analyst` | This skill should be used when analyzing weekly price charts for stocks, stock indices, cryptocurrencies, or forex pairs |  |
 | test-driven-development | `test-driven-development` | Drives development with tests. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you n |  |

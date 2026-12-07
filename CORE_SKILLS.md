@@ -74,7 +74,7 @@ Handled by Cursor alwaysApply rules — **no slash required** when signals match
 | **iOS sim** | iOS / SwiftUI / Expo iOS work | `ios-sim-auto.mdc` → `serve-sim` |
 | **Research** | Unknown facts / lookup / compare / deep dive / URL read | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (auto via dispatch); stack **`watch`** when research hinges on a video’s **visual** content |
 | **Internet eyes** | Twitter/Reddit/Instagram/Facebook/YT captions/XHS/Bilibili/V2EX/Xueqiu/LinkedIn/GitHub/social URLs / “what people say” | **`agent-reach`** → `~/skills/agent-reach/SKILL.md` (auto-invoke via dispatch) — complements gstack/`agent-browser` limbs |
-| **Launch video** | `/brag`, `/brag-slim`, “make a launch video”, “turn this project into a video” | `brag` → `~/skills/brag/SKILL.md` (`brag-slim` + `hyperframes` CLI) |
+| **Launch & marketing video** | `/brag`, `/brag-slim`, “make a launch/marketing video”, “marketing content”, “turn this project into a video” | `brag` → `~/skills/brag/SKILL.md` (`brag-slim` + `hyperframes` CLI) |
 | **Watch video** | YouTube/TikTok/Loom URL, local `.mp4`, screen recording, “what’s on screen”, `/watch` | `watch` → `~/skills/watch/SKILL.md` — frames + transcript; transcript-only → `agent-reach` or `--detail transcript` |
 | **Design** | Any UI (chat intent **or** UI file globs) | `premium-ui` thesis → platform stack (`anti-ai-slop-ui.mdc` + `premium-ui-files.mdc`) |
 | **Brand** | Naming / domain / brand kit / identity | `brand-factory` (`BRAND_FACTORY.md`) |
@@ -171,7 +171,11 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Market regime detection & adaptive risk governance | `risk` + `regime` (MoonshotX) |
 | Institutional DCF models (5-yr projections, WACC, sensitivity) | `dcf-model` (`/dcf`) |
 | Peer valuation & comparable companies (multiples, benchmarking) | `comps-analysis` (`/comps`) |
-| Post-earnings analysis, 10-Q/10-K extraction, beat/miss & guidance | `earnings-analysis` (`/earnings`) |
+| Post-earnings analysis, 10-Q/10-K extraction, beat/miss & guidance | `earnings-analysis` (`/earnings`), `sec-xbrl-analyst` (SEC XBRL facts) |
+| Institutional 13F holdings reverse-engineering & QoQ diff | `sec-13f-copycat` (`edgar13f.py`) |
+| Congressional stock trade disclosures (Pelosi / House PTRs) | `congress-ptr-tracker` (`ptr.py`) |
+| SEC 8-K material filings & ticker RSS news monitor | `sec-8k-news` (`news.py`) |
+| Cost-basis lots, tax-loss harvesting & 30-day wash-sale checks | `tax-lot-harvester` (`lots.py`) |
 | Long/short investment thesis & catalyst tracker | `thesis-tracker` (`/thesis`) |
 | Fund administration NAV tie-out & capital account reconciliation | `nav-tieout` (`/nav`) |
 | Systematic alpha research, factor models, statistical arbitrage | `quantitative-research`, `quant` |

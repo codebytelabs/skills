@@ -53,7 +53,7 @@ Slash commands remain available but are **not required** when signals match.
 | Research / lookup / compare / unknown API / read URL / deep dive | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
 | Twitter/Reddit/Instagram/Facebook/YT/XHS/Bilibili/V2EX/Xueqiu/LinkedIn/social “what people say” / `/agent-reach` | **`agent-reach`** (auto-invoke read-only platform CLI); stack **`watch`** for video URLs needing on-screen analysis |
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
-| `/brag` / `/brag-slim` / launch video / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI |
+| `/brag` / `/brag-slim` / launch or marketing video / promo content / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI (+ `copywriting`/`ad-creative` if copy needed) |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
@@ -63,7 +63,7 @@ Slash commands remain available but are **not required** when signals match.
 | Break into tickets / tracer bullets / vertical slices / task graph | `to-tickets` (execute: `implement-spec`) |
 | Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |
 | Session handoff / compact conversation for next agent | `handoff` |
-| Financial analysis / hedge fund / portfolio / DCF / comps / earnings / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, fund admin) |
+| Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
 | Charts / crypto / whales / Kronos / trading | Trading rows in `CORE_SKILLS.md` |
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
@@ -125,10 +125,10 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 11 | Browser QA, “test the site”, click through, Playwright, gstack browse limbs | `agent-browser` + `playwright-testing` / `e2e-tester`; MCP browser; gstack browse — complements `agent-reach` eyes |
 | 12 | Film / image / video / storyboard / OpenArt / Higgsfield | **Generate:** default **`openart-router`** (paid OpenArt sub — stills, clips, Smart Shot). **`higgsfield-router`** when user names Higgsfield or needs Soul ID, `generate_3d`, marketing/shorts studio, lipsync MCP. Then `FILM_SKILLS.md` craft skills. **Consume** reference video → `watch` |
 | 12b | 3D model / GLB / mesh / image-to-3d / text-to-3d / Trellis / Meshy / CAD part / turntable | **`render-3d-router`** → Higgsfield `generate_3d` (organic/product) or `cad-render` (parametric) or `fal-3d` |
-| 12c | `/brag` · `/brag-slim` · “brag about this” · “make a launch video” · “product demo video” · “turn this project into a video” · “shareable video of what I built” | **`brag`** (`~/skills/brag`; auto-switches to `brag-slim` on Opus/Sonnet 5.5 or Fable 5.2 unless `--full` or `--voice`) + Hyperframes CLI (`hyperframes`, `hyperframes-cli`, `media-use`) |
+| 12c | `/brag` · `/brag-slim` · “brag about this” · “make a launch video” · “marketing video” · “marketing content” · “promo video” · “product demo video” · “turn this project into a video” · “shareable video of what I built” | **`brag`** (`~/skills/brag`; auto-switches to `brag-slim` on Opus/Sonnet 5.5 or Fable 5.2 unless `--full` or `--voice`) + Hyperframes CLI (`hyperframes`, `hyperframes-cli`, `media-use`); stack `copywriting` / `ad-creative` when non-video marketing copy or ads are requested |
 | 13 | Story / novel / chapter / fiction | `fiction-router` |
 | 13b | Reverse engineer, decompile, disassemble, inspect binary, binary analysis, Electron/ASAR reversing, APK/IPA decompile, shipped app without source, Hopper/Ghidra/IDA, “how does [feature] work in [app]” without source, `rea` | **`reverse-engineer-anything`** (`rea` MCP / CLI fallback). Skip when the source repo already explains it |
-| 14 | Financial analysis, hedge fund, portfolio management, rebalance, DCF, comps, earnings analysis, backtest, quant research, market regime, risk limits, NAV tie-out, `/financial`, `/hedgefund`, `/portfolio` | **`financial`** superlink orchestrator → routes to `portfolio-manager`, `risk`, `quant`, `quantitative-research`, `backtest-expert`, `dcf-model`, `comps-analysis`, `earnings-analysis`, `thesis-tracker`, `nav-tieout` |
+| 14 | Financial analysis, hedge fund, portfolio management, rebalance, DCF, comps, earnings analysis, SEC EDGAR / 13F / XBRL / 8-K, Congress / Pelosi trades, tax-loss harvesting, wash sale, backtest, quant research, market regime, risk limits, NAV tie-out, `/financial`, `/hedgefund`, `/portfolio` | **`financial`** superlink orchestrator → routes to `portfolio-manager`, `risk`, `quant`, `quantitative-research`, `backtest-expert`, `dcf-model`, `comps-analysis`, `earnings-analysis`, `sec-xbrl-analyst`, `sec-13f-copycat`, `congress-ptr-tracker`, `sec-8k-news`, `tax-lot-harvester`, `thesis-tracker`, `nav-tieout` |
 | 15 | PR review / commit message only | `caveman-review` / `caveman-commit` |
 | 15b | Full code review / Python review / fresh-context audit | `verification-loop` + `/code-review` or `/python-review` (+ subagent/fresh context) |
 | 15c | TDD / write tests first / test coverage / eval suite / `pytest` | `tdd-workflow` (+ `python-testing` for `.py`) or `eval-harness` |

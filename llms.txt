@@ -1,7 +1,7 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Total skills: 365
+Total skills: 370
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
@@ -12,7 +12,7 @@ addy-context-engineering | addy-context-engineering | Optimizes agent context se
 addy-performance-optimization | addy-performance-optimization | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements ex | 
 after-hours-editorial-template | after-hours-editorial-template | | | - "after hours editorial template
 agent-browser | agent-browser | | | - "browser
-agent-reach-skill | agent-reach | > | - twitter / 推特 / x.com / tweet
+agent-reach | agent-reach | > | 
 ai-music-album | ai-music-album | | | - "ai music
 algorithmic-art | algorithmic-art | | | - "algorithmic art
 api-and-interface-design | api-and-interface-design | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr | 
@@ -30,6 +30,8 @@ autoplan | autoplan | Auto-review pipeline — reads the full CEO, design, eng, 
 backend-patterns | backend-patterns | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a | 
 backtest-expert | backtest-expert | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or valid | 
 backtesting-trading-strategies | backtesting-trading-strategies | Backtest crypto and traditional trading strategies against historical | 
+brag | brag | Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says | 
+brag-slim | brag-slim | Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One f | 
 brainstorming | brainstorming | | | - "brainstorm
 brand-audit | brand-audit | Audit an existing brand identity for consistency, contrast, modern standards, and alignment with audience expectations. | - "brand audit
 brand-context | brand-context | Foundation skill that captures and stores core brand context — identity, audience, positioning, values, and voice. Use w | 
@@ -206,6 +208,8 @@ high-end-visual-design | high-end-visual-design | Teaches the AI to design like 
 html-ppt-retro-quarterly-review | html-ppt-retro-quarterly-review | | | - "retro quarterly review
 humanizer | humanizer | >- | humanize, humanizer, AI detector, Turnitin, plagiarism, less AI-written, deplagi
 humanizer-router | humanizer-router | >- | humanizer router, humanize text, pass AI detector, rewrite my draft
+hyperframes | hyperframes | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, | 
+hyperframes-cli | hyperframes-cli | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and reco | 
 idea-refine | idea-refine | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea | 
 image-enhancer | image-enhancer | | | - "enhance image
 image-prompt-studio | image-prompt-studio | Turn short "image codes" (like /droneview, /polaroid, /cctv, /fisheye, /photobooth) and trending looks (Instagram influe | 
@@ -231,6 +235,7 @@ logo-creator | logo-creator | Create professional logos through an intelligent, 
 market-brief | market-brief | Generate and supplement the automatic MoonshotX pre-open daily market brief with breaking news, earnings, macro events,  | /market-brief", "market brief", "pre-open brief", "morning brief
 marketing-psychology | marketing-psychology | | | - "marketing psychology
 mcp-server-builder-guide | mcp-server-builder-guide | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to ext | 
+media-use | media-use | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and genera | 
 memory-context-management | memory-context-management | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user pr | 
 minimalist-skill | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra | 
 minimalist-ui | minimalist-ui | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra | 

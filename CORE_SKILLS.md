@@ -72,8 +72,9 @@ Handled by Cursor alwaysApply rules — **no slash required** when signals match
 | **Code writes** | Every coding task | Ponytail ladder in `token-efficiency.mdc` + `~/skills/ponytail/SKILL.md` |
 | **Product factory** | New app / full-product idea | `product-factory.mdc` → `product-factory` hands-off — see `PRODUCT_FACTORY.md` |
 | **iOS sim** | iOS / SwiftUI / Expo iOS work | `ios-sim-auto.mdc` → `serve-sim` |
-| **Research** | Unknown facts / compare / deep dive | `deep-research-agent` (auto via dispatch); stack **`watch`** when research hinges on a video’s **visual** content |
-| **Internet eyes** | Twitter/Reddit/YT captions/XHS/social URLs / “what people say” | `agent-reach` → `~/skills/agent-reach-skill/SKILL.md` (auto via dispatch) — complements gstack/`agent-browser` limbs |
+| **Research** | Unknown facts / lookup / compare / deep dive / URL read | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (auto via dispatch); stack **`watch`** when research hinges on a video’s **visual** content |
+| **Internet eyes** | Twitter/Reddit/Instagram/Facebook/YT captions/XHS/Bilibili/V2EX/Xueqiu/LinkedIn/GitHub/social URLs / “what people say” | **`agent-reach`** → `~/skills/agent-reach/SKILL.md` (auto-invoke via dispatch) — complements gstack/`agent-browser` limbs |
+| **Launch video** | `/brag`, `/brag-slim`, “make a launch video”, “turn this project into a video” | `brag` → `~/skills/brag/SKILL.md` (`brag-slim` + `hyperframes` CLI) |
 | **Watch video** | YouTube/TikTok/Loom URL, local `.mp4`, screen recording, “what’s on screen”, `/watch` | `watch` → `~/skills/watch/SKILL.md` — frames + transcript; transcript-only → `agent-reach` or `--detail transcript` |
 | **Design** | Any UI (chat intent **or** UI file globs) | `premium-ui` thesis → platform stack (`anti-ai-slop-ui.mdc` + `premium-ui-files.mdc`) |
 | **Brand** | Naming / domain / brand kit / identity | `brand-factory` (`BRAND_FACTORY.md`) |
@@ -89,7 +90,7 @@ Handled by Cursor alwaysApply rules — **no slash required** when signals match
 | User edits `CLAUDE.md`, memory | `compress` | Caveman compress + `.original.md` backup |
 | Complex multi-step before code | `sequential-thinking-workflow` | Hypothesis → evidence → plan |
 | Unknown facts / vendor compare | `deep-research-agent` | Multi-source research |
-| Social platforms / YT captions / clean URL read | `agent-reach` | Free CLIs; `agent-reach doctor` first |
+| Social platforms / YT captions / clean URL read | `agent-reach` | Read-only JSON CLI (`agent-reach channels` / `agent-reach read <url>`) |
 | Video watch (multimodal) / screen recording | `watch` / `/watch` | `~/skills/watch`; stack on research when YT needs visuals |
 | PR / commit terse | `caveman-review` / `caveman-commit` | One-line / ≤50 char subject |
 
@@ -113,6 +114,7 @@ Handled by Cursor alwaysApply rules — **no slash required** when signals match
 | Product / UGC ad | `film-ad-creator` / `/ad-creator` |
 | YouTube retention | `film-youtube-director` / `/youtube-director` |
 | Non-Higgsfield fallback | `fal-generate`, `fal-kling-o3`, `sora` |
+| Launch / product demo video from codebase | `brag` / `/brag` (`brag-slim`, `hyperframes`) |
 | **3D mesh / CAD** | `render-3d-router` / `/render-3d` — see `RENDER_3D.md` |
 
 ---

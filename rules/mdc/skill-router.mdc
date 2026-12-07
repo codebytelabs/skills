@@ -45,9 +45,10 @@ Slash commands remain available but are **not required** when signals match.
 | Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` |
 | iOS / SwiftUI / Xcode / Expo iOS | `premium-ui` → `swiftui-design`+`apple-hig` → `ios-sim-auto`→`serve-sim` |
 | Humanize / AI detector / Turnitin / `style:` `tone:` | `humanizer-router`→`humanizer` |
-| Research / compare / unknown API / deep dive | `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
-| Twitter/Reddit/YT/XHS/social “what people say” | `agent-reach-skill` (eyes); stack **`watch`** for video URLs needing on-screen analysis |
+| Research / lookup / compare / unknown API / read URL / deep dive | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
+| Twitter/Reddit/Instagram/Facebook/YT/XHS/Bilibili/V2EX/Xueqiu/LinkedIn/social “what people say” / `/agent-reach` | **`agent-reach`** (auto-invoke read-only platform CLI); stack **`watch`** for video URLs needing on-screen analysis |
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
+| `/brag` / `/brag-slim` / launch video / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |

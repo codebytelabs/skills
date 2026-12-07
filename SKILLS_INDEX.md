@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **365 skills**
+> Total: **370 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (295)
+## General (300)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -199,7 +199,7 @@ At the start of any session, load this file to instantly find the right skill:
 | addy-performance-optimization | `addy-performance-optimization` | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements ex |  |
 | after-hours-editorial-template | `after-hours-editorial-template` | \| | - "after hours editorial template |
 | agent-browser | `agent-browser` | \| | - "browser |
-| agent-reach | `agent-reach-skill` | > | - twitter / 推特 / x.com / tweet |
+| agent-reach | `agent-reach` | > |  |
 | ai-music-album | `ai-music-album` | \| | - "ai music |
 | algorithmic-art | `algorithmic-art` | \| | - "algorithmic art |
 | api-and-interface-design | `api-and-interface-design` | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr |  |
@@ -216,6 +216,8 @@ At the start of any session, load this file to instantly find the right skill:
 | backend-patterns | `backend-patterns` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a |  |
 | backtest-expert | `backtest-expert` | Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or valid |  |
 | backtesting-trading-strategies | `backtesting-trading-strategies` | Backtest crypto and traditional trading strategies against historical |  |
+| brag | `brag` | Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says |  |
+| brag-slim | `brag-slim` | Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One f |  |
 | brainstorming | `brainstorming` | \| | - "brainstorm |
 | brand-audit | `brand-audit` | Audit an existing brand identity for consistency, contrast, modern standards, and alignment with audience expectations. | - "brand audit |
 | brand-context | `brand-context` | Foundation skill that captures and stores core brand context — identity, audience, positioning, values, and voice. Use w |  |
@@ -348,6 +350,8 @@ At the start of any session, load this file to instantly find the right skill:
 | high-end-visual-design | `high-end-visual-design` | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animati |  |
 | html-ppt-retro-quarterly-review | `html-ppt-retro-quarterly-review` | \| | - "retro quarterly review |
 | humanizer-router | `humanizer-router` | >- | humanizer router, humanize text, pass AI detector, rewrite my draft |
+| hyperframes | `hyperframes` | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, |  |
+| hyperframes-cli | `hyperframes-cli` | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and reco |  |
 | idea-refine | `idea-refine` | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea |  |
 | image-enhancer | `image-enhancer` | \| | - "enhance image |
 | image-prompt-studio | `image-prompt-studio` | Turn short "image codes" (like /droneview, /polaroid, /cctv, /fisheye, /photobooth) and trending looks (Instagram influe |  |
@@ -369,6 +373,7 @@ At the start of any session, load this file to instantly find the right skill:
 | logo-creator | `logo-creator` | Create professional logos through an intelligent, iterative design process. Use this skill when the user wants to create |  |
 | marketing-psychology | `marketing-psychology` | \| | - "marketing psychology |
 | mcp-server-builder-guide | `mcp-server-builder-guide` | Guides the creation of custom MCP (Model Context Protocol) servers using FastMCP, mcp-framework, or official SDKs to ext |  |
+| media-use | `media-use` | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and genera |  |
 | memory-context-management | `memory-context-management` | Guides persistent memory usage, context retention, and knowledge-base patterns to maintain project awareness and user pr |  |
 | minimalist-ui | `minimalist-skill` | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra |  |
 | minimalist-ui | `minimalist-ui` | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gra |  |

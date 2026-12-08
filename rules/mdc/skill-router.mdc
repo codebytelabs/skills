@@ -42,7 +42,8 @@ Slash commands remain available but are **not required** when signals match.
 | `/unlazy` / tree N / don’t stop until done / half-done work | `unlazy` (GATES.md + checks; not one-liners) |
 | New app / SaaS / build whole product / hands-off | `product-factory` (+ `brand-factory` if name unset) |
 | Brand name / brand kit / domain / logo / brand identity / brand audit / rebrand | `brand-factory` → `brand-naming` → `brand-identity` (measured logo/type/palette) → `brand-guidelines`; existing brand gap → `ron-draper` + `brand-audit`; refresh → `rebranding` |
-| Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` |
+| Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` (+ `unslop-anything` `detect.js` gate) |
+| Audit / unslop / polish existing web or mobile UI (`/unslop-anything`) | **`unslop-anything`** (`detect.js` + `record.js` + `review`/`treat`/`style`) + `redesign-existing-projects` |
 | iOS / SwiftUI / Xcode / Expo iOS | `premium-ui` → `swiftui-design`+`apple-hig` → `ios-sim-auto`→`serve-sim` |
 | Humanize / AI detector / Turnitin / `style:` `tone:` | `humanizer-router`→`humanizer` |
 | Research / lookup / compare / unknown API / read URL / deep dive | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |

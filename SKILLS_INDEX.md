@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **375 skills**
+> Total: **376 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (305)
+## General (306)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -476,6 +476,7 @@ At the start of any session, load this file to instantly find the right skill:
 | ui-skills | `ui-skills` | \| | - "ui constraints |
 | ui-ux-pro-max | `ui-ux-pro-max` | UI/UX design intelligence for web and mobile. Searchable local database with 84 styles, 192 color palettes, 74 font pair |  |
 | unlazy | `unlazy` | Anti-laziness execution discipline for substantial tasks. Use when work keeps coming back half done, when an agent repor | unlazy, tree N, GATES.md, do not stop until done, half done, exhaustive, stall a |
+| unslop-anything | `unslop-anything` | Find and fix AI-generated, vibe-coded, or template-looking UI and UX in mobile apps, web apps, and websites. Mobile - Sw |  |
 | us-stock-analysis | `us-stock-analysis` | Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technic |  |
 | using-agent-skills | `using-agent-skills` | Discovers and invokes agent skills. Use when starting a session or when you need to discover which skill applies to the  |  |
 | uxp-banner-design | `uxp-banner-design` | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI |  |

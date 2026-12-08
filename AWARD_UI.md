@@ -17,6 +17,7 @@ Several “design skills” were **stubs** (~40 lines pointing upstream). They a
 | `frontend-design` | Anthropic anti-slop design lead | ~673k installs |
 | `taste-skill` | High-agency taste / variance | Leonxlnx (~263k) |
 | `impeccable` | Brand vs product craft system | pbakaus (~196k) |
+| `unslop-anything` | 45-rule cross-platform code detector (`detect.js`) + wiring safety net (`record.js`) + UX critique | erkamyaman (~3.4k★, 864 tests) |
 | `ui-ux-pro-max` | Patterns + heuristics | nextlevelbuilder (~270k) |
 | `web-design-guidelines` | Vercel web guidelines | vercel-labs (~469k) |
 | `high-end-visual-design` | Premium visual direction | taste pack |
@@ -38,7 +39,7 @@ Several “design skills” were **stubs** (~40 lines pointing upstream). They a
 | SaaS / dashboard | `ui-ux-pro-max` + `shadcn-ui` |
 | Motion-forward site | `gpt-taste` + GSAP/framer skills |
 | iOS | `swiftui-design` → `apple-hig` → `liquid-glass?` → sim QA |
-| Redesign | `redesign-existing-projects` |
+| Redesign / UX audit | `unslop-anything` (`detect.js` + `record.js`) + `redesign-existing-projects` |
 
 ### Tier B — accents
 `minimalist-ui`, `industrial-brutalist-ui`, `uxp-*` (pro-max companions), `accessibility-a11y`
@@ -52,6 +53,7 @@ Several “design skills” were **stubs** (~40 lines pointing upstream). They a
 | `/premium-ui` | Full orchestrator |
 | `/anti-slop` | Same + force critique against ban list |
 | `/design` | → `design-router` then `premium-ui` |
+| `/unslop-anything` | Cross-platform 45-rule static detector + UX audit/treatment (`~/skills/unslop-anything`) |
 
 ---
 

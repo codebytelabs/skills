@@ -1,7 +1,7 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Total skills: 375
+Total skills: 376
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
@@ -356,6 +356,7 @@ typescript-best-practices | typescript-best-practices | Enforces strict TypeScri
 ui-skills | ui-skills | | | - "ui constraints
 ui-ux-pro-max | ui-ux-pro-max | UI/UX design intelligence for web and mobile. Searchable local database with 84 styles, 192 color palettes, 74 font pair | 
 unlazy | unlazy | Anti-laziness execution discipline for substantial tasks. Use when work keeps coming back half done, when an agent repor | unlazy, tree N, GATES.md, do not stop until done, half done, exhaustive, stall a
+unslop-anything | unslop-anything | Find and fix AI-generated, vibe-coded, or template-looking UI and UX in mobile apps, web apps, and websites. Mobile - Sw | 
 us-stock-analysis | us-stock-analysis | Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technic | 
 using-agent-skills | using-agent-skills | Discovers and invokes agent skills. Use when starting a session or when you need to discover which skill applies to the  | 
 uxp-banner-design | uxp-banner-design | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with AI | 

@@ -47,7 +47,8 @@ Slash commands remain available but are **not required** when signals match.
 | `/unlazy` / tree N / don’t stop until done / half-done work | `unlazy` (GATES.md + checks; not one-liners) |
 | New app / SaaS / build whole product / hands-off | `product-factory` (+ `brand-factory` if name unset) |
 | Brand name / brand kit / domain / logo / brand identity / brand audit / rebrand | `brand-factory` → `brand-naming` → `brand-identity` (measured logo/type/palette) → `brand-guidelines`; existing brand gap → `ron-draper` + `brand-audit`; refresh → `rebranding` |
-| Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` |
+| Any UI (web/SaaS/landing/dashboard/component/theme/CSS) | `premium-ui` → stack in `AWARD_UI.md` (+ `unslop-anything` `detect.js` gate) |
+| Audit / unslop / polish existing web or mobile UI (`/unslop-anything`) | **`unslop-anything`** (`detect.js` + `record.js` + `review`/`treat`/`style`) + `redesign-existing-projects` |
 | iOS / SwiftUI / Xcode / Expo iOS | `premium-ui` → `swiftui-design`+`apple-hig` → `ios-sim-auto`→`serve-sim` |
 | Humanize / AI detector / Turnitin / `style:` `tone:` | `humanizer-router`→`humanizer` |
 | Research / lookup / compare / unknown API / read URL / deep dive | **`agent-reach`** (`web search` / `read`) + `deep-research-agent` (+ Sol); stack **`watch`** for YouTube/video when visuals matter |
@@ -109,7 +110,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 1b | `/unlazy` · `tree N` · `gates` · “do not stop until done” · “half done” · “finish properly” · “exhaustive not fast” · long autonomous build that must not stall at 80% | **`unlazy`** — write `GATES.md` + `gate-check`; stack with factory/UI. **Not** one-liners / Q&A |
 | 2 | New app, SaaS, “build me …”, idea→product, hands-off, full stack from scratch, greenfield product | `product-factory` (hands-off); **brand-factory inline if name unset**; design phases still use `premium-ui`; **stack `unlazy` gates** on the implementation pass |
 | 3 | Brand name, product naming, startup name, brand kit, brand identity, logo design, logo system, domain available / “is X.com free”, visual identity, brand guidelines, brand audit, rebrand, competitor brand landscape | **`brand-factory`** (auto mode: full / name / kit) → `brand-naming` (metaphors + phonosemantics) → `domain-name-brainstormer` → `brand-guidelines` → **`brand-identity`** (measured logo, type, palette with WCAG/APCA gates & tokens) / `brandkit` / `logo-creator`. **Existing product audit/story gap** → stack **`ron-draper`** + **`brand-audit`**. **Rebrand/refresh** → **`rebranding`**. **Competitor landscape** → **`competitor-branding`**. Voice/positioning-only → `brand-voice` / `brand-positioning` |
-| 4 | **Any UI** — UI/UX, interface, screen, page, layout, component, landing, hero, dashboard, theme, Tailwind/CSS, shadcn, Figma→UI, polish, redesign, “looks”, styling; **or** editing `components/` `ui/` `*.tsx`/`*.jsx`/`*.vue`/`*.css` / SwiftUI Views | **`premium-ui` thesis first** (reuse `BRAND.md` if present) → platform stack in `AWARD_UI.md` |
+| 4 | **Any UI** — UI/UX, interface, screen, page, layout, component, landing, hero, dashboard, theme, Tailwind/CSS, shadcn, Figma→UI, polish, redesign, “looks”, styling, “unslop”, `/unslop-anything`; **or** editing `components/` `ui/` `*.tsx`/`*.jsx`/`*.vue`/`*.css` / SwiftUI Views | **`premium-ui` thesis first** (reuse `BRAND.md` if present) → platform stack in `AWARD_UI.md`. For **auditing/polishing/redesigning existing UI**, stack **`unslop-anything`** (`detect.js` 45-rule scanner + `record.js` wiring check) |
 | 5 | iOS / SwiftUI / UIKit / Xcode / Expo iOS / Simulator / `.xcodeproj` (after or with row 4) | Stack: `premium-ui` → `swiftui-design`+`apple-hig`(+`liquid-glass`). After UI code: `ios-sim-auto`→`serve-sim` |
 | 6 | Humanize, AI detector, Turnitin, plagiarism, “less AI”, `style:` / `tone:` | `humanizer-router`→`humanizer` |
 | 7 | Research, lookup, fact-check, compare vendors, “what’s best”, unknown API/lib, deep dive, read URL, cite sources | **`agent-reach`** (`agent-reach web search` / `agent-reach read <url>` / social/GitHub channels) + `deep-research-agent` + Brave/Perplexity MCP; apply `sol-extra-high-habits` search rules; **stack `watch`** when a YouTube (or other video) URL is central to the question or research needs **on-screen** evidence (demo, UI, ad creative, talk slides) — captions-only → `agent-reach` is enough |
@@ -375,7 +376,7 @@ Manifest: `~/skills/FRONTIER_HABITS.md`
 2. **Read** `~/skills/premium-ui/SKILL.md` and run the **Design Thesis gate** (or reuse an in-session thesis if already written for this surface).
 3. Then read the platform stack from that skill / `~/skills/AWARD_UI.md` (`design-router` only as secondary router).
 4. For iOS: still run thesis → `swiftui-design` + `apple-hig` (+ `liquid-glass` if needed) → later `ios-sim-auto`.
-5. After UI lands: self-critique vs hard ban list; fix before claiming done.
+5. After UI lands (or when auditing/polishing existing UI): run `node ~/skills/unslop-anything/scripts/detect.js <src>` and self-critique vs hard ban list; fix before claiming done (use `node ~/skills/unslop-anything/scripts/record.js <src>` before redesigns to guard links/handlers).
 6. Prefer browser MCP or Simulator screenshots when a preview exists.
 
 ## Hard ban (ship blockers)

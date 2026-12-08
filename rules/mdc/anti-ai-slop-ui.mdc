@@ -24,7 +24,7 @@ alwaysApply: true
 2. **Read** `~/skills/premium-ui/SKILL.md` and run the **Design Thesis gate** (or reuse an in-session thesis if already written for this surface).
 3. Then read the platform stack from that skill / `~/skills/AWARD_UI.md` (`design-router` only as secondary router).
 4. For iOS: still run thesis → `swiftui-design` + `apple-hig` (+ `liquid-glass` if needed) → later `ios-sim-auto`.
-5. After UI lands: self-critique vs hard ban list; fix before claiming done.
+5. After UI lands (or when auditing/polishing existing UI): run `node ~/skills/unslop-anything/scripts/detect.js <src>` and self-critique vs hard ban list; fix before claiming done (use `node ~/skills/unslop-anything/scripts/record.js <src>` before redesigns to guard links/handlers).
 6. Prefer browser MCP or Simulator screenshots when a preview exists.
 
 ## Hard ban (ship blockers)

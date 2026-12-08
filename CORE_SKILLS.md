@@ -252,7 +252,7 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Web/mobile mockup images | `imagegen-frontend-web` / `imagegen-frontend-mobile` |
 | Paywall / pricing UI | `paywall-upgrade-cro` |
 | Login / auth flows | `login-flow` |
-| Redesign / anti-slop polish | `redesign-existing-projects` / `impeccable` |
+| Redesign / anti-slop audit & polish (web & mobile) | `unslop-anything` (`/unslop-anything` + `detect.js` / `record.js`) + `redesign-existing-projects` / `impeccable` |
 | A11y pass | `accessibility-a11y` |
 | Figma → code | `figma-implement-design` |
 

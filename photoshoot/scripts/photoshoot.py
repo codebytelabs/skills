@@ -299,7 +299,7 @@ def cmd_validate(args: argparse.Namespace) -> None:
 
 def cmd_director_prompt(args: argparse.Namespace) -> None:
     variant = "photo" if args.photo else "brief"
-    print(regie.erzeuge(args.brief or "", modus=variant))
+    print(regie.erzeuge(args.brief or "", art=variant))
 
 
 def build_parser() -> argparse.ArgumentParser:

@@ -31,7 +31,7 @@ When a user gives a high-level request like:
 Execute these **6 stages end-to-end** automatically:
 
 ### Stage 1 — Resolve Models, LoRAs, Ecosystem & Trigger Words
-Never guess version IDs or trigger words. Resolve live against Civitai's catalog:
+Read [references/photorealism-and-refs.md](references/photorealism-and-refs.md) for the live-verified photorealism checkpoint/LoRA catalog (`ZImageTurbo`, `Flux1` + `UltraReal Fine-Tune` + `Realistic Skin Texture`, `Krea2`, `Qwen`, `Flux1Kontext`, `SDXL`), Flux `guidance: 2.0–2.3` / `dpmpp_2m+beta` settings, SDXL ≤70-token rule, and reference-image workflows. Never guess version IDs or trigger words. Resolve live against Civitai's catalog:
 ```bash
 python3 ~/skills/cloud-gpu-gen/scripts/cloud_orchestrator.py resolve \
   --checkpoint "Juggernaut XL" --lora "film grain:0.7"

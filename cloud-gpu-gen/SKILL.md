@@ -45,7 +45,7 @@ Deploy (any of): Hub listing `runpod-workers/worker-comfyui` (ships FLUX.1-dev-f
 ```bash
 # runpodctl (docs: runpodctl serverless create) — scale-to-zero endpoint
 runpodctl serverless create --name comfy-gen --template-id <TPL> --gpu-id "NVIDIA GeForce RTX 4090" \
-  --workers-min 0 --workers-max 2 --idle-timeout 5 --flash-boot true --execution-timeout 600 \
+  --workers-min 0 --workers-max 2 --idle-timeout 5 --flash-boot --execution-timeout 600 \
   [--network-volume-id <VOL>]
 runpodctl gpu list        # live GPU ids/availability/pricing
 ```

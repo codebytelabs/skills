@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **377 skills**
+> Total: **378 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (307)
+## General (308)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -234,6 +234,7 @@ At the start of any session, load this file to instantly find the right skill:
 | caveman-review | `caveman-review` | > |  |
 | ci-cd-and-automation | `ci-cd-and-automation` | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to au |  |
 | ci-cd-pipeline | `ci-cd-pipeline` | Guides CI/CD pipeline configuration with GitHub Actions, testing gates, build optimization, security scanning, and autom |  |
+| cloud-gpu-gen | `cloud-gpu-gen` | Generate images/video on cloud GPUs instead of the local machine, billed only for usage. RunPod Serverless ComfyUI (scal |  |
 | code-review-and-quality | `code-review-and-quality` | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another age |  |
 | code-review-guidelines | `code-review-guidelines` | Provides comprehensive code review guidelines to enforce quality, security, performance, and maintainability in every co |  |
 | code-simplification | `code-simplification` | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is |  |

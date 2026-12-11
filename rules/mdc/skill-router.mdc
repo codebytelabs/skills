@@ -51,6 +51,7 @@ Slash commands remain available but are **not required** when signals match.
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
 | `/brag` / `/brag-slim` / launch or marketing video / promo content / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI (+ `copywriting`/`ad-creative` if copy needed) |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
+| `/photoshoot` / consistent character series / lookbook / headshot shoot | **`photoshoot`** (`~/skills/photoshoot/scripts/photoshoot.py`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
 | Fiction / novel / chapter | `fiction-router` |

@@ -28,6 +28,7 @@ Path: `~/skills/<folder>/SKILL.md` — invoke with `/command` or skill name.
 | Story, screenplay, beat sheet, emotion curve | `film-director` / `/director` |
 | Shot list, panel breakdown, transitions | `film-storyboard` / `/storyboard` |
 | Character consistency, Soul IDs, @tags | `film-character-bible` / `/character-bible` |
+| Multi-shot portrait/lookbook/couple prompt series (offline CLI) | `photoshoot` / `/photoshoot` |
 | Project folders, naming, asset registry | `film-asset-manager` / `/asset-manager` |
 
 ---

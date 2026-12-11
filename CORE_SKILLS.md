@@ -114,6 +114,7 @@ Handled by Cursor alwaysApply rules — **no slash required** when signals match
 | Product / UGC ad | `film-ad-creator` / `/ad-creator` |
 | YouTube retention | `film-youtube-director` / `/youtube-director` |
 | Non-Higgsfield fallback | `fal-generate`, `fal-kling-o3`, `sora` |
+| Multi-shot character/lookbook photoshoot prompts | `photoshoot` / `/photoshoot` (`photoshoot.py`) |
 | Launch / product demo video from codebase | `brag` / `/brag` (`brag-slim`, `hyperframes`) |
 | **3D mesh / CAD** | `render-3d-router` / `/render-3d` — see `RENDER_3D.md` |
 

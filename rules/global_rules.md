@@ -56,6 +56,7 @@ Slash commands remain available but are **not required** when signals match.
 | `/watch` / screen recording / video URL / what’s on screen | `watch` — multimodal consume (`~/skills/watch`) |
 | `/brag` / `/brag-slim` / launch or marketing video / promo content / demo video / turn built project into shareable video | `brag` (`brag-slim` for slim mode) + `hyperframes` CLI (+ `copywriting`/`ad-creative` if copy needed) |
 | `/openart` / OpenArt / Nano Banana / Seedance / generate image or video (default) | `openart-router` (`OPENART.md`) |
+| `/photoshoot` / consistent character series / lookbook / headshot shoot | **`photoshoot`** (`~/skills/photoshoot/scripts/photoshoot.py`) |
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
 | Fiction / novel / chapter | `fiction-router` |
@@ -126,6 +127,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 11 | Browser QA, “test the site”, click through, Playwright, gstack browse limbs | `agent-browser` + `playwright-testing` / `e2e-tester`; MCP browser; gstack browse — complements `agent-reach` eyes |
 | 12 | Film / image / video / storyboard / OpenArt / Higgsfield | **Generate:** default **`openart-router`** (paid OpenArt sub — stills, clips, Smart Shot). **`higgsfield-router`** when user names Higgsfield or needs Soul ID, `generate_3d`, marketing/shorts studio, lipsync MCP. Then `FILM_SKILLS.md` craft skills. **Consume** reference video → `watch` |
 | 12b | 3D model / GLB / mesh / image-to-3d / text-to-3d / Trellis / Meshy / CAD part / turntable | **`render-3d-router`** → Higgsfield `generate_3d` (organic/product) or `cad-render` (parametric) or `fal-3d` |
+| 12d | `/photoshoot` · “character photoshoot” · “consistent character series” · “lookbook prompts” · “headshot series” · multi-angle portrait shoot | **`photoshoot`** (`~/skills/photoshoot/scripts/photoshoot.py`) → generates consistent multi-shot prompts/seeds/motion, then hands off to OpenArt/Higgsfield/fal/FreeLLM |
 | 12c | `/brag` · `/brag-slim` · “brag about this” · “make a launch video” · “marketing video” · “marketing content” · “promo video” · “product demo video” · “turn this project into a video” · “shareable video of what I built” | **`brag`** (`~/skills/brag`; auto-switches to `brag-slim` on Opus/Sonnet 5.5 or Fable 5.2 unless `--full` or `--voice`) + Hyperframes CLI (`hyperframes`, `hyperframes-cli`, `media-use`); stack `copywriting` / `ad-creative` when non-video marketing copy or ads are requested |
 | 13 | Story / novel / chapter / fiction | `fiction-router` |
 | 13b | Reverse engineer, decompile, disassemble, inspect binary, binary analysis, Electron/ASAR reversing, APK/IPA decompile, shipped app without source, Hopper/Ghidra/IDA, “how does [feature] work in [app]” without source, `rea` | **`reverse-engineer-anything`** (`rea` MCP / CLI fallback). Skip when the source repo already explains it |

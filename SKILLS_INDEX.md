@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **376 skills**
+> Total: **377 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (306)
+## General (307)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -392,6 +392,7 @@ At the start of any session, load this file to instantly find the right skill:
 | paywall-upgrade-cro | `paywall-upgrade-cro` | \| | - "paywall |
 | pdf | `pdf` | \| | - "pdf |
 | performance-optimization | `performance-optimization` | Provides patterns and practices for profiling, caching, lazy loading, bundle analysis, database query optimization, and  |  |
+| photoshoot | `photoshoot` | Consistent multi-shot portrait, fashion, editorial, and couple photoshoot prompt series generator (standalone ComfyUI-Ph |  |
 | pixelbin-media | `pixelbin-media` | \| | - "pixelbin |
 | plan-before-code | `plan-before-code` | Enforces planning, edge-case analysis, and design-before-implementation for all coding tasks to prevent costly rewrites  |  |
 | plan-canvas | `plan-canvas` | Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or reque |  |

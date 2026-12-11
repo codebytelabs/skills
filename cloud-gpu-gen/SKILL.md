@@ -51,9 +51,9 @@ runpodctl gpu list        # live GPU ids/availability/pricing
 ```
 Or ask the `runpod` MCP to create/inspect endpoints, check spend, and list GPU pricing.
 
-Run a job (export a workflow with ComfyUI "Save (API Format)"):
+Run a job (export a workflow with ComfyUI "Save (API Format)"; key auto-reads `RUNPOD_API_KEY` or `~/.runpod/config.toml` from `rp login`):
 ```bash
-export RUNPOD_API_KEY=...  RUNPOD_ENDPOINT_ID=...
+export RUNPOD_ENDPOINT_ID=...
 S=~/skills/cloud-gpu-gen/scripts/runpod_comfy.py
 python3 $S health
 python3 $S run workflow_api.json --set 6.inputs.text="a lighthouse at dusk" --out ./out
@@ -67,6 +67,15 @@ Billed per second while running. **Stop** keeps `/workspace` but bills volume di
 
 ## Civitai generation (no servers)
 
+Installed CLI (`civitai` via `brew install civitai/tap/civitai`, OAuth via `civitai login --scopes generate`):
+```bash
+civitai whoami
+civitai buzz
+civitai generate "a sunlit lighthouse at dusk" --dry-run   # price estimate, 0 Buzz
+civitai generate "a sunlit lighthouse at dusk"             # spends Buzz
+```
+
+Or raw REST API (`$CIVITAI_TOKEN`):
 ```http
 POST https://orchestration.civitai.com/v2/consumer/workflows?whatif=true     # price, no charge
 POST https://orchestration.civitai.com/v2/consumer/workflows?whatif=false&wait=60

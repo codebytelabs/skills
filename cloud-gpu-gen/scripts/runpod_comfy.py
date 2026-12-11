@@ -41,10 +41,32 @@ def _req(method: str, path: str, key: str, body: dict | None = None, timeout: in
         raise SystemExit(f"Network error: {e.reason}")
 
 
+def _load_runpod_key() -> str | None:
+    if os.environ.get("RUNPOD_API_KEY"):
+        return os.environ["RUNPOD_API_KEY"]
+    cfg = Path.home() / ".runpod" / "config.toml"
+    if not cfg.is_file():
+        return None
+    try:
+        import tomllib
+        data = tomllib.loads(cfg.read_text(encoding="utf-8"))
+        profile = os.environ.get("RUNPOD_PROFILE", "default")
+        if isinstance(data.get(profile), dict):
+            for k in ("api_key", "apikey"):
+                if data[profile].get(k):
+                    return str(data[profile][k])
+        for k in ("api_key", "apikey"):
+            if data.get(k):
+                return str(data[k])
+    except Exception:
+        return None
+    return None
+
+
 def _ctx(a: argparse.Namespace) -> tuple[str, str]:
-    key = os.environ.get("RUNPOD_API_KEY")
+    key = _load_runpod_key()
     if not key:
-        raise SystemExit("Set RUNPOD_API_KEY (RunPod console -> Settings -> API Keys).")
+        raise SystemExit("Set RUNPOD_API_KEY or run `rp login` (saves to ~/.runpod/config.toml).")
     ep = getattr(a, "endpoint", None) or os.environ.get("RUNPOD_ENDPOINT_ID")
     if not ep:
         raise SystemExit("Set RUNPOD_ENDPOINT_ID or pass --endpoint.")

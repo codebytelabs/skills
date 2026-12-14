@@ -74,6 +74,7 @@ Slash commands remain available but are **not required** when signals match.
 | Agent/MCP/hooks security audit / AgentShield | `security-scan` |
 | Delegate task to local Claude Code CLI (FreeLLM) | `claudecode` (`/claudecode`) |
 | Deploy / ship / launch | `shipping-and-launch` + `deployment-workflow` |
+| SEO / GEO / AEO / meta / schema / sitemap / Core Web Vitals / `/seo` | **`seo-router`** → `seo` (`Agentic-SEO-Skill`, 16 sub-skills, 89 scripts) + `python-seo-analyzer` (`seo_loop.py`) |
 | Large multi-model build (user names automode) | `/auto-fable-composer`, `/opus48-max-composer-fast`, `/opus5-xhigh-grok45-fast`, `/kimi-k3-max-grok45-fast`, `/gpt55-xhigh-composer-fast`, … |
 | Any code edit | `ponytail` ladder |
 
@@ -141,6 +142,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 15e | Security audit of agent/MCP/hooks config / AgentShield | `security-scan` |
 | 15f | `/claudecode`, "run in claude code", delegate to local claude CLI | `claudecode` |
 | 16 | Deploy / ship / launch / Vercel prod | `shipping-and-launch` + `deployment-workflow` (+ `gstack-ship` if PR flow) |
+| 16b | SEO / rank higher / Google ranking / organic traffic / GEO / AEO / meta tags / JSON-LD schema / sitemap / `robots.txt` / Core Web Vitals / `/seo` | **`seo-router`** (`~/skills/seo-router`) → orchestrates **`seo`** (`~/skills/seo`: 16 sub-skills, 89 scripts) + **`python-seo-analyzer`** via `seo_loop.py` (closed-loop Audit → Code Fix → Deploy → Re-Audit) |
 | 17 | Writing or editing application code (any) | Ponytail ladder (`token-efficiency` / `ponytail`) + `search-first` + stack idioms (`python-patterns`, `backend-patterns`, `frontend-patterns`) |
 
 ## Always stack (every turn — no SKILL.md required unless noted)

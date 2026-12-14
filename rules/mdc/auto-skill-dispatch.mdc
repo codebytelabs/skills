@@ -46,6 +46,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 15e | Security audit of agent/MCP/hooks config / AgentShield | `security-scan` |
 | 15f | `/claudecode`, "run in claude code", delegate to local claude CLI | `claudecode` |
 | 16 | Deploy / ship / launch / Vercel prod | `shipping-and-launch` + `deployment-workflow` (+ `gstack-ship` if PR flow) |
+| 16b | SEO / rank higher / Google ranking / organic traffic / GEO / AEO / meta tags / JSON-LD schema / sitemap / `robots.txt` / Core Web Vitals / `/seo` | **`seo-router`** (`~/skills/seo-router`) → orchestrates **`seo`** (`~/skills/seo`: 16 sub-skills, 89 scripts) + **`python-seo-analyzer`** via `seo_loop.py` (closed-loop Audit → Code Fix → Deploy → Re-Audit) |
 | 17 | Writing or editing application code (any) | Ponytail ladder (`token-efficiency` / `ponytail`) + `search-first` + stack idioms (`python-patterns`, `backend-patterns`, `frontend-patterns`) |
 
 ## Always stack (every turn — no SKILL.md required unless noted)

@@ -69,6 +69,7 @@ Slash commands remain available but are **not required** when signals match.
 | Agent/MCP/hooks security audit / AgentShield | `security-scan` |
 | Delegate task to local Claude Code CLI (FreeLLM) | `claudecode` (`/claudecode`) |
 | Deploy / ship / launch | `shipping-and-launch` + `deployment-workflow` |
+| SEO / GEO / AEO / meta / schema / sitemap / Core Web Vitals / `/seo` | **`seo-router`** → `seo` (`Agentic-SEO-Skill`, 16 sub-skills, 89 scripts) + `python-seo-analyzer` (`seo_loop.py`) |
 | Large multi-model build (user names automode) | `/auto-fable-composer`, `/opus48-max-composer-fast`, `/opus5-xhigh-grok45-fast`, `/kimi-k3-max-grok45-fast`, `/gpt55-xhigh-composer-fast`, … |
 | Any code edit | `ponytail` ladder |
 

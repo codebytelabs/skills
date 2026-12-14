@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **378 skills**
+> Total: **380 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (308)
+## General (310)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -438,6 +438,8 @@ At the start of any session, load this file to instantly find the right skill:
 | security-review | `security-review` | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr |  |
 | security-scan | `security-scan` | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  |  |
 | self-improving-agent | `self-improving-agent` | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts |  |
+| seo | `seo` | > |  |
+| seo-router | `seo-router` | >- |  |
 | sequential-thinking-workflow | `sequential-thinking-workflow` | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or |  |
 | serve-sim | `serve-sim` | Control and stream a running iOS, iPad, or Apple Watch Simulator with npx serve-sim. Use for simulator preview, taps, ge |  |
 | serve-sim-placeholder-assets | `serve-sim-placeholder-assets` | Audit and update serve-sim's Device Hub-style simulator placeholder assets from local Xcode/CoreTypes resources. Use aft |  |

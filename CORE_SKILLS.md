@@ -213,6 +213,7 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Systematic debug | `debugging-systematic` |
 | PR babysit / CI loop | `babysit` (Cursor built-in: `~/.cursor/skills-cursor/babysit`) |
 | Browser QA / preview | `agent-browser` |
+| SEO / GEO / AEO / Schema / Core Web Vitals / Rank Loop | **`seo-router`** (`/seo`) → `seo` (`Agentic-SEO-Skill`) + `python-seo-analyzer` (`seo_loop.py`) |
 | Reverse engineer / decompile / inspect binaries / ASAR / APK | `reverse-engineer-anything` |
 | Grill requirements / interview with docs / GLOSSARY & ADR | `grill-with-docs` + `domain-modeling` |
 | Break spec/plan into vertical slices / tracer-bullet ticket graph | `to-tickets` (execute: `implement-spec`) |

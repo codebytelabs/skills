@@ -63,6 +63,7 @@ Slash commands remain available but are **not required** when signals match.
 | Session handoff / compact conversation for next agent | `handoff` |
 | Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
 | Charts / crypto / whales / Kronos / trading | Trading rows in `CORE_SKILLS.md` |
+| App Store competitor mining / startup unit model / SAFE & term sheet math / seed investors / investor outreach | `appstore-competitor-scout` · `startup-unit-model` · `safe-term-analyzer` · `seed-investor-finder` · `investor-outreach-closer` |
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
 | Search existing tools before coding / subagent context | `search-first` · `iterative-retrieval` · `strategic-compact` |

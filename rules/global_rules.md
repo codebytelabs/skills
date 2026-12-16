@@ -68,6 +68,7 @@ Slash commands remain available but are **not required** when signals match.
 | Session handoff / compact conversation for next agent | `handoff` |
 | Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
 | Charts / crypto / whales / Kronos / trading | Trading rows in `CORE_SKILLS.md` |
+| App Store competitor mining / startup unit model / SAFE & term sheet math / seed investors / investor outreach | `appstore-competitor-scout` · `startup-unit-model` · `safe-term-analyzer` · `seed-investor-finder` · `investor-outreach-closer` |
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
 | Search existing tools before coding / subagent context | `search-first` · `iterative-retrieval` · `strategic-compact` |
@@ -135,6 +136,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 13 | Story / novel / chapter / fiction | `fiction-router` |
 | 13b | Reverse engineer, decompile, disassemble, inspect binary, binary analysis, Electron/ASAR reversing, APK/IPA decompile, shipped app without source, Hopper/Ghidra/IDA, “how does [feature] work in [app]” without source, `rea` | **`reverse-engineer-anything`** (`rea` MCP / CLI fallback). Skip when the source repo already explains it |
 | 14 | Financial analysis, hedge fund, portfolio management, rebalance, DCF, comps, earnings analysis, SEC EDGAR / 13F / XBRL / 8-K, Congress / Pelosi trades, tax-loss harvesting, wash sale, backtest, quant research, market regime, risk limits, NAV tie-out, `/financial`, `/hedgefund`, `/portfolio` | **`financial`** superlink orchestrator → routes to `portfolio-manager`, `risk`, `quant`, `quantitative-research`, `backtest-expert`, `dcf-model`, `comps-analysis`, `earnings-analysis`, `sec-xbrl-analyst`, `sec-13f-copycat`, `congress-ptr-tracker`, `sec-8k-news`, `tax-lot-harvester`, `thesis-tracker`, `nav-tieout` |
+| 14b | App Store competitor review mining, startup 36-mo unit model/burn/runway, SAFE/term-sheet dilution & red flags, seed investor Form D finder, investor outreach drafts/follow-ups | **`appstore-competitor-scout`** (`scout.py`) · **`startup-unit-model`** (`model.py`) · **`safe-term-analyzer`** (`terms.py`) · **`seed-investor-finder`** (`investors.py`) · **`investor-outreach-closer`** (`closer.py`) |
 | 15 | PR review / commit message only | `caveman-review` / `caveman-commit` |
 | 15b | Full code review / Python review / fresh-context audit | `verification-loop` + `/code-review` or `/python-review` (+ subagent/fresh context) |
 | 15c | TDD / write tests first / test coverage / eval suite / `pytest` | `tdd-workflow` (+ `python-testing` for `.py`) or `eval-harness` |

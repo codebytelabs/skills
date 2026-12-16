@@ -180,6 +180,11 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Cost-basis lots, tax-loss harvesting & 30-day wash-sale checks | `tax-lot-harvester` (`lots.py`) |
 | Long/short investment thesis & catalyst tracker | `thesis-tracker` (`/thesis`) |
 | Fund administration NAV tie-out & capital account reconciliation | `nav-tieout` (`/nav`) |
+| App Store competitor 1★/2★ review mining (`scout.py`) | `appstore-competitor-scout` |
+| 36-month startup unit economics, burn & runway model (`model.py`) | `startup-unit-model` |
+| SAFE / priced-round dilution math & term sheet trap scan (`terms.py`) | `safe-term-analyzer` |
+| Seed investor ranking + SEC Form D search (`investors.py`) | `seed-investor-finder` |
+| Personalized investor outreach drafts, follow-ups & `.ics` booking (`closer.py`) | `investor-outreach-closer` |
 | Systematic alpha research, factor models, statistical arbitrage | `quantitative-research`, `quant` |
 | Backtesting strategy, slippage & robustness checks | `backtesting-trading-strategies` + `backtest-expert` |
 | Chart screenshot / weekly technical analysis | `technical-analyst` |

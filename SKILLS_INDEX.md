@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **380 skills**
+> Total: **385 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (310)
+## General (315)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -206,6 +206,7 @@ At the start of any session, load this file to instantly find the right skill:
 | api-design | `api-design` | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an |  |
 | api-documentation | `api-documentation` | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples  |  |
 | apple-hig | `apple-hig` | \| | - "apple hig |
+| appstore-competitor-scout | `appstore-competitor-scout` | >- |  |
 | artifacts-builder | `artifacts-builder` | \| | - "artifacts builder |
 | auto-composer | `auto-composer` | >- |  |
 | auto-fable-composer | `auto-fable-composer` | >- |  |
@@ -368,6 +369,7 @@ At the start of any session, load this file to instantly find the right skill:
 | incremental-implementation | `incremental-implementation` | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when yo |  |
 | industrial-brutalist-ui | `industrial-brutalist-ui` | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type sc |  |
 | interview-me | `interview-me` | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at |  |
+| investor-outreach-closer | `investor-outreach-closer` | >- |  |
 | iterative-retrieval | `iterative-retrieval` | Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks th |  |
 | kimi-k3-max-grok45-fast | `kimi-k3-max-grok45-fast` | >- |  |
 | land-and-deploy | `land-and-deploy` | Land and deploy workflow. (gstack) | - merge and deploy |
@@ -428,6 +430,7 @@ At the start of any session, load this file to instantly find the right skill:
 | replicate | `replicate` | \| | - "replicate |
 | reverse-engineer-anything | `reverse-engineer-anything` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer |
 | ron-draper | `ron-draper` | >- |  |
+| safe-term-analyzer | `safe-term-analyzer` | >- |  |
 | screenshot | `screenshot` | \| | - "screenshot |
 | screenshots-marketing | `screenshots-marketing` | \| | - "marketing screenshot |
 | search-first | `search-first` | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing cust |  |
@@ -437,6 +440,7 @@ At the start of any session, load this file to instantly find the right skill:
 | security-and-hardening | `security-and-hardening` | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integratio |  |
 | security-review | `security-review` | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr |  |
 | security-scan | `security-scan` | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  |  |
+| seed-investor-finder | `seed-investor-finder` | >- |  |
 | self-improving-agent | `self-improving-agent` | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts |  |
 | seo | `seo` | > |  |
 | seo-router | `seo-router` | >- |  |
@@ -456,6 +460,7 @@ At the start of any session, load this file to instantly find the right skill:
 | source-driven-development | `source-driven-development` | Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free |  |
 | spec-driven-development | `spec-driven-development` | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists |  |
 | speech | `speech` | \| | - "openai speech |
+| startup-unit-model | `startup-unit-model` | >- |  |
 | stitch-design-taste | `stitch-design-taste` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene |  |
 | stitch-loop | `stitch-loop` | \| | - "stitch loop |
 | stitch-design-taste | `stitch-skill` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene |  |

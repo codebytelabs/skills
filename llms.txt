@@ -1,7 +1,7 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Total skills: 380
+Total skills: 385
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
@@ -19,6 +19,7 @@ api-and-interface-design | api-and-interface-design | Guides stable API and inte
 api-design | api-design | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an | 
 api-documentation | api-documentation | Guides the creation of clear, maintainable API documentation using OpenAPI, docstrings, and developer-friendly examples  | 
 apple-hig | apple-hig | | | - "apple hig
+appstore-competitor-scout | appstore-competitor-scout | >- | 
 article-magazine | article-magazine | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML es | 
 artifacts-builder | artifacts-builder | | | - "artifacts builder
 auto-composer | auto-composer | >- | 
@@ -226,6 +227,7 @@ improve-codebase-architecture | improve-codebase-architecture | Scan a codebase 
 incremental-implementation | incremental-implementation | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when yo | 
 industrial-brutalist-ui | industrial-brutalist-ui | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type sc | 
 interview-me | interview-me | Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at | 
+investor-outreach-closer | investor-outreach-closer | >- | 
 ios-sim-auto | ios-sim-auto | >- | iOS app, SwiftUI, Xcode, simulator, Expo iOS, React Native iOS, UIKit, watchOS, 
 iterative-retrieval | iterative-retrieval | Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks th | 
 kimi-k3-max-grok45-fast | kimi-k3-max-grok45-fast | >- | 
@@ -303,6 +305,7 @@ reverse-engineer-anything | reverse-engineer-anything | Reverse engineer native,
 review-trades | review-trades | Post-close MoonshotX performance review, trade forensics, mistake classification, and self-improvement analysis. | /review-trades", "review trades", "trade forensics", "post-close review
 risk | risk | Monitor portfolio risk, position limits, daily loss limits, and stop-loss posture using MoonshotX's regime-adaptive risk | /risk", "portfolio risk", "risk limits", "risk health
 ron-draper | ron-draper | >- | 
+safe-term-analyzer | safe-term-analyzer | >- | 
 screenshot | screenshot | | | - "screenshot
 screenshots-marketing | screenshots-marketing | | | - "marketing screenshot
 search-first | search-first | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing cust | 
@@ -312,6 +315,7 @@ sec-xbrl-analyst | sec-xbrl-analyst | >- |
 security-and-hardening | security-and-hardening | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integratio | 
 security-review | security-review | Enforces OWASP-aligned security checks for code review, input validation, secret management, and common vulnerability pr | 
 security-scan | security-scan | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection  | 
+seed-investor-finder | seed-investor-finder | >- | 
 self-improving-agent | self-improving-agent | The agent learns from user corrections, failed attempts, and successful patterns. Updates its own rules, refines prompts | 
 seo | seo | > | 
 seo-router | seo-router | >- | 
@@ -334,6 +338,7 @@ sora | sora | | | - "sora
 source-driven-development | source-driven-development | Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free | 
 spec-driven-development | spec-driven-development | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists | 
 speech | speech | | | - "openai speech
+startup-unit-model | startup-unit-model | >- | 
 stitch-design-taste | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene | 
 stitch-loop | stitch-loop | | | - "stitch loop
 stitch-skill | stitch-design-taste | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-gene | 

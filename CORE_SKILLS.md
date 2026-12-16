@@ -221,7 +221,7 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | SEO / GEO / AEO / Schema / Core Web Vitals / Rank Loop | **`seo-router`** (`/seo`) → `seo` (`Agentic-SEO-Skill`) + `python-seo-analyzer` (`seo_loop.py`) |
 | Reverse engineer / decompile / inspect binaries / ASAR / APK | `reverse-engineer-anything` |
 | Grill requirements / interview with docs / GLOSSARY & ADR | `grill-with-docs` + `domain-modeling` |
-| Break spec/plan into vertical slices / tracer-bullet ticket graph | `to-tickets` (execute: `implement-spec`) |
+| Break spec/plan into vertical slices / tracer-bullet ticket graph / triage / diagnose bugs / author agent docs | `to-spec` · `to-tickets` (`implement-spec`) · `triage` · `diagnosing-bugs` · `writing-for-agents` · `setup-matt-pocock-skills` |
 | Codebase architecture review / deep modules / HTML report | `improve-codebase-architecture` + `codebase-design` |
 | Session handoff / compact conversation for agent relay | `handoff` |
 | Create or update Cursor rules | `create-rule` (built-in) |
@@ -241,7 +241,7 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Logical context compaction & subagent retrieval | `strategic-compact`, `iterative-retrieval` |
 | Cost-aware LLM pipelines & autonomous DAG loops | `cost-aware-llm-pipeline`, `autonomous-loops` |
 | Visual plan annotation & approval in browser | `plan-canvas` |
-| Agent/hook/MCP/settings security audit (AgentShield) | `security-scan` |
+| Agent/hook/MCP/settings security audit (AgentShield) & CVE/secret/IaC scan | `security-scan`, `trivy-security-scan` (`/trivy`) |
 | Delegate to local Claude Code CLI (FreeLLMAPI) | `claudecode` (`/claudecode`) |
 
 ---

@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **385 skills**
+> Total: **391 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (315)
+## General (321)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -269,6 +269,7 @@ At the start of any session, load this file to instantly find the right skill:
 | design-review | `design-review` | \| | - "design review |
 | taste-skill | `design-taste-frontend` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right desig |  |
 | design-taste-frontend-v1 | `design-taste-frontend-v1` | The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-tast |  |
+| diagnosing-bugs | `diagnosing-bugs` | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports som |  |
 | digits-fintech-swiss-template | `digits-fintech-swiss-template` | \| | - "swiss fintech template |
 | doc | `doc` | \| | - "openai doc |
 | docker-devops | `docker-devops` | Guides Docker containerization, multi-stage builds, Docker Compose orchestration, CI/CD integration, and DevOps best pra |  |
@@ -447,6 +448,7 @@ At the start of any session, load this file to instantly find the right skill:
 | sequential-thinking-workflow | `sequential-thinking-workflow` | Enforces multi-step reasoning, hypothesis generation, evidence gathering, and verification before drawing conclusions or |  |
 | serve-sim | `serve-sim` | Control and stream a running iOS, iPad, or Apple Watch Simulator with npx serve-sim. Use for simulator preview, taps, ge |  |
 | serve-sim-placeholder-assets | `serve-sim-placeholder-assets` | Audit and update serve-sim's Device Hub-style simulator placeholder assets from local Xcode/CoreTypes resources. Use aft |  |
+| setup-matt-pocock-skills | `setup-matt-pocock-skills` | Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout |  |
 | shadcn-ui | `shadcn-ui` | \| | - "shadcn |
 | shader-dev | `shader-dev` | \| | - "shader |
 | shipping-and-launch | `shipping-and-launch` | Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when |  |
@@ -478,9 +480,12 @@ At the start of any session, load this file to instantly find the right skill:
 | theme-factory | `theme-factory` | \| | - "theme factory |
 | thesis-tracker | `thesis-tracker` | Maintain and update investment theses for portfolio positions and watchlist names. Track key data points, catalysts, and | - "/thesis |
 | threejs | `threejs` | \| | - "threejs |
+| to-spec | `to-spec` | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of w |  |
 | to-tickets | `to-tickets` | Break a plan, spec, or conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to | - "to tickets |
 | token-router | `token-router` | >- | token router, save tokens, context limit, reduce cost, token efficiency |
 | trading-signal | `trading-signal` | \| |  |
+| triage | `triage` | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write age |  |
+| trivy-security-scan | `trivy-security-scan` | >- |  |
 | typescript-best-practices | `typescript-best-practices` | Enforces strict TypeScript patterns including type safety, generics, discriminated unions, utility types, and strict com |  |
 | ui-skills | `ui-skills` | \| | - "ui constraints |
 | ui-ux-pro-max | `ui-ux-pro-max` | UI/UX design intelligence for web and mobile. Searchable local database with 84 styles, 192 color palettes, 74 font pair |  |
@@ -505,6 +510,7 @@ At the start of any session, load this file to instantly find the right skill:
 | web-artifacts-builder | `web-artifacts-builder` | \| | - "web artifacts |
 | web-design-guidelines | `web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit  |  |
 | wpds | `wpds` | \| | - "wpds |
+| writing-for-agents | `writing-for-agents` | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |  |
 | youtube-clipper | `youtube-clipper` | \| | - "youtube clip |
 | zero-boilerplate-setup | `zero-boilerplate-setup` | Eliminates repetitive project setup. Auto-configures linting, formatting, testing, CI/CD, TypeScript, Tailwind, and auth |  |
 

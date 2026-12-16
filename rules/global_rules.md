@@ -63,7 +63,7 @@ Slash commands remain available but are **not required** when signals match.
 | Fiction / novel / chapter | `fiction-router` |
 | Reverse engineer / decompile / disassemble / binary / ASAR / APK / IPA / shipped app / `rea` | `reverse-engineer-anything` |
 | Grill plan / stress-test requirements / domain model / GLOSSARY.md / ADR | `grill-with-docs` + `domain-modeling` |
-| Break into tickets / tracer bullets / vertical slices / task graph | `to-tickets` (execute: `implement-spec`) |
+| Break into spec/tickets / triage issues / diagnose bugs / author `AGENTS.md` | `to-spec` · `to-tickets` (`implement-spec`) · `triage` · `diagnosing-bugs` · `writing-for-agents` |
 | Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |
 | Session handoff / compact conversation for next agent | `handoff` |
 | Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
@@ -72,7 +72,7 @@ Slash commands remain available but are **not required** when signals match.
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
 | Search existing tools before coding / subagent context | `search-first` · `iterative-retrieval` · `strategic-compact` |
-| Agent/MCP/hooks security audit / AgentShield | `security-scan` |
+| Agent/MCP/hooks security audit / CVE / secret / Docker / IaC scan / `/trivy` | `security-scan` · **`trivy-security-scan`** |
 | Delegate task to local Claude Code CLI (FreeLLM) | `claudecode` (`/claudecode`) |
 | Deploy / ship / launch | `shipping-and-launch` + `deployment-workflow` |
 | SEO / GEO / AEO / meta / schema / sitemap / Core Web Vitals / `/seo` | **`seo-router`** → `seo` (`Agentic-SEO-Skill`, 16 sub-skills, 89 scripts) + `python-seo-analyzer` (`seo_loop.py`) |
@@ -120,10 +120,10 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 7 | Research, lookup, fact-check, compare vendors, “what’s best”, unknown API/lib, deep dive, read URL, cite sources | **`agent-reach`** (`agent-reach web search` / `agent-reach read <url>` / social/GitHub channels) + `deep-research-agent` + Brave/Perplexity MCP; apply `sol-extra-high-habits` search rules; **stack `watch`** when a YouTube (or other video) URL is central to the question or research needs **on-screen** evidence (demo, UI, ad creative, talk slides) — captions-only → `agent-reach` is enough |
 | 7b | Twitter/X, Reddit, Instagram, Facebook, YouTube subtitles/transcripts, Bilibili, Xiaohongshu, V2EX, Xueqiu/stocks, LinkedIn/Boss Zhipin jobs, Xiaoyuzhou podcasts, GitHub lookup, “what people say”, social/platform URL read, `/agent-reach` | **`agent-reach`** (`~/skills/agent-reach` — auto-invoke read-only multi-platform CLI `agent-reach read <url>` / `agent-reach <channel> <action>` / `agent-reach web search`). Stack with row 7 for research & synthesis. **Stack `watch`** when the YouTube/Bilibili/video link needs visual analysis (not just transcript). **Not** for interactive clicks/forms — that is row 11 |
 | 7c | `/watch` · “watch this video” · screen recording · `.mp4`/`mov`/`webm` path · “what’s on screen” · “what happens at [timestamp]” · TikTok/Loom/Vimeo video URL · bug repro video | **`watch`** (`~/skills/watch`). Transcript-only summarize → `--detail transcript`; visual → `balanced` + focused `--start`/`--end` on long clips. **Not** AI video generation — that is row 12 |
-| 8 | Bug, error, stack trace, “why broken”, root cause | `gstack-investigate` or `debugging-systematic` / `debugging-and-error-recovery` |
+| 8 | Bug, error, stack trace, “why broken”, root cause | `diagnosing-bugs` · `gstack-investigate` · `debugging-systematic` / `debugging-and-error-recovery` |
 | 9 | Hard architecture / multi-step before code (not full product) | `sequential-thinking-workflow` (+ automode planner if large) |
 | 9b | Grill plan, stress-test requirements, interview with docs, domain model, GLOSSARY.md, ADR | **`grill-with-docs`** + **`domain-modeling`** |
-| 9c | Break plan/spec into tickets, tracer bullets, task graph, vertical slices, blocking edges | **`to-tickets`** (implement via **`implement-spec`**) |
+| 9c | Break plan/spec into tickets, tracer bullets, task graph, vertical slices, blocking edges, write PRD/spec, triage bugs/issues, write `AGENTS.md`/`SKILL.md` | **`to-spec`** → **`to-tickets`** (implement via **`implement-spec`**) · **`triage`** · **`writing-for-agents`** · `setup-matt-pocock-skills` |
 | 9d | Architecture review, deep modules, shallow modules, deepening opportunities, codebase architecture report | **`improve-codebase-architecture`** + **`codebase-design`** |
 | 9e | Session handoff, compact context for fresh agent, agent-to-agent relay | **`handoff`** |
 | 10 | Framework code from memory (Next/React/Swift APIs) | `source-driven-development` — verify official docs |
@@ -141,7 +141,7 @@ Progressive disclosure only — load **matched** skills, never the whole catalog
 | 15b | Full code review / Python review / fresh-context audit | `verification-loop` + `/code-review` or `/python-review` (+ subagent/fresh context) |
 | 15c | TDD / write tests first / test coverage / eval suite / `pytest` | `tdd-workflow` (+ `python-testing` for `.py`) or `eval-harness` |
 | 15d | "verify", "quality gate", "fix build", before claiming done / PR | `verification-loop` (`/verify`, `/build-fix`, `/quality-gate`) |
-| 15e | Security audit of agent/MCP/hooks config / AgentShield | `security-scan` |
+| 15e | Security audit of agent/MCP/hooks config / CVE / dependency / secret / Docker / IaC scan / `/trivy` | `security-scan` (AgentShield configs) · **`trivy-security-scan`** (`trivy fs` / `image` / `repo` for CVEs, secrets, IaC) |
 | 15f | `/claudecode`, "run in claude code", delegate to local claude CLI | `claudecode` |
 | 16 | Deploy / ship / launch / Vercel prod | `shipping-and-launch` + `deployment-workflow` (+ `gstack-ship` if PR flow) |
 | 16b | SEO / rank higher / Google ranking / organic traffic / GEO / AEO / meta tags / JSON-LD schema / sitemap / `robots.txt` / Core Web Vitals / `/seo` | **`seo-router`** (`~/skills/seo-router`) → orchestrates **`seo`** (`~/skills/seo`: 16 sub-skills, 89 scripts) + **`python-seo-analyzer`** via `seo_loop.py` (closed-loop Audit → Code Fix → Deploy → Re-Audit) |

@@ -58,7 +58,7 @@ Slash commands remain available but are **not required** when signals match.
 | Fiction / novel / chapter | `fiction-router` |
 | Reverse engineer / decompile / disassemble / binary / ASAR / APK / IPA / shipped app / `rea` | `reverse-engineer-anything` |
 | Grill plan / stress-test requirements / domain model / GLOSSARY.md / ADR | `grill-with-docs` + `domain-modeling` |
-| Break into tickets / tracer bullets / vertical slices / task graph | `to-tickets` (execute: `implement-spec`) |
+| Break into spec/tickets / triage issues / diagnose bugs / author `AGENTS.md` | `to-spec` · `to-tickets` (`implement-spec`) · `triage` · `diagnosing-bugs` · `writing-for-agents` |
 | Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |
 | Session handoff / compact conversation for next agent | `handoff` |
 | Financial analysis / hedge fund / portfolio / DCF / comps / earnings / 13F / Congress trades / 8-K / tax lots / risk / backtest / `/financial` | **`financial`** (superlink orchestrator across quant, execution, risk, valuation, SEC/Congress filings, tax lots, fund admin) |
@@ -67,7 +67,7 @@ Slash commands remain available but are **not required** when signals match.
 | TDD / failing test first / `pytest` / evals | `tdd-workflow` (+ `python-testing`) · `eval-harness` |
 | Verify / build fix / code review / Python review | `verification-loop` (`/verify`, `/build-fix`, `/code-review`, `/python-review`) |
 | Search existing tools before coding / subagent context | `search-first` · `iterative-retrieval` · `strategic-compact` |
-| Agent/MCP/hooks security audit / AgentShield | `security-scan` |
+| Agent/MCP/hooks security audit / CVE / secret / Docker / IaC scan / `/trivy` | `security-scan` · **`trivy-security-scan`** |
 | Delegate task to local Claude Code CLI (FreeLLM) | `claudecode` (`/claudecode`) |
 | Deploy / ship / launch | `shipping-and-launch` + `deployment-workflow` |
 | SEO / GEO / AEO / meta / schema / sitemap / Core Web Vitals / `/seo` | **`seo-router`** → `seo` (`Agentic-SEO-Skill`, 16 sub-skills, 89 scripts) + `python-seo-analyzer` (`seo_loop.py`) |

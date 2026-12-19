@@ -56,7 +56,8 @@ Slash commands remain available but are **not required** when signals match.
 | Film / video **generate** / Higgsfield (Soul, 3D, studios) | `higgsfield-router` — **analyze** reference video → `watch` |
 | 3D / GLB / mesh / CAD | `render-3d-router` (`RENDER_3D.md`) |
 | Fiction / novel / chapter | `fiction-router` |
-| Reverse engineer / decompile / disassemble / binary / ASAR / APK / IPA / shipped app / `rea` | `reverse-engineer-anything` |
+| Reverse engineer / decompile / disassemble / binary / ASAR / APK / IPA / AgentEnv / shipped app / `rea` | `reverse-engineer-anything` (`rea-agents@7.2.0` CLI/MCP) |
+| Clone or rebuild a live SaaS / web app / study competitor UX, rules, data model, tokens, API, barriers / `/res` | **`reverse-engineering-saas`** (`res` — browser study → `REPORT.html` + `BUILD.md` handoff; pair with `rea` for bundles/binaries & `product-factory` to build) |
 | Grill plan / stress-test requirements / domain model / GLOSSARY.md / ADR | `grill-with-docs` + `domain-modeling` |
 | Break into spec/tickets / triage issues / diagnose bugs / author `AGENTS.md` | `to-spec` · `to-tickets` (`implement-spec`) · `triage` · `diagnosing-bugs` · `writing-for-agents` |
 | Codebase architecture review / deep modules / HTML architecture report | `improve-codebase-architecture` + `codebase-design` |

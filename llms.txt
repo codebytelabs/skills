@@ -1,7 +1,7 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Total skills: 391
+Total skills: 393
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
@@ -291,7 +291,7 @@ quant | quant | Quantitative research and trading strategy development using Moo
 quant-analyst | quant-analyst | quant-analyst workflow skill. Use this skill when the user needs Build financial models, backtest trading strategies, an | 
 quantitative-research | quantitative-research | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform | 
 ralph-loop | ralph-loop | Ralph Wiggum-inspired automation loop for specification-driven development. Orchestrates task implementation, review, cl | 
-rea | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer
+rea | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent | - "reverse engineer
 react-nextjs-best-practices | react-nextjs-best-practices | Enforces modern React and Next.js best practices including App Router, Server Components, caching strategies, and perfor | 
 rebranding | rebranding | Guide a brand refresh or full rebrand: identify what to keep, what to evolve, and migration strategy without losing equi | - "rebrand
 redesign-existing-projects | redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli | 
@@ -301,8 +301,10 @@ release-notes-one-pager | release-notes-one-pager | | | - "release notes
 remotion | remotion | | | - "remotion
 render-3d-router | render-3d-router | >- | 3d model, generate 3d, image to 3d, text to 3d, GLB, mesh, trellis, hunyuan, mes
 replicate | replicate | | | - "replicate
+res | reverse-engineering-saas | Use when studying a SaaS web product from the outside in order to rebuild, clone or copy it (ClickUp, Pipedrive, Notion, | - "clone app
 resume-modern | resume-modern | 现代极简简历, A4 单页, 适合打印或导出 PDF | 
-reverse-engineer-anything | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer
+reverse-engineer-anything | reverse-engineer-anything | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent | - "reverse engineer
+reverse-engineering-saas | reverse-engineering-saas | Use when studying a SaaS web product from the outside in order to rebuild, clone or copy it (ClickUp, Pipedrive, Notion, | - "clone app
 review-trades | review-trades | Post-close MoonshotX performance review, trade forensics, mistake classification, and self-improvement analysis. | /review-trades", "review trades", "trade forensics", "post-close review
 risk | risk | Monitor portfolio risk, position limits, daily loss limits, and stop-loss posture using MoonshotX's regime-adaptive risk | /risk", "portfolio risk", "risk limits", "risk health
 ron-draper | ron-draper | >- | 

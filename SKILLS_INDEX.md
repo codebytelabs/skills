@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **391 skills**
+> Total: **393 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (321)
+## General (323)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -421,7 +421,7 @@ At the start of any session, load this file to instantly find the right skill:
 | python-testing | `python-testing` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.  |  |
 | quantitative-research | `quantitative-research` | World-class systematic trading research - backtesting, alpha generation, factor models, statistical arbitrage. Transform |  |
 | ralph-loop | `ralph-loop` | Ralph Wiggum-inspired automation loop for specification-driven development. Orchestrates task implementation, review, cl |  |
-| reverse-engineer-anything | `rea` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer |
+| reverse-engineer-anything | `rea` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent | - "reverse engineer |
 | react-nextjs-best-practices | `react-nextjs-best-practices` | Enforces modern React and Next.js best practices including App Router, Server Components, caching strategies, and perfor |  |
 | rebranding | `rebranding` | Guide a brand refresh or full rebrand: identify what to keep, what to evolve, and migration strategy without losing equi | - "rebrand |
 | redesign-existing-projects | `redesign-existing-projects` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and appli |  |
@@ -429,7 +429,9 @@ At the start of any session, load this file to instantly find the right skill:
 | release-notes-one-pager | `release-notes-one-pager` | \| | - "release notes |
 | remotion | `remotion` | \| | - "remotion |
 | replicate | `replicate` | \| | - "replicate |
-| reverse-engineer-anything | `reverse-engineer-anything` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-art | - "reverse engineer |
+| reverse-engineering-saas | `res` | Use when studying a SaaS web product from the outside in order to rebuild, clone or copy it (ClickUp, Pipedrive, Notion, | - "clone app |
+| reverse-engineer-anything | `reverse-engineer-anything` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent | - "reverse engineer |
+| reverse-engineering-saas | `reverse-engineering-saas` | Use when studying a SaaS web product from the outside in order to rebuild, clone or copy it (ClickUp, Pipedrive, Notion, | - "clone app |
 | ron-draper | `ron-draper` | >- |  |
 | safe-term-analyzer | `safe-term-analyzer` | >- |  |
 | screenshot | `screenshot` | \| | - "screenshot |

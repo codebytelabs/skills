@@ -181,6 +181,7 @@ Upstream: `~/HumanizerNinja` (humanizer.ninja)
 | Long/short investment thesis & catalyst tracker | `thesis-tracker` (`/thesis`) |
 | Fund administration NAV tie-out & capital account reconciliation | `nav-tieout` (`/nav`) |
 | App Store competitor 1★/2★ review mining (`scout.py`) | `appstore-competitor-scout` |
+| App Store & Google Play ASO, keyword difficulty, ASO audit, metadata & top charts (`/aso`) | **`sonar-aso`** (keyless `sonar` MCP + REST API; pairs with `appstore-competitor-scout`) |
 | 36-month startup unit economics, burn & runway model (`model.py`) | `startup-unit-model` |
 | SAFE / priced-round dilution math & term sheet trap scan (`terms.py`) | `safe-term-analyzer` |
 | Seed investor ranking + SEC Form D search (`investors.py`) | `seed-investor-finder` |

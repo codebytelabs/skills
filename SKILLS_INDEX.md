@@ -2,7 +2,7 @@
 
 > **Universal lookup index** for all AI agents and IDEs.
 > Source of truth: `~/skills/` — symlinked from Windsurf, ClaudeCode, and any other IDE.
-> Total: **393 skills**
+> Total: **394 skills**
 
 ## How to Use This Index
 
@@ -188,7 +188,7 @@ At the start of any session, load this file to instantly find the right skill:
 | film-youtube-director | `film-youtube-director` | >- | youtube director, retention, pattern interrupt, b-roll, thumbnail idea |
 | higgsfield-router | `higgsfield-router` | >- | higgsfield, generate image, generate video, ai video, ai film, seedance, kling v |
 
-## General (323)
+## General (324)
 
 | Skill Name | Folder | Description | Trigger Phrases |
 |---|---|---|---|
@@ -458,6 +458,7 @@ At the start of any session, load this file to instantly find the right skill:
 | slides | `slides` | \| | - "slides |
 | high-end-visual-design | `soft-skill` | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animati |  |
 | sol-extra-high-habits | `sol-extra-high-habits` | >- | sol habits, sol extra high, thorough like Sol, search before answer, cite source |
+| sonar-aso | `sonar-aso` | App Store Optimization (ASO) and mobile market intelligence for iOS (App Store) and Android (Google Play) powered by Son | - "aso |
 | sonnet5-max-composer-fast | `sonnet5-max-composer-fast` | >- |  |
 | sonnet5-xhigh-composer-fast | `sonnet5-xhigh-composer-fast` | >- |  |
 | sora | `sora` | \| | - "sora |

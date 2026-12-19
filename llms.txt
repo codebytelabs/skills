@@ -1,7 +1,7 @@
 # Skills Directory — LLM Quick Reference
 
 Canonical location: ~/skills
-Total skills: 393
+Total skills: 394
 
 Format: FOLDER | NAME | DESCRIPTION | TRIGGERS
 
@@ -336,6 +336,7 @@ social-spotify-card | social-spotify-card | Spotify Now Playing 风格卡: 专�
 social-x-post-card | social-x-post-card | 拟真 X 推文卡片 + 互动数据 (likes/reposts/views), 适配视频叠加或图卡分享 | 
 soft-skill | high-end-visual-design | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animati | 
 sol-extra-high-habits | sol-extra-high-habits | >- | sol habits, sol extra high, thorough like Sol, search before answer, cite source
+sonar-aso | sonar-aso | App Store Optimization (ASO) and mobile market intelligence for iOS (App Store) and Android (Google Play) powered by Son | - "aso
 sonnet5-max-composer-fast | sonnet5-max-composer-fast | >- | 
 sonnet5-xhigh-composer-fast | sonnet5-xhigh-composer-fast | >- | 
 sora | sora | | | - "sora
